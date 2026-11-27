@@ -22,7 +22,7 @@
 |--------------|-----------|
 | DiagnosticReport.identifier | Laborbefund.Identifikation |
 | DiagnosticReport.status | Laborbefund.Status |
-| DiagnosticReport.effective[x] | Laborbefund.KlinischesBezugsdatum |
-| DiagnosticReport.effective[x] | Laborbefund.KlinischerBezugszeitpunkt |
+| DiagnosticReport.effective[x] | Laborbefund.KlinischerBezugszeitpunkt[x] |
 | DiagnosticReport.issued | Laborbefund.Dokumentationsdatum |
+| DiagnosticReport.performer | Laborbefund.Labor |
 | DiagnosticReport.specimen | Laborbefund.Probenmaterial |
