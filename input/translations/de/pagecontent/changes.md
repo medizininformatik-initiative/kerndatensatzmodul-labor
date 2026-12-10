@@ -3,6 +3,9 @@
 Änderungen gegenüber der Ballot-Fassung 2027.0.0-ballot.
 
 #### FHIR/Inhaltliche Änderungen:
+##### Generell:
+- Alle Profile, Extensions, ValueSets, das logische Modell und der ImplementationGuide tragen `date`, das Datum ihrer letzten Änderung, wie es die CRMI-Profile „publishable“ verlangen.
+
 ##### MII_PR_Labor_Laborbefund und MII_PR_Labor_Laboruntersuchung
 - effective[x]: Neben `dateTime` ist `Period` zulässig; Must Support gilt für beide Typen. Das Element ist nicht geschnitten, seine Element-IDs bleiben unverändert (Issue #140). Ein Zeitraum gibt ein Sammelintervall an, z. B. bei 24-Stunden-Sammelurin. Instanzen mit `dateTime` bleiben valide; Systeme, die die Daten verarbeiten, müssen nun auch einen Zeitraum verarbeiten können. An der Laboruntersuchung verlangt der Constraint mii-lab-1 für Beginn und Ende eines Zeitraums mindestens eine taggenaue Angabe, wie für ein `dateTime`.
 
