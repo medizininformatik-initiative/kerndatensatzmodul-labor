@@ -2635,3 +2635,9 @@ fsh-link-references.md
 /output/version-history.html
 /output/version-history.md
 /output/Warning.jpg
+# HL7 IG Publisher scripts (HL7/ig-publisher-scripts). The publisher reports
+# scripts committed to an IG's root folder as an error; keep local copies out.
+/_build.*
+/_genonce.*
+/_gencontinuous.*
+/_updatePublisher.*
