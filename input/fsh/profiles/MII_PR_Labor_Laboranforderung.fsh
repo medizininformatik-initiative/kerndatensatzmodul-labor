@@ -95,10 +95,10 @@ Description: "Dieses Profil beschreibt eine Laboranforderung in der Medizininfor
 * category.coding[laboratory] = $observation-category#laboratory
 * code 1.. MS
   * ^short = "Code"
-  * ^definition = "Ein LOINC Code für den Laborparameter bzw. Labortest, der beauftragt wurde."
+  * ^definition = "Ein LOINC Code für den Laborparameter bzw. Labortest, der angefordert wurde."
 * insert Translation(code ^short, de-DE, Code)
 * insert Translation(code ^short, en-US, Code)
-* insert Translation(code ^definition, de-DE, [[Ein LOINC Code für den Laborparameter bzw. Labortest, der beauftragt wurde.]])
+* insert Translation(code ^definition, de-DE, [[Ein LOINC Code für den Laborparameter bzw. Labortest, der angefordert wurde.]])
 * insert Translation(code ^definition, en-US, [[A LOINC code for the laboratory parameter or test being ordered.]])
 * code from mii-vs-labor-order-codes (preferred)
   * coding MS
