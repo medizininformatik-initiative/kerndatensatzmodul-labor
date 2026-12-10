@@ -188,7 +188,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-labor.csv)
   "title" : "MII LM Labor",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10T12:10:14+00:00",
+  "date" : "2026-12-10T12:16:25+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -592,8 +592,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-labor.csv)
     {
       "id" : "Laborbefund.Laboruntersuchung.KlinischerBezugszeitpunkt[x]",
       "path" : "Laborbefund.Laboruntersuchung.KlinischerBezugszeitpunkt[x]",
-      "short" : "Zeitpunkt, zu dem die gemessene Eigenschaft im Probenmaterial (e.g. Analytkonzentration) mutmaßlich der Eigenschaft im Patienten entsprach. Wenn der Zeitpunkt der Probenentnahme angegeben ist, wird dieses Datum verwendet. Andernfalls wird behelfsmäßig der Probeneingang im Labor gewählt. Das \"Gültigkeitsdatum\" ist wichtig um verschiedene Analysen im Zeitverlauf sortieren zu können.",
-      "definition" : "Zeitpunkt, zu dem die gemessene Eigenschaft im Probenmaterial (e.g. Analytkonzentration) mutmaßlich der Eigenschaft im Patienten entsprach. Wenn der Zeitpunkt der Probenentnahme angegeben ist, wird dieses Datum verwendet. Andernfalls wird behelfsmäßig der Probeneingang im Labor gewählt. Das \"Gültigkeitsdatum\" ist wichtig um verschiedene Analysen im Zeitverlauf sortieren zu können. Wurde die Probe über einen Zeitraum gewonnen (z. B. 24-Stunden-Sammelurin) oder stammen die Untersuchungen aus mehreren Proben, ist es ein Zeitraum.",
+      "short" : "Untersuchungszeitpunkt (klinischer Bezugszeitpunkt der Laboruntersuchung)",
+      "definition" : "Untersuchungszeitpunkt: Zeitpunkt, zu dem die gemessene Eigenschaft im Probenmaterial (e.g. Analytkonzentration) mutmaßlich der Eigenschaft im Patienten entsprach. Wenn der Zeitpunkt der Probenentnahme angegeben ist, wird dieses Datum verwendet. Andernfalls wird behelfsmäßig der Probeneingang im Labor gewählt. Das \"Gültigkeitsdatum\" ist wichtig um verschiedene Analysen im Zeitverlauf sortieren zu können. Wurde die Probe über einen Zeitraum gewonnen (z. B. 24-Stunden-Sammelurin) oder stammen die Untersuchungen aus mehreren Proben, ist es ein Zeitraum.",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -620,21 +620,6 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-labor.csv)
       "mapping" : [{
         "identity" : "FHIR",
         "map" : "Observation.issued"
-      }]
-    },
-    {
-      "id" : "Laborbefund.Laboruntersuchung.Untersuchungszeitpunkt",
-      "path" : "Laborbefund.Laboruntersuchung.Untersuchungszeitpunkt",
-      "short" : "Zeitpunkt des Beginns der Untersuchung",
-      "definition" : "Zeitpunkt des Beginns der Untersuchung",
-      "min" : 0,
-      "max" : "*",
-      "type" : [{
-        "code" : "dateTime"
-      }],
-      "mapping" : [{
-        "identity" : "FHIR",
-        "map" : "Observation.effectiveDateTime"
       }]
     },
     {
