@@ -360,6 +360,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Die Beispiele der Laboruntersuchung tragen <code class="language-plaintext highlighter-rouge">performer.identifier</code>; <code class="language-plaintext highlighter-rouge">performer.display</code> nennt die referenzierte Beispiel-Organisation. Der Referenzbereich des Kreatinin-Beispiels trägt seine Einheit.</li>
 </ul>
 
+<h5 id="terminologie">Terminologie:</h5>
+<ul>
+  <li>LOINC ist auf Version 2.83 statt 2.82 festgelegt, gemeinsam mit dem Modul Mikrobiologie, damit beide Module gegen dieselbe LOINC-Version expandieren. Die ValueSets MII_VS_Labor_Laborbereich und MII_VS_Labor_Order_Codes binden LOINC 2.83 ein; die Expansionsparameter (<code class="language-plaintext highlighter-rouge">system-version</code>, <code class="language-plaintext highlighter-rouge">force-system-version</code>) und <code class="language-plaintext highlighter-rouge">Coding.version</code> in den Beispielen nennen 2.83. Alle in diesem Modul aufgeführten LOINC-Codes sind in 2.83 aktiv, keiner mit geändertem Display.</li>
+</ul>
+
 <h5 id="logisches-modell">Logisches Modell</h5>
 <ul>
   <li>MII_LM_Labor entspricht den Profilen und dem UML-Diagramm (Issue #165):
@@ -606,7 +611,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Thu, Dec 10, 2026 12:22+0000">2026-12-10</span>
+          Erstellt <span title="Thu, Dec 10, 2026 12:28+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

@@ -384,6 +384,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>The laboratory test examples carry <code class="language-plaintext highlighter-rouge">performer.identifier</code>; <code class="language-plaintext highlighter-rouge">performer.display</code> names the referenced example organization. The reference range of the creatinine example carries its unit.</li>
 </ul>
 
+<h5 id="terminology">Terminology:</h5>
+<ul>
+  <li>LOINC is pinned to version 2.83 instead of 2.82, in step with the Microbiology module, so that both modules expand against the same LOINC version. The ValueSets MII_VS_Labor_Laborbereich and MII_VS_Labor_Order_Codes include LOINC 2.83; the expansion parameters (<code class="language-plaintext highlighter-rouge">system-version</code>, <code class="language-plaintext highlighter-rouge">force-system-version</code>) and the examples' <code class="language-plaintext highlighter-rouge">Coding.version</code> state 2.83. All LOINC codes listed in this module are active in 2.83, none with a changed display.</li>
+</ul>
+
 <h5 id="logical-model">Logical Model</h5>
 <ul>
   <li>MII_LM_Labor follows the profiles and the UML diagram (issue #165):
@@ -630,7 +635,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Thu, Dec 10, 2026 12:22+0000">2026-12-10</span>
+          Generated <span title="Thu, Dec 10, 2026 12:28+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
