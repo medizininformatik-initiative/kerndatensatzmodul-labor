@@ -28,6 +28,8 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **subject**: [Anonymous Patient (no stated gender), DoB Unknown ( https://example.org/fhir/sid/test-patients#111)](Patient-111.md)
 
+**encounter**: [Encounter: identifier = https://example.org/fhir/sid/test-encounters#555; status = finished; class = inpatient encounter (ActCode#IMP)](Encounter-555.md)
+
 **authoredOn**: 2018-11-19 07:30:00+0100
 
 **specimen**: 
@@ -85,6 +87,9 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   },
   "subject" : {
     "reference" : "Patient/111"
+  },
+  "encounter" : {
+    "reference" : "Encounter/555"
   },
   "authoredOn" : "2018-11-19T07:30:00+01:00",
   "specimen" : [{

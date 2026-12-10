@@ -119,6 +119,9 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "subject" : {
     "reference" : "Patient/111"
   },
+  "encounter" : {
+    "reference" : "Encounter/555"
+  },
   "effectivePeriod" : {
     "start" : "2018-11-19T08:00:00+01:00",
     "end" : "2018-11-20T08:15:00+01:00"

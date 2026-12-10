@@ -378,7 +378,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h5 id="examples">Examples</h5>
 <ul>
-  <li>The examples form one case: an order for renal diagnostics, one report grouping all five laboratory tests, and three specimens of the same patient (venous blood, 24-hour urine, spot urine). Every test refers to the order and to its specimen and has an identifier of its own; all examples carry the versioned <code class="language-plaintext highlighter-rouge">meta.profile</code> and the test data label (issues #118, #122).</li>
+  <li>The examples form one case: an order for renal diagnostics, one report grouping all five laboratory tests, and three specimens of the same patient (venous blood, 24-hour urine, spot urine). Order, report and every test refer to the encounter; every test refers to the order and to its specimen and has an identifier of its own; all examples carry the versioned <code class="language-plaintext highlighter-rouge">meta.profile</code> and the test data label; the Examples page presents them grouped by order, report and specimen (issues #118, #122).</li>
   <li>The blood specimen is haemolysed (<code class="language-plaintext highlighter-rouge">condition</code> <code class="language-plaintext highlighter-rouge">v2-0493#HEM</code>). <strong>NEW</strong>: <code class="language-plaintext highlighter-rouge">mii-exa-labor-laborwert-haemolyse</code> — potassium from that specimen, reported with a value, interpretation H and the interpretation-affecting property. The creatinine example no longer carries the property.</li>
   <li><code class="language-plaintext highlighter-rouge">mii-exa-labor-laborwert-data-absent-reason</code> is creatinine in spot urine with the status <code class="language-plaintext highlighter-rouge">cancelled</code>: the urine sediment used up the specimen. It carries neither an interpretation nor a reference range (issue #117).</li>
   <li>The 24-hour urine example states its collection period as <code class="language-plaintext highlighter-rouge">effectivePeriod</code>, the report the period from the earliest to the latest collection.</li>
@@ -616,7 +616,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Fri, Nov 27, 2026 09:59+0000">2026-11-27</span>
+          Generated <span title="Thu, Dec 10, 2026 10:54+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

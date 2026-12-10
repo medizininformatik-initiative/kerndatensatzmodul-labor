@@ -313,15 +313,38 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 </div>
 
+<h3 id="fall-nierendiagnostik">Fall: Nierendiagnostik</h3>
+
+<p>Die folgenden Beispiele bilden einen Fall: eine Anforderung Nierendiagnostik für einen stationären Patienten und ein Laborbefund, der fünf Laboruntersuchungen zusammenfasst, durchgeführt an drei Proben desselben Patienten.</p>
+
+<p><strong>Anforderung und Befund</strong></p>
 <ul>
-  <li><a href="DiagnosticReport-mii-exa-labor-laborbefund.html">Laborbefund: Nierendiagnostik</a></li>
   <li><a href="ServiceRequest-mii-exa-labor-laboranforderung.html">Anforderung: Nierendiagnostik</a></li>
-  <li><a href="Observation-mii-exa-labor-laborwert.html">Laborergebnis: Kreatinin</a></li>
-  <li><a href="Observation-mii-exa-labor-laborwert-haemolyse.html">Laborergebnis: Kalium aus hämolytischer Probe</a></li>
-  <li><a href="Observation-mii-exa-labor-laborwert-data-absent-reason.html">Laborergebnis: Kreatinin im Spontanurin ohne Wert (Data Absent Reason)</a></li>
-  <li><a href="Observation-mii-exa-labor-laborwert-range.html">Laborergebnis: Epithelzellen im Urinsediment (Bereich)</a></li>
-  <li><a href="Observation-mii-exa-labor-laborwert-ratio.html">Laborergebnis: Albumin im 24-Stunden-Urin</a></li>
+  <li><a href="DiagnosticReport-mii-exa-labor-laborbefund.html">Laborbefund: Nierendiagnostik</a></li>
 </ul>
+
+<p><strong>Laboruntersuchungen, nach Probe</strong></p>
+<ul>
+  <li>Venöses Vollblut, hämolytisch (<a href="Specimen-4999.html">Probe 4999</a>)
+    <ul>
+      <li><a href="Observation-mii-exa-labor-laborwert.html">Laborergebnis: Kreatinin</a></li>
+      <li><a href="Observation-mii-exa-labor-laborwert-haemolyse.html">Laborergebnis: Kalium aus hämolytischer Probe</a></li>
+    </ul>
+  </li>
+  <li>24-Stunden-Sammelurin (<a href="Specimen-4998.html">Probe 4998</a>)
+    <ul>
+      <li><a href="Observation-mii-exa-labor-laborwert-ratio.html">Laborergebnis: Albumin im 24-Stunden-Urin</a></li>
+    </ul>
+  </li>
+  <li>Spontanurin (<a href="Specimen-4997.html">Probe 4997</a>)
+    <ul>
+      <li><a href="Observation-mii-exa-labor-laborwert-range.html">Laborergebnis: Epithelzellen im Urinsediment (Bereich)</a></li>
+      <li><a href="Observation-mii-exa-labor-laborwert-data-absent-reason.html">Laborergebnis: Kreatinin im Spontanurin ohne Wert (Data Absent Reason)</a></li>
+    </ul>
+  </li>
+</ul>
+
+<p><strong>Referenzierte Ressourcen:</strong> <a href="Patient-111.html">Patient 111</a>, <a href="Encounter-555.html">Aufenthalt 555</a>, <a href="Organization-7772.html">durchführendes Labor (Organisation 7772)</a></p>
 
 
 
@@ -348,7 +371,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Fri, Nov 27, 2026 09:59+0000">2026-11-27</span>
+          Erstellt <span title="Thu, Dec 10, 2026 10:54+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

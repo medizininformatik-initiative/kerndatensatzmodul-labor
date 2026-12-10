@@ -337,15 +337,38 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
 
+<h3 id="case-renal-diagnostics">Case: renal diagnostics</h3>
+
+<p>The following examples form one case: an order for renal diagnostics for an inpatient, and one laboratory report that groups five laboratory tests, performed on three specimens of the same patient.</p>
+
+<p><strong>Order and report</strong></p>
 <ul>
-  <li><a href="DiagnosticReport-mii-exa-labor-laborbefund.html">Laboratory report: renal diagnostics</a></li>
   <li><a href="ServiceRequest-mii-exa-labor-laboranforderung.html">Laboratory order: renal diagnostics</a></li>
-  <li><a href="Observation-mii-exa-labor-laborwert.html">Laboratory result: creatinine</a></li>
-  <li><a href="Observation-mii-exa-labor-laborwert-haemolyse.html">Laboratory result: potassium from a haemolysed specimen</a></li>
-  <li><a href="Observation-mii-exa-labor-laborwert-data-absent-reason.html">Laboratory result: creatinine in spot urine without a value (Data Absent Reason)</a></li>
-  <li><a href="Observation-mii-exa-labor-laborwert-range.html">Laboratory result: epithelial cells in urine sediment (range)</a></li>
-  <li><a href="Observation-mii-exa-labor-laborwert-ratio.html">Laboratory result: albumin in 24-hour urine</a></li>
+  <li><a href="DiagnosticReport-mii-exa-labor-laborbefund.html">Laboratory report: renal diagnostics</a></li>
 </ul>
+
+<p><strong>Laboratory tests, by specimen</strong></p>
+<ul>
+  <li>Venous blood, haemolysed (<a href="Specimen-4999.html">Specimen 4999</a>)
+    <ul>
+      <li><a href="Observation-mii-exa-labor-laborwert.html">Laboratory result: creatinine</a></li>
+      <li><a href="Observation-mii-exa-labor-laborwert-haemolyse.html">Laboratory result: potassium from a haemolysed specimen</a></li>
+    </ul>
+  </li>
+  <li>24-hour urine (<a href="Specimen-4998.html">Specimen 4998</a>)
+    <ul>
+      <li><a href="Observation-mii-exa-labor-laborwert-ratio.html">Laboratory result: albumin in 24-hour urine</a></li>
+    </ul>
+  </li>
+  <li>Spot urine (<a href="Specimen-4997.html">Specimen 4997</a>)
+    <ul>
+      <li><a href="Observation-mii-exa-labor-laborwert-range.html">Laboratory result: epithelial cells in urine sediment (range)</a></li>
+      <li><a href="Observation-mii-exa-labor-laborwert-data-absent-reason.html">Laboratory result: creatinine in spot urine without a value (Data Absent Reason)</a></li>
+    </ul>
+  </li>
+</ul>
+
+<p><strong>Referenced resources:</strong> <a href="Patient-111.html">Patient 111</a>, <a href="Encounter-555.html">Encounter 555</a>, <a href="Organization-7772.html">performing laboratory (Organization 7772)</a></p>
 
 
 
@@ -372,7 +395,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Fri, Nov 27, 2026 09:59+0000">2026-11-27</span>
+          Generated <span title="Thu, Dec 10, 2026 10:54+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
