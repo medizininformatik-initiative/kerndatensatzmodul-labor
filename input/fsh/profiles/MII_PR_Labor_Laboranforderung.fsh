@@ -6,7 +6,7 @@ Description: "Dieses Profil beschreibt eine Laboranforderung in der Medizininfor
 * ^url = "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab"
 * insert Translation(^title, de-DE, Laboranforderung)
 * insert Translation(^title, en-US, Laboratory order)
-* insert Translation(^description, de-DE, Auftrag für eine Laboruntersuchung)
+* insert Translation(^description, de-DE, Anforderung einer Laboruntersuchung)
 * insert Translation(^description, en-US, Order for a laboratory test)
 * insert PR_CS_VS_Version
 * insert Publisher
@@ -72,11 +72,11 @@ Description: "Dieses Profil beschreibt eine Laboranforderung in der Medizininfor
 * intent = #order (exactly)
 * intent MS
   * ^short = "Intention der Anforderung"
-  * ^definition = "Auftrag"
+  * ^definition = "Anforderung"
 * insert Translation(intent ^short, de-DE, Intention der Anforderung)
 * insert Translation(intent ^short, en-US, Intent)
 * insert Translation(intent ^definition, en-US, order)
-* insert Translation(intent ^definition, de-DE, auftrag)
+* insert Translation(intent ^definition, de-DE, Anforderung)
 * category 1..1 MS
   * ^short = "Kategorie"
   * ^definition = "Klassifikation als Laboranforderung"

@@ -5,8 +5,8 @@
 | Patient.id      | Must-support, jedoch optional        |
 | Patient.meta       | Must-support, jedoch optional         |
 | ServiceRequest.identifier       |  Anforderungsnummer der gewünschten Untersuchung, min. eindeutig durch System und Value identifiziert. Dient zur Verknüfung des Labor-Systems und dem anfordernden System.|
-| ServiceRequest.status       | Fixed value, da nur finale Anforderungen abgebildet werden sollen. |
-| ServiceRequest.intent       | Fixed value, ServiceRequest repräsentiert immer die Anforderung der Diagnostik.|
+| ServiceRequest.status       | Fester Wert, da nur finale Anforderungen abgebildet werden sollen. |
+| ServiceRequest.intent       | Fester Wert, eine Laboranforderung fordert immer Diagnostik an.|
 | ServiceRequest.category       | Festes Coding `laboratory` (observation-category), weitere Codings erlaubt.|
 | ServiceRequest.code       | Vorzugsweise ein LOINC-Code für Anforderungen aus [MII VS Labor Order Codes](ValueSet-mii-vs-labor-order-codes.html) (Binding preferred); andere Codes sind zulässig. Falls angeforderte Laborparameter nicht kodiert vorliegen -> CodeableConcept.text |
 | ServiceRequest.subject       |  Bezug zum Patienten muss stets gegeben sein|

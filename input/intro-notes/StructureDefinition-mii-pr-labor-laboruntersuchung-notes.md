@@ -4,7 +4,7 @@
 |--------------|-----------|
 | Patient.id | Must Support, but optional |
 | Patient.meta | Must Support, but optional |
-| Observation.identifier | The Observation must be unambiguously identifiable; no requirements are made on the coding, preference: 'LOINC CODE_report number' |
+| Observation.identifier | The laboratory test must be unambiguously identifiable; no requirements are made on the coding, preference: 'LOINC CODE_report number' |
 | Observation.status | Final and preliminary results are permitted. A test that was not performed is cancelled, with dataAbsentReason. |
 | Observation.category | Mandatory category `laboratory` (observation-category); further codings and further categories permitted, for example LOINC 26436-6. </br>No requirement is made for laboratory groups/areas, since no cross-site agreement exists for these. </br>For laboratory groups, reference is made to the ValueSet [Laboratory area](ValueSet-mii-vs-labor-laborbereich.html). It may be used optionally. |
 | Observation.code | LOINC code from the [IPS LOINC ValueSet](http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips). In addition, the laboratory's local code should be given as a further coding: `system` is the laboratory's code system, `code` the local code, `display` the local name. `code.text` is not meant for this. |

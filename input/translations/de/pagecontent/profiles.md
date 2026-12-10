@@ -5,7 +5,7 @@ Alle Elemente des Kerndatensatzes, angepasst an die Details und Anforderungen f√
 - [Laborbefund (`DiagnosticReport`)](StructureDefinition-mii-pr-labor-laborbefund.html)
 - [Laboruntersuchung (`Observation`)](StructureDefinition-mii-pr-labor-laboruntersuchung.html)
 - [Laboranforderung (`ServiceRequest`)](StructureDefinition-mii-pr-labor-laboranforderung.html)
-- [Probenmaterial (Specimen)](specimen.html)
+- [Probenmaterial (`Specimen`)](specimen.html)
 
 Die beiden Extensions des Moduls sind gesondert unter [Extensions](extensions.html) beschrieben.
 
