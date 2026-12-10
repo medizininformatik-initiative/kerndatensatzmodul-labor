@@ -21,6 +21,7 @@ Context: "Observation.effective.ofType(dateTime)", "Observation.effective.ofType
 * insert CRMIArtifactContributors
 * ^status = #active
 * ^experimental = false
+* ^date = "2026-10-09"
 * url = "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum" (exactly)
 * value[x] 1.. MS
 * value[x] only Coding
