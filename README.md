@@ -17,7 +17,7 @@ Das vorliegende Projekt beschreibt die FHIR-Spezifikation des Basismoduls 'Labor
 [Gerenderter Leitfaden](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/branches/release-2027.0.0-ballot/) · [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/2027.0.0-ballot) · [GitHub-Release](https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor/releases/tag/v2027.0.0-ballot) · [Änderungen](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/branches/release-2027.0.0-ballot/de/changes.html)
 
 **Entwicklungsstand**
-[Gerenderter Leitfaden aus master](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/) — enthält Änderungen, die noch in keiner Version publiziert sind.
+[Gerenderter Leitfaden aus master](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/branches/master/) — enthält Änderungen, die noch in keiner Version publiziert sind.
 
 <!-- Reifegrad: -->
 
