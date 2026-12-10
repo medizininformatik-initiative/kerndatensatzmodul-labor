@@ -50,6 +50,7 @@
 - Hinweise zum Profil Laboruntersuchung: Angegeben wird der Referenzbereich, den das Labor dem Patienten zuordnet; weitere Bereiche geben ihre Art in `type` an.
 - Hinweise zum Profil Laboruntersuchung: Eine nicht durchgeführte Untersuchung hat den Status `cancelled`, mit `dataAbsentReason`.
 - Hinweise zum Profil Laboruntersuchung: Der lokale Code des Labors soll als weiteres Coding von `code` neben dem LOINC angegeben werden, nicht in `code.text` (Issue #119).
+- Begriffe: Der Leitfaden sagt *laboratory order* statt *laboratory request* und im Deutschen *Laboranforderung* statt *Laborauftrag* oder *Beauftragung*; FHIR-Ressourcennamen stehen nur dort, wo die Ressource gemeint ist. Die [Hinweise für Implementierende](implementer-guidance.html) halten die Regel fest (Issue #179).
 
 ### Version: 2027.0.0-ballot
 

@@ -209,7 +209,7 @@
   },
   "status": "active",
   "experimental": false,
-  "date": "2026-11-27",
+  "date": "2026-12-10",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -233,7 +233,7 @@
           },
           {
             "url": "content",
-            "valueString": "Auftrag für eine Laboruntersuchung"
+            "valueString": "Anforderung einer Laboruntersuchung"
           }
         ]
       },
@@ -599,7 +599,7 @@
             }
           ]
         },
-        "definition": "Auftrag",
+        "definition": "Anforderung",
         "_definition": {
           "extension": [
             {
@@ -624,7 +624,7 @@
                 },
                 {
                   "url": "content",
-                  "valueString": "auftrag"
+                  "valueString": "Anforderung"
                 }
               ]
             }
@@ -667,7 +667,7 @@
             }
           ]
         },
-        "definition": "Klassifikation als Laborauftrag",
+        "definition": "Klassifikation als Laboranforderung",
         "_definition": {
           "extension": [
             {
@@ -679,7 +679,7 @@
                 },
                 {
                   "url": "content",
-                  "valueString": "Klassifikation als Laborauftrag"
+                  "valueString": "Klassifikation als Laboranforderung"
                 }
               ]
             },
@@ -780,7 +780,7 @@
             }
           ]
         },
-        "definition": "Ein LOINC Code für den Laborparameter bzw. Labortest, der beauftragt wurde.",
+        "definition": "Ein LOINC Code für den Laborparameter bzw. Labortest, der angefordert wurde.",
         "_definition": {
           "extension": [
             {
@@ -792,7 +792,7 @@
                 },
                 {
                   "url": "content",
-                  "valueString": "Ein LOINC Code für den Laborparameter bzw. Labortest, der beauftragt wurde."
+                  "valueString": "Ein LOINC Code für den Laborparameter bzw. Labortest, der angefordert wurde."
                 }
               ]
             },
@@ -956,7 +956,7 @@
             }
           ]
         },
-        "definition": "Fall oder Kontakt, in dem der Laborauftrag gestellt wurde.",
+        "definition": "Fall oder Kontakt, in dem die Laboranforderung gestellt wurde.",
         "_definition": {
           "extension": [
             {
@@ -968,7 +968,7 @@
                 },
                 {
                   "url": "content",
-                  "valueString": "Fall oder Kontakt, in dem der Laborauftrag gestellt wurde."
+                  "valueString": "Fall oder Kontakt, in dem die Laboranforderung gestellt wurde."
                 }
               ]
             },
@@ -1033,7 +1033,7 @@
             }
           ]
         },
-        "definition": "Das Datum und ggfs. Uhrzeit, an dem der Laborauftrag ursprünglich verfasst wurde.",
+        "definition": "Das Datum und ggfs. Uhrzeit, an dem die Laboranforderung ursprünglich verfasst wurde.",
         "_definition": {
           "extension": [
             {
@@ -1045,7 +1045,7 @@
                 },
                 {
                   "url": "content",
-                  "valueString": "Das Datum und ggfs. Uhrzeit, an dem der Laborauftrag ursprünglich verfasst wurde."
+                  "valueString": "Das Datum und ggfs. Uhrzeit, an dem die Laboranforderung ursprünglich verfasst wurde."
                 }
               ]
             },

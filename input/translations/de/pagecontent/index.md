@@ -36,9 +36,9 @@ Für Wissenschaftlerinnen und Wissenschaftler, die mit MII-Daten arbeiten.
 
 Das Modul umfasst:
 
-* den Laborbefund, der die Untersuchungen einer Anforderung zusammenfasst ([DiagnosticReport](StructureDefinition-mii-pr-labor-laborbefund.html))
-* die einzelne Laboruntersuchung mit Messwert, Interpretation und Referenzbereich ([Observation](StructureDefinition-mii-pr-labor-laboruntersuchung.html))
-* die Laboranforderung, zu der die Untersuchungen durchgeführt wurden ([ServiceRequest](StructureDefinition-mii-pr-labor-laboranforderung.html))
+* den Laborbefund, der die Untersuchungen einer Anforderung zusammenfasst ([`DiagnosticReport`](StructureDefinition-mii-pr-labor-laborbefund.html))
+* die einzelne Laboruntersuchung mit Messwert, Interpretation und Referenzbereich ([`Observation`](StructureDefinition-mii-pr-labor-laboruntersuchung.html))
+* die Laboranforderung, zu der die Untersuchungen durchgeführt wurden ([`ServiceRequest`](StructureDefinition-mii-pr-labor-laboranforderung.html))
 * zwei Extensions: die [Quelle des klinischen Bezugsdatums](StructureDefinition-mii-ex-labor-quelle-klinisches-bezugsdatum.html) und die [interpretationsbeeinflussende Eigenschaft](StructureDefinition-mii-ex-labor-interpretationsbeeinflussende-eigenschaft.html)
 
 Das Probenmaterial wird hier nicht profiliert. Das Modul nutzt das Profil des Moduls Biobank nach; die Zuordnung beschreibt die Seite [Probenmaterial](specimen.html).
