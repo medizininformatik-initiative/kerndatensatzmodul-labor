@@ -66,7 +66,7 @@ Data model: Modelled as a property of the laboratory order (`ServiceRequest`).
 
 #### Order time – term not used
 
-The term "order time" is deliberately not used, because it is used ambiguously. On the one hand it can denote the time at which a laboratory test was ordered (the request time). On the other hand the word "order" is sometimes used synonymously for a laboratory report, so "order time" can be misread as "time of a laboratory report" and thus as any of several different timestamps (clinical reference time or documentation time of the report).
+The term "order time" (German **Auftragszeitpunkt**) is deliberately not used, because it is ambiguous. On the one hand it can denote the time at which a laboratory test was ordered (the request time). On the other hand, in German laboratory usage **Auftrag** (order) sometimes stands for the laboratory report, so "order time" can be misread as "time of a laboratory report" and thus as any of several different timestamps (clinical reference time or documentation time of the report).
 
 #### Documentation time of the test
 

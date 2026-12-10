@@ -390,7 +390,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Hinweise zum Profil Laboruntersuchung: Angegeben wird der Referenzbereich, den das Labor dem Patienten zuordnet; weitere Bereiche geben ihre Art in <code class="language-plaintext highlighter-rouge">type</code> an.</li>
   <li>Hinweise zum Profil Laboruntersuchung: Eine nicht durchgeführte Untersuchung hat den Status <code class="language-plaintext highlighter-rouge">cancelled</code>, mit <code class="language-plaintext highlighter-rouge">dataAbsentReason</code>.</li>
   <li>Hinweise zum Profil Laboruntersuchung: Der lokale Code des Labors soll als weiteres Coding von <code class="language-plaintext highlighter-rouge">code</code> neben dem LOINC angegeben werden, nicht in <code class="language-plaintext highlighter-rouge">code.text</code> (Issue #119).</li>
-  <li>Begriffe: Der Leitfaden sagt durchgehend <em>laboratory order</em> statt <em>laboratory request</em> und in den deutschen Texten der Profile <em>Laboranforderung</em> statt <em>Laborauftrag</em>; FHIR-Ressourcennamen im Fließtext sind als Code gesetzt. Die <a href="implementer-guidance.html">Hinweise für Implementierende</a> halten die Regel fest (Issue #179).</li>
+  <li>Begriffe: Der Leitfaden sagt <em>laboratory order</em> statt <em>laboratory request</em> und im Deutschen <em>Laboranforderung</em> statt <em>Laborauftrag</em> oder <em>Beauftragung</em>; FHIR-Ressourcennamen stehen nur dort, wo die Ressource gemeint ist. Die <a href="implementer-guidance.html">Hinweise für Implementierende</a> halten die Regel fest (Issue #179).</li>
 </ul>
 
 <h3 id="version-202700-ballot">Version: 2027.0.0-ballot</h3>
@@ -612,7 +612,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Thu, Dec 10, 2026 12:55+0000">2026-12-10</span>
+          Erstellt <span title="Thu, Dec 10, 2026 13:14+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

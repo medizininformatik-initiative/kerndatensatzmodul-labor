@@ -29,7 +29,7 @@ Die [UML-Diagramme](uml-diagrams.md) veranschaulichen die Beziehungen zwischen d
 
 **3. Begriffe**
 
-Der Leitfaden verwendet die Begriffe der logischen Modelle: **Laborbefund**, **Laboruntersuchung**, **Laboranforderung**, **Probenmaterial**. Die Namen der FHIR-Ressourcen — `DiagnosticReport`, `Observation`, `ServiceRequest`, `Specimen` — stehen dort, wo eine Ressource, ein Element oder ein Pfad gemeint ist, und sind als Code gesetzt. Die Zeitpunkte behalten ihre eigenen Namen, etwa **Anforderungszeitpunkt** (siehe [Laborzeitstempel](laboratory-timestamps.md)).
+Der Leitfaden verwendet die Begriffe der logischen Modelle: **Laborbefund**, **Laboruntersuchung**, **Laboranforderung**, **Probenmaterial**. Die Namen der FHIR-Ressourcen (`DiagnosticReport`, `Observation`, `ServiceRequest`, `Specimen`) stehen nur dort, wo die Ressource, ein Element oder ein Pfad gemeint ist. Die Zeitpunkte behalten ihre eigenen Namen, etwa **Anforderungszeitpunkt** (siehe [Laborzeitstempel](laboratory-timestamps.md)).
 
 ### Konformität
 

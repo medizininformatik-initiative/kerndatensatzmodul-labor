@@ -65,7 +65,7 @@ Changes compared to the ballot version 2027.0.0-ballot.
 * Notes on the laboratory test profile: the reference range given is the one the laboratory assigns to the patient; further ranges state their kind in `type`.
 * Notes on the laboratory test profile: a test that was not performed has the status `cancelled`, with `dataAbsentReason`.
 * Notes on the laboratory test profile: the laboratory's local code should be given as a further coding of `code`, beside LOINC, not in `code.text` (issue #119).
-* Terms: the guide says **laboratory order** throughout instead of **laboratory request**, and **Laboranforderung** instead of **Laborauftrag** in the German texts of the profiles; FHIR resource names in running text are formatted as code. [Guidance for Implementers](implementer-guidance.md) states the convention (issue #179).
+* Terms: the guide says **laboratory order** instead of **laboratory request** and, in German, **Laboranforderung** instead of **Laborauftrag** or **Beauftragung**; FHIR resource names appear only where the resource is meant. [Guidance for Implementers](implementer-guidance.md) states the convention (issue #179).
 
 ### Version: 2027.0.0-ballot
 
