@@ -133,7 +133,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
 | :--- | :--- |
 | Patient.id | Must-support, jedoch optional |
 | Patient.meta | Must-support, jedoch optional |
-| Observation.identifier | Observation muss eindeutig identifizierbar sein, keine Vorgaben zur Kodierung, Präferenz: 'LOINC CODE_Befundnummer' |
+| Observation.identifier | Die Laboruntersuchung muss eindeutig identifizierbar sein, keine Vorgaben zur Kodierung, Präferenz: 'LOINC CODE_Befundnummer' |
 | Observation.status | Finale & vorläufige Ergebnisse sind zulässig. Eine nicht durchgeführte Untersuchung hat den Status cancelled, mit dataAbsentReason. |
 | Observation.category | Verpflichtende Kategorie`laboratory`(observation-category); weitere Codings und weitere Kategorien erlaubt, z. B. LOINC 26436-6. </br>Keine Vorgabe für Laborgruppen/-bereiche, da hier keine standortübergreifende Abstimmung erfolgt. </br>Für Laborgruppen wird auf das ValueSet[Laborbereich](ValueSet-mii-vs-labor-laborbereich.md)verwiesen. Dieses kann optional verwendet werden. |
 | Observation.code | LOINC-Code aus dem[IPS LOINC ValueSet](http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips). Zusätzlich soll der lokale Code des Labors als weiteres Coding angegeben werden:`system`ist das Codesystem des Labors,`code`der lokale Code,`display`die lokale Bezeichnung.`code.text`ist dafür nicht vorgesehen. |
@@ -349,7 +349,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10T12:42:58+00:00",
+  "date" : "2026-12-10T12:48:57+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

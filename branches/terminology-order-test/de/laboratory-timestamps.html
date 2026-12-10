@@ -334,7 +334,7 @@ klinischer Bezugszeitpunkt der Untersuchung = klinischer Bezugszeitpunkt des Bef
 da die verwendeten Zeitpunkte (Probenentnahme/Laboreingang) oft für alle Untersuchungen eines Laborbefundes gleich sind.
 Falls verschiedene Entnahme-/Laboreingangszeitpunkte für die verschiedenen Untersuchungen eines Laborbefundes zur Verfügung stehen, können diese als klinischer Bezugszeitpunkt der Untersuchungen verwendet werden, während der klinische Bezugszeitpunkt des Befundes dann durch den z.B. frühesten dieser Zeitpunkte definiert werden kann.
 Interpretation: Dieser Zeitpunkt ist wichtig, um verschiedene Analysen im Zeitverlauf sortieren zu können. Er liegt immer vor dem Dokumentationszeitpunkt.
-Datenmodell: Der klinische Bezugszeitpunkt wird sowohl als Eigenschaft einer Einzeluntersuchung (<code class="language-plaintext highlighter-rouge">Observation</code>) als auch des Laborbefundes (DiagnosticReport) modelliert.
+Datenmodell: Der klinische Bezugszeitpunkt wird sowohl als Eigenschaft einer Einzeluntersuchung (<code class="language-plaintext highlighter-rouge">Observation</code>) als auch des Laborbefundes (<code class="language-plaintext highlighter-rouge">DiagnosticReport</code>) modelliert.
 (Dadurch entsteht in den meisten Fällen eine Redundanz dieser Information. Außerdem werden Laboreingangs- und Entnahmezeitpunkt als Eigenschaften der Probe (Specimen Bioprobe Core, Modul Biobank) modelliert, was weitere Redundanzen schafft.)</p>
 
 <h4 id="entnahmezeitpunkt">Entnahmezeitpunkt:</h4>
@@ -446,7 +446,7 @@ Datenmodell: Als Eigenschaft des Laborbefundes (<code class="language-plaintext 
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Thu, Dec 10, 2026 12:42+0000">2026-12-10</span>
+          Erstellt <span title="Thu, Dec 10, 2026 12:48+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
