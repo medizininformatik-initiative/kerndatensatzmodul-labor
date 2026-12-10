@@ -11,6 +11,10 @@ Changes compared to the ballot version 2027.0.0-ballot.
 
 #### FHIR / Content Changes:
 
+##### General:
+
+* All profiles, extensions, ValueSets, the logical model and the ImplementationGuide carry `date`, the date of their last change, as the CRMI publishable profiles require.
+
 ##### MII_PR_Labor_Laborbefund and MII_PR_Labor_Laboruntersuchung
 
 * effective[x]: `Period` is allowed alongside `dateTime`; Must Support applies to both types. The element is not sliced, its element ids are unchanged (issue #140). A period states a collection interval, for example of 24-hour urine. Instances with a `dateTime` stay valid; systems processing the data must now be able to handle a period. On the laboratory test, constraint mii-lab-1 requires the start and end of a period to be given at least to the day, as for a `dateTime`.

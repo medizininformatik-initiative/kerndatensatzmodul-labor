@@ -350,6 +350,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>Changes compared to the ballot version 2027.0.0-ballot.</p>
 
 <h4 id="fhir--content-changes">FHIR / Content Changes:</h4>
+<h5 id="general">General:</h5>
+<ul>
+  <li>All profiles, extensions, ValueSets, the logical model and the ImplementationGuide carry <code class="language-plaintext highlighter-rouge">date</code>, the date of their last change, as the CRMI publishable profiles require.</li>
+</ul>
+
 <h5 id="mii_pr_labor_laborbefund-and-mii_pr_labor_laboruntersuchung">MII_PR_Labor_Laborbefund and MII_PR_Labor_Laboruntersuchung</h5>
 <ul>
   <li>effective[x]: <code class="language-plaintext highlighter-rouge">Period</code> is allowed alongside <code class="language-plaintext highlighter-rouge">dateTime</code>; Must Support applies to both types. The element is not sliced, its element ids are unchanged (issue #140). A period states a collection interval, for example of 24-hour urine. Instances with a <code class="language-plaintext highlighter-rouge">dateTime</code> stay valid; systems processing the data must now be able to handle a period. On the laboratory test, constraint mii-lab-1 requires the start and end of a period to be given at least to the day, as for a <code class="language-plaintext highlighter-rouge">dateTime</code>.</li>
@@ -422,7 +427,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>Ballot version for 2027.0.0. It contains the following changes compared to the previous version 2026.0.3.</p>
 
 <h4 id="fhir--content-changes-1">FHIR / Content Changes:</h4>
-<h5 id="general">General:</h5>
+<h5 id="general-1">General:</h5>
 <ul>
   <li>All profiles, ValueSets, the CapabilityStatement and the ImplementationGuide resource carry CRMI metadata (shareable, publishable, ValueSets additionally computable), including approval and review date, effective period, version policy, package provenance and contributors. See <a href="metadata.html">Metadata Overview</a>.</li>
   <li>The package id is now <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.laborbefund</code>, which is the id the module is distributed under. The repository previously declared <code class="language-plaintext highlighter-rouge">…kerndatensatz.labor</code>, so a consumer following the packageId stated in the guide could not resolve the package. The canonical is unaffected.</li>
@@ -486,7 +491,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>Note: Version <code class="language-plaintext highlighter-rouge">2026.0.3</code> is a package release carrying out technical corrections. The Implementation Guide was not changed in substance.</p>
 
 <h4 id="fhir--content-changes-2">FHIR / Content Changes:</h4>
-<h5 id="general-1">General:</h5>
+<h5 id="general-2">General:</h5>
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix:</code> Unification of the version designation of the 2026 artifacts on <code class="language-plaintext highlighter-rouge">2026.0.3</code>; several profiles, extensions, ValueSets and the CapabilityStatement still referenced <code class="language-plaintext highlighter-rouge">2026.0.0</code>.</li>
   <li><code class="language-plaintext highlighter-rouge">fix:</code> Update of the <code class="language-plaintext highlighter-rouge">meta.profile</code> and <code class="language-plaintext highlighter-rouge">supportedProfile</code> references from <code class="language-plaintext highlighter-rouge">2026.0.0</code> to <code class="language-plaintext highlighter-rouge">2026.0.3</code>.</li>
@@ -509,7 +514,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>Note: Version <code class="language-plaintext highlighter-rouge">2026.0.2</code> is a package release carrying out technical corrections. The Implementation Guide was not changed in substance.</p>
 
 <h4 id="fhir--content-changes-3">FHIR / Content Changes:</h4>
-<h5 id="general-2">General:</h5>
+<h5 id="general-3">General:</h5>
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix:</code> Correction of the dependency from <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions</code> to <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code>, so that the R4 extensions in use resolve correctly.</li>
   <li><code class="language-plaintext highlighter-rouge">fix:</code> Version specification of the referenced FHIR ValueSet <code class="language-plaintext highlighter-rouge">identifier-type</code> on <code class="language-plaintext highlighter-rouge">4.0.1</code>.</li>
@@ -526,7 +531,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>Note: Version <code class="language-plaintext highlighter-rouge">2026.0.1</code> is a package release carrying out technical corrections. The Implementation Guide was not changed in substance.</p>
 
 <h4 id="fhir--content-changes-4">FHIR / Content Changes:</h4>
-<h5 id="general-3">General:</h5>
+<h5 id="general-4">General:</h5>
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix:</code> hl7.fhir.uv.extensions was added as a dependency in order to support snapshot generation by Simplifier. MII_PR_Labor_Laboruntersuchung had no snapshot until then.</li>
 </ul>
@@ -536,7 +541,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>Version 2026.0.0 contains the following changes compared to the previous version 2025.0.2 (for a complete overview of the changes, the <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor/compare/2025.0.2...2026.0.0">differential view on GitHub</a> can be used).</p>
 
 <h4 id="fhir--content-changes-5">FHIR / Content Changes:</h4>
-<h5 id="general-4">General:</h5>
+<h5 id="general-5">General:</h5>
 <ul>
   <li>All profiles and ValueSets now carry a CC BY 4.0 licence statement</li>
   <li>Extended Must Support (MS) flags on the child elements of complex datatypes, for better interoperability</li>
@@ -636,7 +641,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Thu, Dec 10, 2026 13:14+0000">2026-12-10</span>
+          Generated <span title="Thu, Dec 10, 2026 15:58+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

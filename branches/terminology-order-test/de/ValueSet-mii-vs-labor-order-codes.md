@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/ValueSetOrderCodes | *Version*:2027.0.0-ci |
-| Active Stand: 2023-12-12 | *Maschinenlesbarer Name*:MII_VS_Labor_Order_Codes |
+| Active Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_VS_Labor_Order_Codes |
 
  
 Kodierung von Laboranforderungen 
@@ -176,7 +176,7 @@ Kodierung von Laboranforderungen
   "title" : "MII VS Labor Order Codes",
   "status" : "active",
   "experimental" : false,
-  "date" : "2023-12-12",
+  "date" : "2026-12-10",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
