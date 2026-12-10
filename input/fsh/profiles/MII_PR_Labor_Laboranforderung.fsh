@@ -79,10 +79,10 @@ Description: "Dieses Profil beschreibt eine Laboranforderung in der Medizininfor
 * insert Translation(intent ^definition, de-DE, auftrag)
 * category 1..1 MS
   * ^short = "Kategorie"
-  * ^definition = "Klassifikation als Laborauftrag"
+  * ^definition = "Klassifikation als Laboranforderung"
 * insert Translation(category ^short, de-DE, Kategorie)
 * insert Translation(category ^short, en-US, Category)
-* insert Translation(category ^definition, de-DE, Klassifikation als Laborauftrag)
+* insert Translation(category ^definition, de-DE, Klassifikation als Laboranforderung)
 * insert Translation(category ^definition, en-US, Classification as laboratory order)
 * category.coding MS
   * system 1.. MS
@@ -117,20 +117,20 @@ Description: "Dieses Profil beschreibt eine Laboranforderung in der Medizininfor
 * insert Translation(subject ^definition, en-US, [[Subject to whom the laboratory order refers to]])
 * encounter MS
   * ^short = "Fall oder Kontakt"
-  * ^definition = "Fall oder Kontakt, in dem der Laborauftrag gestellt wurde."
+  * ^definition = "Fall oder Kontakt, in dem die Laboranforderung gestellt wurde."
 * insert Translation(encounter ^short, de-DE, Fall oder Kontakt)
 * insert Translation(encounter ^short, en-US, Encounter)
-* insert Translation(encounter ^definition, de-DE, [[Fall oder Kontakt, in dem der Laborauftrag gestellt wurde.]])
+* insert Translation(encounter ^definition, de-DE, [[Fall oder Kontakt, in dem die Laboranforderung gestellt wurde.]])
 * insert Translation(encounter ^definition, en-US, [[Encounter during which the laboratory order was placed.]])
 * encounter
   * reference MS
   * identifier MS
 * authoredOn 1.. MS
   * ^short = "Anforderungsdatum"
-  * ^definition = "Das Datum und ggfs. Uhrzeit, an dem der Laborauftrag ursprünglich verfasst wurde."
+  * ^definition = "Das Datum und ggfs. Uhrzeit, an dem die Laboranforderung ursprünglich verfasst wurde."
 * insert Translation(authoredOn ^short, de-DE, Anforderungsdatum)
 * insert Translation(authoredOn ^short, en-US, Authored on)
-* insert Translation(authoredOn ^definition, de-DE, [[Das Datum und ggfs. Uhrzeit, an dem der Laborauftrag ursprünglich verfasst wurde.]])
+* insert Translation(authoredOn ^definition, de-DE, [[Das Datum und ggfs. Uhrzeit, an dem die Laboranforderung ursprünglich verfasst wurde.]])
 * insert Translation(authoredOn ^definition, en-US, [[The date and, if applicable, time when the laboratory order was initially written or authored.]])
 * specimen MS
   * ^short = "Probenmaterial"

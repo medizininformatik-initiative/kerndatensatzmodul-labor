@@ -2,5 +2,5 @@ Die Modellierung des Datensatzes zum Modul Laborbefund enthält Referenzen zu fo
 
 - [International Patient Summary (IPS)](https://hl7.org/fhir/uv/ips/STU1.1/).
 
-Außerdem baut das Modul auf Kernspezifikation von HL7 FHIR, insbesondere den entsprechenden Ressourcen DiagnosticReport und Observation auf. Inhaltlich werden die Anforderungen der Richtlinie der Bundesärztekammer zur Qualitätssicherung laboratoriumsmedizinischer Untersuchungen (Rili-BÄK) berücksichtigt. 
+Außerdem baut das Modul auf Kernspezifikation von HL7 FHIR, insbesondere den entsprechenden Ressourcen `DiagnosticReport` und `Observation` auf. Inhaltlich werden die Anforderungen der Richtlinie der Bundesärztekammer zur Qualitätssicherung laboratoriumsmedizinischer Untersuchungen (Rili-BÄK) berücksichtigt. 
 Die vorliegende Spezifikation wurde gestaltet auf Basis der Beschreibung des MII-Kerndatensatzes in der Version vom 10.03.2017 ([PDF](https://www.medizininformatik-initiative.de/sites/default/files/inline-files/MII_04_Kerndatensatz_1-0.pdf)).

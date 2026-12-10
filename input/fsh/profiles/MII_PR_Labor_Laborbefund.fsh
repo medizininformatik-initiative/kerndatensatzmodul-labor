@@ -63,12 +63,12 @@ Description: "Dieses Profil beschreibt einen Laborbefund in der Medizininformati
 * identifier[befund].assigner 1.. MS
 * basedOn 1.. MS
   * ^short = "basiert auf"
-  * ^definition = "Bezug zum Laborauftrag, auf dem dieser Laborbefund basiert."
+  * ^definition = "Bezug zur Laboranforderung, auf der dieser Laborbefund basiert."
   * reference MS
   * identifier MS
 * insert Translation(basedOn ^short, de-DE, Basiert auf)
 * insert Translation(basedOn ^short, en-US, Based on)
-* insert Translation(basedOn ^definition, de-DE, [[Bezug zum Laborauftrag, auf dem dieser Laborbefund basiert.]])
+* insert Translation(basedOn ^definition, de-DE, [[Bezug zur Laboranforderung, auf der dieser Laborbefund basiert.]])
 * insert Translation(basedOn ^definition, en-US, Reference to the laboratory order on which this laboratory report is based.)
 * status MS
   * ^short = "Status"
