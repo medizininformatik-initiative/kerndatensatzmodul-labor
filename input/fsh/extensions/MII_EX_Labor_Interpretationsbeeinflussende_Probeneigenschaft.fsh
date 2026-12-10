@@ -22,6 +22,7 @@ Context: Observation
 * insert CRMIArtifactContributors
 * ^status = #active
 * ^experimental = false
+* ^date = "2026-08-24"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/InterpretationsbeeinflussendeEigenschaft"
 * value[x] 1.. MS
 * value[x] only Coding

@@ -17,6 +17,7 @@ Description: "Codes zur Beschreibung von interpretationsbeeinflussenden Eigensch
 * insert CRMIArtifactContributors
 * ^status = #active
 * ^experimental = false
+* ^date = "2026-09-01"
 * $sct#118128002 "Specimen hemolyzed"
 * $sct#118127007 "Specimen lipemic"
 * $sct#118129005 "Specimen icteric"
