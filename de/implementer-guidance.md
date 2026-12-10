@@ -39,7 +39,7 @@ Die Konformitätsregeln gelten für den gesamten Kerndatensatz und werden vom Mo
 
 ### Technische Artefakte
 
-* [Profile](profiles.md) — die vier Profile mit ihren Einschränkungen, dazu die erläuternden Seiten je Ressource
+* [Profile](profiles.md) — die Profile Laborbefund, Laboruntersuchung und Laboranforderung mit ihren Einschränkungen und Hinweisen
 * [Extensions](extensions.md) — Quelle des klinischen Bezugsdatums, interpretationsbeeinflussende Eigenschaft
 * [ValueSets](value-sets.md) — die neun ValueSets des Moduls
 * [Terminologie](terminology.md) — LOINC-Kodierung, das MII-300-Subset, Einheiten und UCUM

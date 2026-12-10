@@ -15,19 +15,18 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 ##### MII_PR_Labor_Laborbefund und MII_PR_Labor_Laboruntersuchung
 
-* effective[x]: Neben `dateTime` ist `Period` zulässig; Must Support gilt für beide Typen. Das Element ist nicht geschnitten, seine Element-IDs bleiben unverändert (Issue #140). Ein Zeitraum gibt ein Sammelintervall an, z. B. bei 24-Stunden-Sammelurin. Instanzen mit `dateTime` bleiben valide; Systeme, die die Daten verarbeiten, müssen nun auch einen Zeitraum verarbeiten können.
+* effective[x]: Neben `dateTime` ist `Period` zulässig; Must Support gilt für beide Typen. Das Element ist nicht geschnitten, seine Element-IDs bleiben unverändert (Issue #140). Ein Zeitraum gibt ein Sammelintervall an, z. B. bei 24-Stunden-Sammelurin. Instanzen mit `dateTime` bleiben valide; Systeme, die die Daten verarbeiten, müssen nun auch einen Zeitraum verarbeiten können. An der Laboruntersuchung verlangt der Constraint mii-lab-1 für Beginn und Ende eines Zeitraums mindestens eine taggenaue Angabe, wie für ein `dateTime`.
+
+##### MII_PR_Labor_Laboranforderung
+
+* code: Das Binding an [MII VS Labor Order Codes](ValueSet-mii-vs-labor-order-codes.md) — LOINC-Codes für Anforderungen — wird von `example` auf `preferred` angehoben. Andere Codes bleiben zulässig.
 
 ##### MII_PR_Labor_Laborbefund
 
 * **Breaking Change:** imagingStudy: ausgeschlossen (`0..0`), wie im HL7 Europe Laboratory Report (`DiagnosticReport-eu-lab`). Ein Laborbefund verweist nicht auf eine ImagingStudy. Das Element war bisher nicht Must Support; Instanzen, die es befüllen, sind nicht mehr valide (Issue #141).
 
-##### MII_PR_Labor_Laboruntersuchung
-
-* performer: **NEU** als Must Support, für das durchführende Labor (Organisation). Wie im Laborbefund sind auch `reference` und `identifier` Must Support. Kardinalität (`0..*`) und Zieltypen bleiben die der Basisressource (Issue #142).
-
 ##### MII_CPS_Labor_CapabilityStatement
 
-* Observation: Suchparameter `performer` **NEU**, optional (SHOULD). Für die Suche nach dem durchführenden Labor ist der DiagnosticReport-Suchparameter `performer` verpflichtend (SHALL).
 * Observation: Suchparameter `value-ratio` (composite), `value-ratio-numerator` und `value-ratio-denominator` **NEU**, optional (SHOULD). Sie sind im Modul Meta definiert; `value-quantity` erfasst `valueRatio` nicht (Issue #123).
 
 ##### MII_EX_Labor_Quelle_Klinisches_Bezugsdatum
@@ -42,14 +41,22 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 * Das Beispiel aus dem 24-Stunden-Sammelurin gibt seinen Sammelzeitraum als `effectivePeriod` an, der Befund den Zeitraum von der frühesten bis zur spätesten Entnahme.
 * Die Beispiele der Laboruntersuchung tragen `performer.identifier`; `performer.display` nennt die referenzierte Beispiel-Organisation. Der Referenzbereich des Kreatinin-Beispiels trägt seine Einheit.
 
+##### Logisches Modell
+
+* MII_LM_Labor: `Laborparameter.Bezeichnung` wird auf `Observation.code.coding.display` abgebildet statt auf `Observation.code.text` (Issue #119).
+
 #### Implementation Guide:
 
 * Der Projektkontext (Bezüge zu anderen Modulen, mikrobiologische Daten im Modul Mikrobiologie) steht jetzt auf der [Startseite](index.md); die eigene Seite Projektkontext entfällt.
 * Die Seiten Laborbefund, Laboruntersuchung und Laboranforderung entfallen; ihre Element-Erläuterungen und die Zuordnung zum logischen Modell stehen auf den Profilseiten.
+* UML-Diagramm: Der klinische Bezugszeitpunkt von Laborbefund und Laboruntersuchung ist ein `dateTime` oder ein `Period`; die Laboruntersuchung verweist über `basedOn` auf die Laboranforderung.
 * `fix:` Die Hinweise zu `category` entsprechen den Profilen: Bei Laborbefund und Laboruntersuchung ist nur die HL7-Kategorie verpflichtend, LOINC 26436-6 ist erlaubt; die Laboranforderung fixiert `observation-category` `laboratory`, keinen HL7-v2-Code.
 * Hinweise zum Profil Laborbefund: Der klinische Bezugszeitpunkt muss nur dann identisch zu `Observation.effective[x]` sein, wenn alle Untersuchungen aus einer Probe stammen. Ein Befund aus mehreren Proben gibt den Zeitraum von der frühesten bis zur spätesten Entnahme an (Issue #140).
+* Hinweise zum Profil Laborbefund: `DiagnosticReport.performer` gibt das für den Befund verantwortliche Labor an.
 * Hinweise zum Profil Laboruntersuchung: wann `valueRatio` der richtige Typ ist — ein echtes Verhältnis wie ein Titer, Zähler 1 — und dass Raten als `valueQuantity` mit zusammengesetzter UCUM-Einheit angegeben werden (Issue #123).
+* Hinweise zum Profil Laboruntersuchung: Angegeben wird der Referenzbereich, den das Labor dem Patienten zuordnet; weitere Bereiche geben ihre Art in `type` an.
 * Hinweise zum Profil Laboruntersuchung: Eine nicht durchgeführte Untersuchung hat den Status `cancelled`, mit `dataAbsentReason`.
+* Hinweise zum Profil Laboruntersuchung: Der lokale Code des Labors soll als weiteres Coding von `code` neben dem LOINC angegeben werden, nicht in `code.text` (Issue #119).
 
 ### Version: 2027.0.0-ballot
 
@@ -61,8 +68,6 @@ Ballot-Fassung für 2027.0.0. Sie enthält die folgenden Änderungen gegenüber 
 
 * Alle Profile, ValueSets, das CapabilityStatement und die ImplementationGuide-Ressource tragen CRMI-Metadaten (shareable, publishable, ValueSets zusätzlich computable), einschließlich Freigabe- und Reviewdatum, Gültigkeitszeitraum, Versionspolitik, Package-Herkunft und Beitragenden. Siehe [Metadatenübersicht](metadata.md).
 * Die Package-ID lautet nun `de.medizininformatikinitiative.kerndatensatz.laborbefund` — die ID, unter der das Modul ausgeliefert wird. Das Repository deklarierte zuvor `…kerndatensatz.labor`; wer der im Leitfaden genannten packageId folgte, konnte das Package nicht auflösen. Die Canonical bleibt unverändert.
-* Pattern- und Fixed-Value-Codings verwenden unversionierte System-URLs; eine versionierte `system`-URL würde in einem Pattern nicht treffen. Die ValueSet-Kompositionen bleiben versionsgebunden.
-* Auch Extension-Referenzen in `type.profile` tragen keine Version. Ein Extension-Slice trifft über `Extension.url`, eine `uri` ohne Version in der Instanz; eine Version dort legt also etwas fest, das beim Matching keine Rolle spielt. Welche Package-Version gilt, steht in den Dependencies; `pin-canonicals` legt die Versionen in der Publikation fest.
 * `Coding.version` ist auf `Observation.code`, `Observation.valueCodeableConcept` und `ServiceRequest.code` als Must Support gekennzeichnet.
 * Die Abhängigkeit zum Modul Meta steigt von 2026.0.0 auf `2027.0.0-ballot`, die Version, neben der dieses Modul ballotiert wird. Das CapabilityStatement referenziert den Observation-Suchparameter `interpretation` jenes Moduls.
 
@@ -72,7 +77,7 @@ Ballot-Fassung für 2027.0.0. Sie enthält die folgenden Änderungen gegenüber 
 
 ##### MII_PR_Labor_Laboruntersuchung
 
-* basedOn: **NEU** in der Laboruntersuchung — Referenz auf die Laboranforderung, auf der sie beruht. `0..*`, eingeschränkt auf `Reference(ServiceRequest)` und als Must Support gekennzeichnet (Issue #82). Die Kardinalität bleibt die des Basisprofils; verpflichtend ist `basedOn` nur im Laborbefund, und das unverändert seit 2025.0.2.
+* **Breaking Change:** basedOn: **NEU** in der Laboruntersuchung — Referenz auf die Laboranforderung, auf der sie beruht. `0..*`, eingeschränkt auf `Reference(ServiceRequest)` und als Must Support gekennzeichnet (Issue #82). Die Kardinalität bleibt die des Basisprofils; verpflichtend ist `basedOn` nur im Laborbefund, und das unverändert seit 2025.0.2. Instanzen, die auf etwas anderes als einen ServiceRequest verweisen, sind nicht mehr valide; das Element war bisher nicht Must Support.
 * code: Die Bindung wandert von `code` auf den neuen offenen Slice `code.coding[loinc]`, wird von `preferred` auf `extensible` verschärft und zeigt auf ein anderes IPS-ValueSet — `results-laboratory-pathology-observations-uv-ips` statt `results-laboratory-observations-uv-ips`. `Observation.code` selbst trägt keine Bindung mehr.
 * valueCodeableConcept: Extensible-Bindung an das neue ValueSet [Laborergebnis codiert](ValueSet-mii-vs-labor-laborergebnis-codiert.md), das die ValueSets für qualitative und semiquantitative Ergebnisse zusammenfasst. Die ursprünglich vorgesehenen Slices `qualitativ` und `semiquantitativ` entfallen, da sich die beiden ValueSets überschneiden und daher nicht unterscheidbar sind.
 * interpretation: Extensible-Bindung an das neue ValueSet [Interpretation](ValueSet-mii-vs-labor-interpretation.md), eine eingeschränkte Auswahl aus HL7 v3 ObservationInterpretation (`L`, `LU`, `N`, `H`, `HU`). Lokal gebräuchliche Skalen wie `--, -, N, +, ++` bzw. `L N H` bilden darauf ab; jenseits der „Alarm"-Grenzen können zusätzlich die abnormal-Codes `A`, `HH`, `LL` und `AA` verwendet werden.

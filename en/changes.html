@@ -352,7 +352,12 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <h4 id="fhir--content-changes">FHIR / Content Changes:</h4>
 <h5 id="mii_pr_labor_laborbefund-and-mii_pr_labor_laboruntersuchung">MII_PR_Labor_Laborbefund and MII_PR_Labor_Laboruntersuchung</h5>
 <ul>
-  <li>effective[x]: <code class="language-plaintext highlighter-rouge">Period</code> is allowed alongside <code class="language-plaintext highlighter-rouge">dateTime</code>; Must Support applies to both types. The element is not sliced, its element ids are unchanged (issue #140). A period states a collection interval, for example of 24-hour urine. Instances with a <code class="language-plaintext highlighter-rouge">dateTime</code> stay valid; systems processing the data must now be able to handle a period.</li>
+  <li>effective[x]: <code class="language-plaintext highlighter-rouge">Period</code> is allowed alongside <code class="language-plaintext highlighter-rouge">dateTime</code>; Must Support applies to both types. The element is not sliced, its element ids are unchanged (issue #140). A period states a collection interval, for example of 24-hour urine. Instances with a <code class="language-plaintext highlighter-rouge">dateTime</code> stay valid; systems processing the data must now be able to handle a period. On the laboratory test, constraint mii-lab-1 requires the start and end of a period to be given at least to the day, as for a <code class="language-plaintext highlighter-rouge">dateTime</code>.</li>
+</ul>
+
+<h5 id="mii_pr_labor_laboranforderung">MII_PR_Labor_Laboranforderung</h5>
+<ul>
+  <li>code: The binding to <a href="ValueSet-mii-vs-labor-order-codes.html">MII VS Labor Order Codes</a> — LOINC codes for orders — is raised from <code class="language-plaintext highlighter-rouge">example</code> to <code class="language-plaintext highlighter-rouge">preferred</code>. Other codes stay permitted.</li>
 </ul>
 
 <h5 id="mii_pr_labor_laborbefund">MII_PR_Labor_Laborbefund</h5>
@@ -360,14 +365,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Breaking change:</strong> imagingStudy: excluded (<code class="language-plaintext highlighter-rouge">0..0</code>), as in the HL7 Europe Laboratory Report (<code class="language-plaintext highlighter-rouge">DiagnosticReport-eu-lab</code>). A laboratory report does not refer to an ImagingStudy. The element was not Must Support; instances carrying it are no longer valid (issue #141).</li>
 </ul>
 
-<h5 id="mii_pr_labor_laboruntersuchung">MII_PR_Labor_Laboruntersuchung</h5>
-<ul>
-  <li>performer: <strong>NEW</strong> as Must Support, for the performing laboratory (organization). As on the laboratory report, <code class="language-plaintext highlighter-rouge">reference</code> and <code class="language-plaintext highlighter-rouge">identifier</code> are Must Support as well. Cardinality (<code class="language-plaintext highlighter-rouge">0..*</code>) and target types remain those of the base resource (issue #142).</li>
-</ul>
-
 <h5 id="mii_cps_labor_capabilitystatement">MII_CPS_Labor_CapabilityStatement</h5>
 <ul>
-  <li>Observation: search parameter <code class="language-plaintext highlighter-rouge">performer</code> <strong>NEW</strong>, optional (SHOULD). For searches by performing laboratory, the DiagnosticReport search parameter <code class="language-plaintext highlighter-rouge">performer</code> is mandatory (SHALL).</li>
   <li>Observation: search parameters <code class="language-plaintext highlighter-rouge">value-ratio</code> (composite), <code class="language-plaintext highlighter-rouge">value-ratio-numerator</code> and <code class="language-plaintext highlighter-rouge">value-ratio-denominator</code> <strong>NEW</strong>, optional (SHOULD). They are defined in the Meta module; <code class="language-plaintext highlighter-rouge">value-quantity</code> does not cover <code class="language-plaintext highlighter-rouge">valueRatio</code> (issue #123).</li>
 </ul>
 
@@ -385,14 +384,23 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>The laboratory test examples carry <code class="language-plaintext highlighter-rouge">performer.identifier</code>; <code class="language-plaintext highlighter-rouge">performer.display</code> names the referenced example organization. The reference range of the creatinine example carries its unit.</li>
 </ul>
 
+<h5 id="logical-model">Logical Model</h5>
+<ul>
+  <li>MII_LM_Labor: <code class="language-plaintext highlighter-rouge">Laborparameter.Bezeichnung</code> maps to <code class="language-plaintext highlighter-rouge">Observation.code.coding.display</code> instead of <code class="language-plaintext highlighter-rouge">Observation.code.text</code> (issue #119).</li>
+</ul>
+
 <h4 id="implementation-guide">Implementation Guide:</h4>
 <ul>
   <li>The project context (relationships to other modules, microbiology data in the Microbiology module) is now part of the <a href="index.html">home page</a>; the separate page Project Context has been removed.</li>
   <li>The pages Laboratory Report, Laboratory Test and Laboratory Request are dropped; their element notes and the mapping to the logical model appear on the profile pages.</li>
+  <li>UML diagram: the clinical reference time of the laboratory report and the laboratory test is a <code class="language-plaintext highlighter-rouge">dateTime</code> or a <code class="language-plaintext highlighter-rouge">Period</code>; the laboratory test refers to the laboratory request via <code class="language-plaintext highlighter-rouge">basedOn</code>.</li>
   <li><code class="language-plaintext highlighter-rouge">fix:</code> The notes on <code class="language-plaintext highlighter-rouge">category</code> match the profiles: on the laboratory report and the laboratory test only the HL7 category is mandatory, LOINC 26436-6 is permitted; the laboratory request fixes <code class="language-plaintext highlighter-rouge">observation-category</code> <code class="language-plaintext highlighter-rouge">laboratory</code>, not an HL7 v2 code.</li>
   <li>Notes on the laboratory report profile: the clinical reference time must be identical to <code class="language-plaintext highlighter-rouge">Observation.effective[x]</code> only where all tests come from one specimen. A report from several specimens states the period from the earliest to the latest collection (issue #140).</li>
+  <li>Notes on the laboratory report profile: <code class="language-plaintext highlighter-rouge">DiagnosticReport.performer</code> states the laboratory responsible for the report.</li>
   <li>Notes on the laboratory test profile: when <code class="language-plaintext highlighter-rouge">valueRatio</code> is the right type — a genuine ratio such as a titre, numerator 1 — and that rates take <code class="language-plaintext highlighter-rouge">valueQuantity</code> with a composed UCUM unit (issue #123).</li>
+  <li>Notes on the laboratory test profile: the reference range given is the one the laboratory assigns to the patient; further ranges state their kind in <code class="language-plaintext highlighter-rouge">type</code>.</li>
   <li>Notes on the laboratory test profile: a test that was not performed has the status <code class="language-plaintext highlighter-rouge">cancelled</code>, with <code class="language-plaintext highlighter-rouge">dataAbsentReason</code>.</li>
+  <li>Notes on the laboratory test profile: the laboratory's local code should be given as a further coding of <code class="language-plaintext highlighter-rouge">code</code>, beside LOINC, not in <code class="language-plaintext highlighter-rouge">code.text</code> (issue #119).</li>
 </ul>
 
 <h3 id="version-202700-ballot">Version: 2027.0.0-ballot</h3>
@@ -404,8 +412,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <ul>
   <li>All profiles, ValueSets, the CapabilityStatement and the ImplementationGuide resource carry CRMI metadata (shareable, publishable, ValueSets additionally computable), including approval and review date, effective period, version policy, package provenance and contributors. See <a href="metadata.html">Metadata Overview</a>.</li>
   <li>The package id is now <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.laborbefund</code>, which is the id the module is distributed under. The repository previously declared <code class="language-plaintext highlighter-rouge">…kerndatensatz.labor</code>, so a consumer following the packageId stated in the guide could not resolve the package. The canonical is unaffected.</li>
-  <li>Pattern and fixed-value codings use unversioned system URLs; a versioned <code class="language-plaintext highlighter-rouge">system</code> URL would not match in a pattern. The ValueSet compositions remain version-bound.</li>
-  <li>Extension references in <code class="language-plaintext highlighter-rouge">type.profile</code> carry no version either. An extension slice matches on <code class="language-plaintext highlighter-rouge">Extension.url</code>, a <code class="language-plaintext highlighter-rouge">uri</code> without a version in the instance, so a version there fixes something that plays no part in matching. Which package version applies is stated in the dependencies; <code class="language-plaintext highlighter-rouge">pin-canonicals</code> fixes versions in the published output.</li>
   <li><code class="language-plaintext highlighter-rouge">Coding.version</code> is flagged Must Support on <code class="language-plaintext highlighter-rouge">Observation.code</code>, <code class="language-plaintext highlighter-rouge">Observation.valueCodeableConcept</code> and <code class="language-plaintext highlighter-rouge">ServiceRequest.code</code>.</li>
   <li>The Meta module dependency is raised from 2026.0.0 to <code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code>, the version this module is balloted alongside. The CapabilityStatement references that module's Observation <code class="language-plaintext highlighter-rouge">interpretation</code> search parameter.</li>
 </ul>
@@ -415,9 +421,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>category: <code class="language-plaintext highlighter-rouge">category</code> is sliced, open, with one mandatory slice carrying the mandatory HL7 coding — <code class="language-plaintext highlighter-rouge">$v2-0074#LAB</code> on the laboratory report, <code class="language-plaintext highlighter-rouge">$observation-category#laboratory</code> on the laboratory test. LOINC <code class="language-plaintext highlighter-rouge">26436-6</code> stays permitted as a further coding but is no longer required. The slicing deliberately sits on <code class="language-plaintext highlighter-rouge">category</code>, not on <code class="language-plaintext highlighter-rouge">category.coding</code>: <code class="language-plaintext highlighter-rouge">category</code> is <code class="language-plaintext highlighter-rouge">1..*</code>, and constraints below a repeating element apply to every repetition, so on <code class="language-plaintext highlighter-rouge">category.coding</code> every further category would have to repeat the mandatory codes. A laboratory area belongs beside the mandatory slice as its own <code class="language-plaintext highlighter-rouge">category</code> entry. The slice names changed — <code class="language-plaintext highlighter-rouge">v2-lab</code> and <code class="language-plaintext highlighter-rouge">observation-category</code>; in 2026.0.3 they were <code class="language-plaintext highlighter-rouge">lab-category</code>. Names appear in validator messages and in profile diffs. Measured against the category shapes of every release since 2025.0.2, including the microbiology module's: all validate.</li>
 </ul>
 
-<h5 id="mii_pr_labor_laboruntersuchung-1">MII_PR_Labor_Laboruntersuchung</h5>
+<h5 id="mii_pr_labor_laboruntersuchung">MII_PR_Labor_Laboruntersuchung</h5>
 <ul>
-  <li>basedOn: <strong>NEW</strong> on the laboratory test — reference to the laboratory order it is based on. <code class="language-plaintext highlighter-rouge">0..*</code>, constrained to <code class="language-plaintext highlighter-rouge">Reference(ServiceRequest)</code> and flagged Must Support (issue #82). The cardinality stays that of the base profile; <code class="language-plaintext highlighter-rouge">basedOn</code> is mandatory only on the laboratory report, and has been so unchanged since 2025.0.2.</li>
+  <li><strong>Breaking change:</strong> basedOn: <strong>NEW</strong> on the laboratory test — reference to the laboratory order it is based on. <code class="language-plaintext highlighter-rouge">0..*</code>, constrained to <code class="language-plaintext highlighter-rouge">Reference(ServiceRequest)</code> and flagged Must Support (issue #82). The cardinality stays that of the base profile; <code class="language-plaintext highlighter-rouge">basedOn</code> is mandatory only on the laboratory report, and has been so unchanged since 2025.0.2. Instances referring to anything other than a ServiceRequest are no longer valid; the element was not Must Support before.</li>
   <li>code: The binding moves from <code class="language-plaintext highlighter-rouge">code</code> onto the new open slice <code class="language-plaintext highlighter-rouge">code.coding[loinc]</code>, is tightened from <code class="language-plaintext highlighter-rouge">preferred</code> to <code class="language-plaintext highlighter-rouge">extensible</code>, and points at a different IPS ValueSet — <code class="language-plaintext highlighter-rouge">results-laboratory-pathology-observations-uv-ips</code> instead of <code class="language-plaintext highlighter-rouge">results-laboratory-observations-uv-ips</code>. <code class="language-plaintext highlighter-rouge">Observation.code</code> itself no longer carries a binding.</li>
   <li>valueCodeableConcept: Extensible binding to the new ValueSet <a href="ValueSet-mii-vs-labor-laborergebnis-codiert.html">Coded laboratory result</a>, which combines the qualitative and semiquantitative result ValueSets. The slices <code class="language-plaintext highlighter-rouge">qualitativ</code> and <code class="language-plaintext highlighter-rouge">semiquantitativ</code> originally foreseen have been dropped, because the two ValueSets overlap and can therefore not be discriminated.</li>
   <li>interpretation: Extensible binding to the new ValueSet <a href="ValueSet-mii-vs-labor-interpretation.html">Interpretation</a>, a restricted selection from HL7 v3 ObservationInterpretation (<code class="language-plaintext highlighter-rouge">L</code>, <code class="language-plaintext highlighter-rouge">LU</code>, <code class="language-plaintext highlighter-rouge">N</code>, <code class="language-plaintext highlighter-rouge">H</code>, <code class="language-plaintext highlighter-rouge">HU</code>). Locally common scales such as <code class="language-plaintext highlighter-rouge">--, -, N, +, ++</code> or <code class="language-plaintext highlighter-rouge">L N H</code> map onto these; beyond the "alarm" limits the abnormal codes <code class="language-plaintext highlighter-rouge">A</code>, <code class="language-plaintext highlighter-rouge">HH</code>, <code class="language-plaintext highlighter-rouge">LL</code> and <code class="language-plaintext highlighter-rouge">AA</code> may additionally be used.</li>
@@ -446,7 +452,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>The examples are named after what they contain rather than after their resource type: laboratory report and result <em>creatinine</em>, order <em>full blood count</em>, <em>albumin in 24-hour urine</em>, <em>epithelial cells in urine sediment</em>.</li>
 </ul>
 
-<h5 id="logical-model">Logical Model</h5>
+<h5 id="logical-model-1">Logical Model</h5>
 <ul>
   <li>MII_LM_Labor: <code class="language-plaintext highlighter-rouge">experimental</code> set to <code class="language-plaintext highlighter-rouge">false</code>. <code class="language-plaintext highlighter-rouge">status</code> was already <code class="language-plaintext highlighter-rouge">active</code>.</li>
 </ul>
@@ -525,7 +531,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Update of the IPS dependency to 2.0.0</li>
 </ul>
 
-<h5 id="mii_pr_labor_laboruntersuchung-2">MII_PR_Labor_Laboruntersuchung</h5>
+<h5 id="mii_pr_labor_laboruntersuchung-1">MII_PR_Labor_Laboruntersuchung</h5>
 <ul>
   <li>New modifierExtension for interpretation-affecting properties (0..* MS)
     <ul>
@@ -542,7 +548,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>effective[x]: Definition made precise as "clinical reference time"</li>
 </ul>
 
-<h5 id="mii_pr_labor_laboranforderung">MII_PR_Labor_Laboranforderung</h5>
+<h5 id="mii_pr_labor_laboranforderung-1">MII_PR_Labor_Laboranforderung</h5>
 <ul>
   <li>Extended multilingual documentation</li>
 </ul>
@@ -616,7 +622,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Thu, Dec 10, 2026 10:54+0000">2026-12-10</span>
+          Generated <span title="Thu, Dec 10, 2026 11:01+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

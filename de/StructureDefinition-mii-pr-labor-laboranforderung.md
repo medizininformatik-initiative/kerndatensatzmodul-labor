@@ -111,7 +111,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
 | ServiceRequest.status | Fixed value, da nur finale Anforderungen abgebildet werden sollen. |
 | ServiceRequest.intent | Fixed value, ServiceRequest repräsentiert immer die Anforderung der Diagnostik. |
 | ServiceRequest.category | Festes Coding`laboratory`(observation-category), weitere Codings erlaubt. |
-| ServiceRequest.code | CodeableConcept, keine Einschränkungen. Falls angeforderte Laborparameter nicht kodiert vorliegen -> CodeableConcept.text |
+| ServiceRequest.code | Vorzugsweise ein LOINC-Code für Anforderungen aus[MII VS Labor Order Codes](ValueSet-mii-vs-labor-order-codes.md)(Binding preferred); andere Codes sind zulässig. Falls angeforderte Laborparameter nicht kodiert vorliegen -> CodeableConcept.text |
 | ServiceRequest.subject | Bezug zum Patienten muss stets gegeben sein |
 | ServiceRequest.authoredOn | Erstelldatum der Anforderung, falls nicht vorhanden Eingangsdatum der Anforderung |
 | ServiceRequest.specimen | Optionale Referenz, zukünftige Spezifikationen weiterer Kerndatensatzmodule können diesbezüglich Vorgaben ausgestalten. |
@@ -310,7 +310,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10T10:54:30+00:00",
+  "date" : "2026-12-10T11:01:12+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -856,7 +856,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
       "min" : 1,
       "mustSupport" : true,
       "binding" : {
-        "strength" : "example",
+        "strength" : "preferred",
         "valueSet" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/ValueSetOrderCodes"
       }
     },

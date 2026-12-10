@@ -50,7 +50,7 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 ** Summary **
 
 Mandatory: 14 elements(13 nested mandatory elements)
- Must-Support: 75 elements
+ Must-Support: 72 elements
  Fixed: 3 elements
  Prohibited: 1 element
 
@@ -98,7 +98,7 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 ** Summary **
 
 Mandatory: 14 elements(13 nested mandatory elements)
- Must-Support: 75 elements
+ Must-Support: 72 elements
  Fixed: 3 elements
  Prohibited: 1 element
 
@@ -136,16 +136,16 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
 | Observation.identifier | Observation muss eindeutig identifizierbar sein, keine Vorgaben zur Kodierung, Präferenz: 'LOINC CODE_Befundnummer' |
 | Observation.status | Finale & vorläufige Ergebnisse sind zulässig. Eine nicht durchgeführte Untersuchung hat den Status cancelled, mit dataAbsentReason. |
 | Observation.category | Verpflichtende Kategorie`laboratory`(observation-category); weitere Codings und weitere Kategorien erlaubt, z. B. LOINC 26436-6. </br>Keine Vorgabe für Laborgruppen/-bereiche, da hier keine standortübergreifende Abstimmung erfolgt. </br>Für Laborgruppen wird auf das ValueSet[Laborbereich](ValueSet-mii-vs-labor-laborbereich.md)verwiesen. Dieses kann optional verwendet werden. |
-| Observation.code | [IPS LOINC ValueSet](http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips); Zum Teil kann es Sinn machen, zusätzlich zum LOINC den lokalen Bezeichner-Code zu hinterlegen (siehe Terminologien > LOINC-Kodierung am Standort). |
+| Observation.code | LOINC-Code aus dem[IPS LOINC ValueSet](http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips). Zusätzlich soll der lokale Code des Labors als weiteres Coding angegeben werden:`system`ist das Codesystem des Labors,`code`der lokale Code,`display`die lokale Bezeichnung.`code.text`ist dafür nicht vorgesehen. |
 | Observation.subject | Patientenbezug muss stets gegeben sein. |
-| Observation.effective[x] | Untersuchungszeitpunkt (Klinischer Bezugszeitpunkt) der Laboruntersuchung. In der Regel ein dateTime (siehe Constraint mii-lab-1). Wurde die Probe über einen Zeitraum gewonnen, z. B. 24-Stunden-Sammelurin, gibt effectivePeriod den Sammelzeitraum an. Der klinische Bezugszeitpunkt der Laboruntersuchung sollte auf Basis des Laboreingangszeitpunkts (redundant zu Specimen.receivedTime) oder Entnahmezeitpunkt (redundant zu Specimen.collection.collected[x]) oder des klinischen Bezugszeitpunkt des Laborberichts (DiagnosticReport.effective[x]) ermittelt werden. Diese Werte entsprechen am ehestem dem Zeitpunkt zudem die gemessene Eigenschaft im Probenmaterial (e.g. Analytkonzentration) mutmaßlich der Eigenschaft im Patienten entsprach. Per extension QuelleKlinischesBezugsdatum soll spezifiziert werden, ob es sich um einen Entnahme- oder Probeneingangszeitpunkt handelt. |
+| Observation.effective[x] | Untersuchungszeitpunkt (Klinischer Bezugszeitpunkt) der Laboruntersuchung. In der Regel ein dateTime. Wurde die Probe über einen Zeitraum gewonnen, z. B. 24-Stunden-Sammelurin, gibt effectivePeriod den Sammelzeitraum an. Beides wird mindestens taggenau angegeben (Constraint mii-lab-1). Der klinische Bezugszeitpunkt der Laboruntersuchung sollte auf Basis des Laboreingangszeitpunkts (redundant zu Specimen.receivedTime) oder Entnahmezeitpunkt (redundant zu Specimen.collection.collected[x]) oder des klinischen Bezugszeitpunkt des Laborberichts (DiagnosticReport.effective[x]) ermittelt werden. Diese Werte entsprechen am ehestem dem Zeitpunkt zudem die gemessene Eigenschaft im Probenmaterial (e.g. Analytkonzentration) mutmaßlich der Eigenschaft im Patienten entsprach. Per extension QuelleKlinischesBezugsdatum soll spezifiziert werden, ob es sich um einen Entnahme- oder Probeneingangszeitpunkt handelt. |
 | Observation.valueQuantity | UCUM Quantity - verpflichtend, keine abweichende Kodierung zugelassen. |
 | Observation.valueRatio | Nur für Ergebnisse, die ein echtes Verhältnis sind und sich nicht als Menge angeben lassen, typischerweise Titer außerhalb der Mikrobiologie (z. B. ANA 1:160): Zähler 1, Nenner die Verdünnungsstufe, wie im Titer-Profil des Moduls Mikrobiologie. Raten wie eine Ausscheidung pro 24 Stunden werden als valueQuantity mit zusammengesetzter UCUM-Einheit angegeben (z. B. mg/(24.h)). Der Suchparameter value-quantity erfasst kein Verhältnis; dafür führt das CapabilityStatement die value-ratio-Suchparameter des Moduls Meta (SHOULD). |
 | Observation.valueCodeableConcept | Für die Kodierung von semi-quantitativen (0 - +++) Ergebnissen, siehe ValueSet 'Semi_quantitative_Laborergebnisse' |
 | Observation.note | Optionaler Text |
 | Observation.method | Kodierte Methode zur welche verwendet wurde zur Messung von Observation.value. Nur zu befüllen falls Methode nicht implizit in Observation.code enthalten ist (z.B. im LOINC Code). Es wird keine Codierungsempfehlung angegeben, da diese Information meist nicht strukturiert vorliegt in den Quellsystemen. |
 | Observation.specimen | Optionale Referenz; Probeninformationen sind im FHIR-Profil Specimen (Specimen Bioprobe Core) des Erweiterungsmoduls Biobank hinterlegt. |
-| Observation.referenceRange | Sollte - falls vorhanden - als high, low (SimpleQuantity) kodiert werden. Abweichend ansonsten per referenceRange.text. |
+| Observation.referenceRange | Der Referenzbereich, den das Labor diesem Patienten zuordnet, z. B. nach Alter und Geschlecht; auf ihn bezieht sich die Interpretation. Untergrenze und Obergrenze stehen in`low`und`high`, jeweils als Menge mit Einheit (SimpleQuantity); hat der Bereich nur eine Grenze, z. B. „< 5 mg/l“, wird nur diese angegeben. Nur wenn sich der Bereich so nicht angeben lässt, z. B. „negativ“, steht er in`text`. Weitere Bereiche, z. B. ein therapeutischer Bereich, dürfen zusätzlich angegeben werden;`type`gibt dann an, um welchen Bereich es sich handelt. |
 | Observation.component | Observation.hasMember ist im Bereich der klinischen Chemie zu bevorzugen (passendere Semantik). Element ist für die Harmonisierung mit Genetischen Befunden erlaubt. |
 
 ### Zuordnung zum logischen Modell
@@ -349,7 +349,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10T10:54:30+00:00",
+  "date" : "2026-12-10T11:01:12+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -1228,8 +1228,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
       "constraint" : [{
         "key" : "mii-lab-1",
         "severity" : "error",
-        "human" : "Datetime must be at least to day",
-        "expression" : "($this as dateTime).hasValue() implies ($this as dateTime).toString().length() >= 8",
+        "human" : "A date and time, or the start and end of a period, must be given at least to the day",
+        "expression" : "(($this as dateTime).hasValue() implies ($this as dateTime).toString().length() >= 8) and (($this as Period).start.hasValue() implies ($this as Period).start.toString().length() >= 8) and (($this as Period).end.hasValue() implies ($this as Period).end.toString().length() >= 8)",
         "source" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab"
       }],
       "mustSupport" : true
@@ -1349,71 +1349,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.performer",
-      "path" : "Observation.performer",
-      "short" : "Durchführendes Labor",
-      "_short" : {
-        "extension" : [{
-          "extension" : [{
-            "url" : "lang",
-            "valueCode" : "de-DE"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Durchführendes Labor"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        },
-        {
-          "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en-US"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Performing laboratory"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
-      },
-      "definition" : "Organisation (Labor), die die Laboruntersuchung durchgeführt hat.",
-      "_definition" : {
-        "extension" : [{
-          "extension" : [{
-            "url" : "lang",
-            "valueCode" : "de-DE"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Organisation (Labor), die die Laboruntersuchung durchgeführt hat."
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        },
-        {
-          "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en-US"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Organization (laboratory) that performed the laboratory test."
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
-      },
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.performer.reference",
-      "path" : "Observation.performer.reference",
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.performer.identifier",
-      "path" : "Observation.performer.identifier",
       "mustSupport" : true
     },
     {
