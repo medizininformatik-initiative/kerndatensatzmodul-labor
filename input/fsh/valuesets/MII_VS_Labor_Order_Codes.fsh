@@ -18,5 +18,5 @@ Description: "Kodierung von Laboranforderungen"
 * insert CRMIArtifactContributors
 * ^status = #active
 * ^experimental = false
-* ^date = "2023-12-12"
+* ^date = "2026-12-10"
 * include codes from system $loinc where ORDER_OBS regex /Order|Both/

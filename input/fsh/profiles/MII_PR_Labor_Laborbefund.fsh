@@ -25,7 +25,7 @@ Description: "Dieses Profil beschreibt einen Laborbefund in der Medizininformati
 * insert CRMIArtifactContributors
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-10-09"
+* ^date = "2026-12-10"
 * ^purpose = "Dieses Profil beschreibt einen Laborbefund in der Medizininformatik-Initiative."
 * id MS
 * meta MS

@@ -34,7 +34,7 @@ Description: "Dieses Profil beschreibt eine Laborergebnis in der Medizininformat
 * insert Translation(modifierExtension[interpretationsbeeinflussendeEigenschaft] ^definition, en-US, [[Description of interpretation-influencing specimen property]])
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-11-23"
+* ^date = "2026-12-10"
 * ^purpose = "Dieses Profil beschreibt ein Laborergebnis in der Medizininformatik-Initiative."
 * obeys mii-lab-2
 * id MS
