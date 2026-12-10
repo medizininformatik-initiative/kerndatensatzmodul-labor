@@ -35,9 +35,9 @@ For scientists working with MII data.
 
 The module covers:
 
-* the laboratory report grouping the tests of one order ([DiagnosticReport](StructureDefinition-mii-pr-labor-laborbefund.html))
-* the individual laboratory test with its result, interpretation and reference range ([Observation](StructureDefinition-mii-pr-labor-laboruntersuchung.html))
-* the laboratory order the tests were performed for ([ServiceRequest](StructureDefinition-mii-pr-labor-laboranforderung.html))
+* the laboratory report grouping the tests of one order ([`DiagnosticReport`](StructureDefinition-mii-pr-labor-laborbefund.html))
+* the individual laboratory test with its result, interpretation and reference range ([`Observation`](StructureDefinition-mii-pr-labor-laboruntersuchung.html))
+* the laboratory order the tests were performed for ([`ServiceRequest`](StructureDefinition-mii-pr-labor-laboranforderung.html))
 * two extensions: the [source of the clinical reference date](StructureDefinition-mii-ex-labor-quelle-klinisches-bezugsdatum.html) and the [interpretation-affecting property](StructureDefinition-mii-ex-labor-interpretationsbeeinflussende-eigenschaft.html)
 
 The specimen is not profiled here. The module reuses the Biobank module's profile; the mapping is described under [Specimen](specimen.html).

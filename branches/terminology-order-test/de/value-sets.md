@@ -12,7 +12,7 @@ Zusätzlich zu den international verwendeten Terminologien definiert das Modul L
 | | |
 | :--- | :--- |
 | [Laborbereich](ValueSet-mii-vs-labor-laborbereich.md) | Laboruntersuchungen werden in diagnostische Fachbereiche gruppiert. |
-| [Order Codes](ValueSet-mii-vs-labor-order-codes.md) | Kodierung der Beauftragungen von Laboruntersuchungen. |
+| [Order Codes](ValueSet-mii-vs-labor-order-codes.md) | Kodierung von Laboranforderungen. |
 | [Codierte Laborergebnisse](ValueSet-mii-vs-labor-laborergebnis-codiert.md) | Kodierte Laborergebnisse, umfasst qualitative und semiquantitative Ergebnisse. |
 | [Qualitative Laborergebnisse](ValueSet-mii-vs-labor-laborergebnis-qualitativ.md) | Kodierung für qualitative Laborergebnisse. |
 | [Semiquantitative Laborergebnisse](ValueSet-mii-vs-labor-laborergbenis-semiquantitativ.md) | Kodierung für semiquantitative Laborergebnisse. |

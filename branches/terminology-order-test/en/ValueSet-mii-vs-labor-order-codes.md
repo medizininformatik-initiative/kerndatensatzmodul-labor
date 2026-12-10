@@ -12,7 +12,7 @@
 | Active as of 2023-12-12 | *Computable Name*:MII_VS_Labor_Order_Codes |
 
  
-Kodierung der Beauftragungen von Laboruntersuchungen 
+Kodierung von Laboranforderungen 
 
  **References** 
 
@@ -185,7 +185,7 @@ Kodierung der Beauftragungen von Laboruntersuchungen
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Kodierung der Beauftragungen von Laboruntersuchungen",
+  "description" : "Kodierung von Laboranforderungen",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

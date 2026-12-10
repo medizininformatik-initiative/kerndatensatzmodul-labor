@@ -56,11 +56,11 @@ Data model: The laboratory receipt time is modelled as a property of the specime
 
 #### Request time
 
-Description: Time at which a request (laboratory order, `ServiceRequest`) for a laboratory test was sent or — if that is not available — the time at which this request reached the laboratory.
+Description: Time at which the laboratory order (`ServiceRequest`) for a laboratory test was sent or — if that is not available — the time at which this order reached the laboratory.
 
-Interpretation: As a rule this is the earliest documented point in time of a laboratory test, but in the case of add-on requests it can also fall after the blood draw, by days or even weeks.
+Interpretation: As a rule this is the earliest documented point in time of a laboratory test, but in the case of add-on orders it can also fall after the blood draw, by days or even weeks.
 
-Depending on the kind of request (electronic and ahead of the specimen's arrival, or on paper and almost simultaneous with the specimen's receipt) and on whether add-on request times are documented, this timestamp can be interpreted only very heterogeneously and site-dependently. It is usually less relevant for clinical questions, but can be used for questions of process optimisation or plausibility checking.
+Depending on the kind of order (electronic and ahead of the specimen's arrival, or on paper and almost simultaneous with the specimen's receipt) and on whether the request times of add-on orders are documented, this timestamp can be interpreted only very heterogeneously and site-dependently. It is usually less relevant for clinical questions, but can be used for questions of process optimisation or plausibility checking.
 
 Data model: Modelled as a property of the laboratory order (`ServiceRequest`).
 

@@ -236,7 +236,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
   "title" : "MII IG Laborbefund",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10T12:48:57+00:00",
+  "date" : "2026-12-10T12:55:50+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -1938,7 +1938,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "ValueSet/mii-vs-labor-order-codes"
       },
       "name" : "MII VS Labor Order Codes",
-      "description" : "Kodierung der Beauftragungen von Laboruntersuchungen",
+      "description" : "Kodierung von Laboranforderungen",
       "exampleBoolean" : false
     },
     {

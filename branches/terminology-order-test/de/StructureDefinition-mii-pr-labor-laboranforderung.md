@@ -310,7 +310,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10T12:48:57+00:00",
+  "date" : "2026-12-10T12:55:50+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -828,7 +828,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Ein LOINC Code für den Laborparameter bzw. Labortest, der beauftragt wurde.",
+      "definition" : "Ein LOINC Code für den Laborparameter bzw. Labortest, der angefordert wurde.",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -837,7 +837,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
           },
           {
             "url" : "content",
-            "valueString" : "Ein LOINC Code für den Laborparameter bzw. Labortest, der beauftragt wurde."
+            "valueString" : "Ein LOINC Code für den Laborparameter bzw. Labortest, der angefordert wurde."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },

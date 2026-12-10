@@ -392,11 +392,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h4 id="request-time">Request time</h4>
 
-<p>Description: Time at which a request (laboratory order, <code class="language-plaintext highlighter-rouge">ServiceRequest</code>) for a laboratory test was sent or — if that is not available — the time at which this request reached the laboratory.</p>
+<p>Description: Time at which the laboratory order (<code class="language-plaintext highlighter-rouge">ServiceRequest</code>) for a laboratory test was sent or — if that is not available — the time at which this order reached the laboratory.</p>
 
-<p>Interpretation: As a rule this is the earliest documented point in time of a laboratory test, but in the case of add-on requests it can also fall after the blood draw, by days or even weeks.</p>
+<p>Interpretation: As a rule this is the earliest documented point in time of a laboratory test, but in the case of add-on orders it can also fall after the blood draw, by days or even weeks.</p>
 
-<p>Depending on the kind of request (electronic and ahead of the specimen's arrival, or on paper and almost simultaneous with the specimen's receipt) and on whether add-on request times are documented, this timestamp can be interpreted only very heterogeneously and site-dependently. It is usually less relevant for clinical questions, but can be used for questions of process optimisation or plausibility checking.</p>
+<p>Depending on the kind of order (electronic and ahead of the specimen's arrival, or on paper and almost simultaneous with the specimen's receipt) and on whether the request times of add-on orders are documented, this timestamp can be interpreted only very heterogeneously and site-dependently. It is usually less relevant for clinical questions, but can be used for questions of process optimisation or plausibility checking.</p>
 
 <p>Data model: Modelled as a property of the laboratory order (<code class="language-plaintext highlighter-rouge">ServiceRequest</code>).</p>
 
@@ -500,7 +500,7 @@ The test time is not meant to be the time of the actual measurement, however, an
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Thu, Dec 10, 2026 12:48+0000">2026-12-10</span>
+          Generated <span title="Thu, Dec 10, 2026 12:55+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
