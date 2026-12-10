@@ -25,6 +25,9 @@
 - Das Beispiel aus dem 24-Stunden-Sammelurin gibt seinen Sammelzeitraum als `effectivePeriod` an, der Befund den Zeitraum von der frühesten bis zur spätesten Entnahme.
 - Die Beispiele der Laboruntersuchung tragen `performer.identifier`; `performer.display` nennt die referenzierte Beispiel-Organisation. Der Referenzbereich des Kreatinin-Beispiels trägt seine Einheit.
 
+##### Terminologie:
+- LOINC ist auf Version 2.83 statt 2.82 festgelegt, gemeinsam mit dem Modul Mikrobiologie, damit beide Module gegen dieselbe LOINC-Version expandieren. Die ValueSets MII_VS_Labor_Laborbereich und MII_VS_Labor_Order_Codes binden LOINC 2.83 ein; die Expansionsparameter (`system-version`, `force-system-version`) und `Coding.version` in den Beispielen nennen 2.83. Alle in diesem Modul aufgeführten LOINC-Codes sind in 2.83 aktiv, keiner mit geändertem Display.
+
 ##### Logisches Modell
 - MII_LM_Labor entspricht den Profilen und dem UML-Diagramm (Issue #165):
   - `KlinischerBezugszeitpunkt[x]` an Laborbefund und Laboruntersuchung sowie `EntAbnahmezeitpunkt[x]` an der Probe sind ein `dateTime` oder ein `Period`; `KlinischerBezugszeitraum` entfällt.
