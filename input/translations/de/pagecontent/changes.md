@@ -26,7 +26,12 @@
 - Die Beispiele der Laboruntersuchung tragen `performer.identifier`; `performer.display` nennt die referenzierte Beispiel-Organisation. Der Referenzbereich des Kreatinin-Beispiels trägt seine Einheit.
 
 ##### Logisches Modell
-- MII_LM_Labor: `Laborparameter.Bezeichnung` wird auf `Observation.code.coding.display` abgebildet statt auf `Observation.code.text` (Issue #119).
+- MII_LM_Labor entspricht den Profilen und dem UML-Diagramm (Issue #165):
+  - `KlinischerBezugszeitpunkt[x]` an Laborbefund und Laboruntersuchung sowie `EntAbnahmezeitpunkt[x]` an der Probe sind ein `dateTime` oder ein `Period`; `KlinischerBezugszeitraum` entfällt.
+  - `Laboruntersuchung.Untersuchungszeitpunkt` entfällt: Der Untersuchungszeitpunkt ist der klinische Bezugszeitpunkt der Laboruntersuchung (`KlinischerBezugszeitpunkt[x]`), siehe [Laborzeitstempel](laboratory-timestamps.html).
+  - `Laboruntersuchung.Messwert[x]` hat die Typen von `Observation.value[x]`.
+  - Neues Element `Laborbefund.Labor`, abgebildet auf `DiagnosticReport.performer`.
+- Mapping korrigiert: `Laborparameter` auf `Observation.code`, `KlinischerBezugszeitpunkt[x]` auf `Observation.effective[x]` statt auf seine Quell-Extension, `Messwert[x]` auf `Observation.value[x]`, Entnahmezeitpunkt und Körperstelle der Probe auf `Specimen.collection`, der Probenkommentar auf `Specimen.note`. `Laborparameter.Bezeichnung` wird auf `Observation.code.coding.display` abgebildet statt auf `Observation.code.text` (Issue #119), an der Laboranforderung auf `ServiceRequest.code.coding.display`.
 
 #### Implementation Guide:
 - Der Projektkontext (Bezüge zu anderen Modulen, mikrobiologische Daten im Modul Mikrobiologie) steht jetzt auf der [Startseite](index.html); die eigene Seite Projektkontext entfällt.
