@@ -22,6 +22,9 @@ Changes compared to the ballot version 2027.0.0-ballot.
 - The 24-hour urine example states its collection period as `effectivePeriod`, the report the period from the earliest to the latest collection.
 - The laboratory test examples carry `performer.identifier`; `performer.display` names the referenced example organization. The reference range of the creatinine example carries its unit.
 
+##### Logical Model
+- MII_LM_Labor: `Laborparameter.Bezeichnung` maps to `Observation.code.coding.display` instead of `Observation.code.text` (issue #119).
+
 #### Implementation Guide:
 - The project context (relationships to other modules, microbiology data in the Microbiology module) is now part of the [home page](index.html); the separate page Project Context has been removed.
 - The pages Laboratory Report, Laboratory Test and Laboratory Request are dropped; their element notes and the mapping to the logical model appear on the profile pages.
@@ -30,6 +33,7 @@ Changes compared to the ballot version 2027.0.0-ballot.
 - Notes on the laboratory report profile: `DiagnosticReport.performer` states the laboratory responsible for the report.
 - Notes on the laboratory test profile: when `valueRatio` is the right type — a genuine ratio such as a titre, numerator 1 — and that rates take `valueQuantity` with a composed UCUM unit (issue #123).
 - Notes on the laboratory test profile: a test that was not performed has the status `cancelled`, with `dataAbsentReason`.
+- Notes on the laboratory test profile: the laboratory's local code should be given as a further coding of `code`, beside LOINC, not in `code.text` (issue #119).
 
 ### Version: 2027.0.0-ballot
 
