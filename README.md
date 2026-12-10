@@ -24,6 +24,18 @@ Das vorliegende Projekt beschreibt die FHIR-Spezifikation des Basismoduls 'Labor
 Alle veröffentlichen FHIR-Artefakte innerhalb des Projektes verfügen über einen Status durch welchen der jeweilige Reifegrad abgeleitet werden kann.
 Profile mit dem Status 'Draft' wurden noch nicht ballotiert und können noch diversen und substantiellen Änderungen unterliegen. Verpflichtende und ballotierte Ergebnisse sind unter dem Tab 'Packages' zu finden.
 
+### Lokal bauen
+
+Mit denselben Versionen von IG Publisher und SUSHI, die die CI verwendet:
+
+```sh
+scripts/build-local.sh
+```
+
+Das Skript liest die Versionen aus `.github/workflows/ig-publisher.yml`, lädt den IG Publisher nach `input-cache/` und prüft dessen Prüfsumme. `scripts/build-local.sh --sushi-only` führt nur SUSHI aus, `--tx <url>` wählt den Terminologieserver.
+
+Die Skripte von HL7 (`_build`, `_genonce`, `_gencontinuous`, `_updatePublisher`) gehören nicht ins Repository: Seit Version 3.0.6 meldet der IG Publisher Skripte im Wurzelverzeichnis eines IG als Fehler, und eine künftige Version bricht den Build dort ab. Wer sie verwenden möchte, lädt sie aus [HL7/ig-publisher-scripts](https://github.com/HL7/ig-publisher-scripts); `.gitignore` hält sie aus dem Repository heraus.
+
 ### Mitwirkungs- und Kommentierungsmöglichkeiten
 
 * Kommentareinreichung via [GitHub](https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor)
