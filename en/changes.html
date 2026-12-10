@@ -386,7 +386,15 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h5 id="logical-model">Logical Model</h5>
 <ul>
-  <li>MII_LM_Labor: <code class="language-plaintext highlighter-rouge">Laborparameter.Bezeichnung</code> maps to <code class="language-plaintext highlighter-rouge">Observation.code.coding.display</code> instead of <code class="language-plaintext highlighter-rouge">Observation.code.text</code> (issue #119).</li>
+  <li>MII_LM_Labor follows the profiles and the UML diagram (issue #165):
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">KlinischerBezugszeitpunkt[x]</code> on the laboratory report and the laboratory test, and <code class="language-plaintext highlighter-rouge">EntAbnahmezeitpunkt[x]</code> on the specimen, are a <code class="language-plaintext highlighter-rouge">dateTime</code> or a <code class="language-plaintext highlighter-rouge">Period</code>; <code class="language-plaintext highlighter-rouge">KlinischerBezugszeitraum</code> is removed.</li>
+      <li><code class="language-plaintext highlighter-rouge">Laboruntersuchung.Untersuchungszeitpunkt</code> is removed: the test time is the clinical reference time of the laboratory test (<code class="language-plaintext highlighter-rouge">KlinischerBezugszeitpunkt[x]</code>), see <a href="laboratory-timestamps.html">Laboratory Timestamps</a>.</li>
+      <li><code class="language-plaintext highlighter-rouge">Laboruntersuchung.Messwert[x]</code> takes the types of <code class="language-plaintext highlighter-rouge">Observation.value[x]</code>.</li>
+      <li>New element <code class="language-plaintext highlighter-rouge">Laborbefund.Labor</code>, mapped to <code class="language-plaintext highlighter-rouge">DiagnosticReport.performer</code>.</li>
+    </ul>
+  </li>
+  <li>Mapping corrected: <code class="language-plaintext highlighter-rouge">Laborparameter</code> to <code class="language-plaintext highlighter-rouge">Observation.code</code>, <code class="language-plaintext highlighter-rouge">KlinischerBezugszeitpunkt[x]</code> to <code class="language-plaintext highlighter-rouge">Observation.effective[x]</code> instead of its source extension, <code class="language-plaintext highlighter-rouge">Messwert[x]</code> to <code class="language-plaintext highlighter-rouge">Observation.value[x]</code>, collection time and body site of the specimen to <code class="language-plaintext highlighter-rouge">Specimen.collection</code>, the specimen comment to <code class="language-plaintext highlighter-rouge">Specimen.note</code>. <code class="language-plaintext highlighter-rouge">Laborparameter.Bezeichnung</code> maps to <code class="language-plaintext highlighter-rouge">Observation.code.coding.display</code> instead of <code class="language-plaintext highlighter-rouge">Observation.code.text</code> (issue #119), on the request to <code class="language-plaintext highlighter-rouge">ServiceRequest.code.coding.display</code>.</li>
 </ul>
 
 <h4 id="implementation-guide">Implementation Guide:</h4>
@@ -622,7 +630,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Thu, Dec 10, 2026 11:16+0000">2026-12-10</span>
+          Generated <span title="Thu, Dec 10, 2026 12:22+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

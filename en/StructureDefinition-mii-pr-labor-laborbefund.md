@@ -55,9 +55,9 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
 | :--- | :--- |
 | DiagnosticReport.identifier | Laborbefund.Identifikation |
 | DiagnosticReport.status | Laborbefund.Status |
-| DiagnosticReport.effective[x] | Laborbefund.KlinischesBezugsdatum |
-| DiagnosticReport.effective[x] | Laborbefund.KlinischerBezugszeitpunkt |
+| DiagnosticReport.effective[x] | Laborbefund.KlinischerBezugszeitpunkt[x] |
 | DiagnosticReport.issued | Laborbefund.Dokumentationsdatum |
+| DiagnosticReport.performer | Laborbefund.Labor |
 | DiagnosticReport.specimen | Laborbefund.Probenmaterial |
 
 
@@ -244,7 +244,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10T11:16:38+00:00",
+  "date" : "2026-12-10T12:22:24+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

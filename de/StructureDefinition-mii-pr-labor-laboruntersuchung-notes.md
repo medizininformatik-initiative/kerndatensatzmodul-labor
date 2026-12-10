@@ -28,9 +28,9 @@
 | Observation.category      | Laborbefund.Laboruntersuchung.Bereich |
 | Observation.category      | Laborbefund.Laboruntersuchung.Gruppe|
 | Observation.code      | Laborbefund.Laboruntersuchung.Laborparameter|
-| Observation.effective[x]       | Laborbefund.Laboruntersuchung.Untersuchungszeitpunkt|
+| Observation.effective[x]       | Laborbefund.Laboruntersuchung.KlinischerBezugszeitpunkt[x]|
 | Observation.issued       | Laborbefund.Laboruntersuchung.Dokumentationsdatum |
-| Observation.valueQuantity       | Laborbefund.Laboruntersuchung.Messwert |
+| Observation.value[x]       | Laborbefund.Laboruntersuchung.Messwert[x] |
 | Observation.interpretation       | Laborbefund.Laboruntersuchung.Interpretation |
 | Observation.note       | Laborbefund.Laboruntersuchung.Kommentar |
 | Observation.method       | Laborbefund.Laboruntersuchung.Untersuchungsmethode|

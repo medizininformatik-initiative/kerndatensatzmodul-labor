@@ -41,7 +41,13 @@ Changes compared to the ballot version 2027.0.0-ballot.
 
 ##### Logical Model
 
-* MII_LM_Labor: `Laborparameter.Bezeichnung` maps to `Observation.code.coding.display` instead of `Observation.code.text` (issue #119).
+* MII_LM_Labor follows the profiles and the UML diagram (issue #165): 
+* `KlinischerBezugszeitpunkt[x]` on the laboratory report and the laboratory test, and `EntAbnahmezeitpunkt[x]` on the specimen, are a `dateTime` or a `Period`; `KlinischerBezugszeitraum` is removed.
+* `Laboruntersuchung.Untersuchungszeitpunkt` is removed: the test time is the clinical reference time of the laboratory test (`KlinischerBezugszeitpunkt[x]`), see [Laboratory Timestamps](laboratory-timestamps.md).
+* `Laboruntersuchung.Messwert[x]` takes the types of `Observation.value[x]`.
+* New element `Laborbefund.Labor`, mapped to `DiagnosticReport.performer`.
+ 
+* Mapping corrected: `Laborparameter` to `Observation.code`, `KlinischerBezugszeitpunkt[x]` to `Observation.effective[x]` instead of its source extension, `Messwert[x]` to `Observation.value[x]`, collection time and body site of the specimen to `Specimen.collection`, the specimen comment to `Specimen.note`. `Laborparameter.Bezeichnung` maps to `Observation.code.coding.display` instead of `Observation.code.text` (issue #119), on the request to `ServiceRequest.code.coding.display`.
 
 #### Implementation Guide:
 

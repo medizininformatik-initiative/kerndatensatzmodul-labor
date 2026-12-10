@@ -157,9 +157,9 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
 | Observation.category | Laborbefund.Laboruntersuchung.Bereich |
 | Observation.category | Laborbefund.Laboruntersuchung.Gruppe |
 | Observation.code | Laborbefund.Laboruntersuchung.Laborparameter |
-| Observation.effective[x] | Laborbefund.Laboruntersuchung.Untersuchungszeitpunkt |
+| Observation.effective[x] | Laborbefund.Laboruntersuchung.KlinischerBezugszeitpunkt[x] |
 | Observation.issued | Laborbefund.Laboruntersuchung.Dokumentationsdatum |
-| Observation.valueQuantity | Laborbefund.Laboruntersuchung.Messwert |
+| Observation.value[x] | Laborbefund.Laboruntersuchung.Messwert[x] |
 | Observation.interpretation | Laborbefund.Laboruntersuchung.Interpretation |
 | Observation.note | Laborbefund.Laboruntersuchung.Kommentar |
 | Observation.method | Laborbefund.Laboruntersuchung.Untersuchungsmethode |
@@ -349,7 +349,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10T11:16:38+00:00",
+  "date" : "2026-12-10T12:22:24+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

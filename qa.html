@@ -47,7 +47,7 @@
 </head>
 <body style="margin: 20px; background-color: #ffffff">
  <h1>Validation Results for MII_IG_Labor</h1>
- <p>Generated Thu Dec 10 11:19:37 UTC 2026, FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci (canonical = <a href="https://www.medizininformatik-initiative.de/fhir/core/modul-labor">https://www.medizininformatik-initiative.de/fhir/core/modul-labor</a> (<a href="https://www.medizininformatik-initiative.de/fhir/core/modul-labor/history.html">history</a>)). See <a href="qa.min.html">Errors Only</a> &amp; <a href="qa-ipreview.html">IP</a></p>
+ <p>Generated Thu Dec 10 12:25:47 UTC 2026, FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci (canonical = <a href="https://www.medizininformatik-initiative.de/fhir/core/modul-labor">https://www.medizininformatik-initiative.de/fhir/core/modul-labor</a> (<a href="https://www.medizininformatik-initiative.de/fhir/core/modul-labor/history.html">history</a>)). See <a href="qa.min.html">Errors Only</a> &amp; <a href="qa-ipreview.html">IP</a></p>
 <table class="grid"> <tr><td colspan=2><b>Quality Checks</b></td></tr>
  <tr><td>Publisher Version:</td><td><span style="background-color: #ffcccc">IG Publisher Version: v2.3.2, which is out of date. The current version is v3.0.11 <a href="https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar">Download Latest</a></span></td></tr>
  <tr><td>Publication Code:</td><td>n/a<span style="color: maroon; font-weight: bold"> </span>. PackageId = de.medizininformatikinitiative.kerndatensatz.laborbefund, Canonical = https://www.medizininformatik-initiative.de/fhir/core/modul-labor</td></tr>
@@ -124,11 +124,11 @@ hl7.fhir.r4.core#4.0.1:     <a href="http://hl7.org/fhir/R4/codesystem-guide-par
  (2 uses),     <code>category</code>
  (2 uses),     <code>status</code>
  (2 uses),     <code>intent</code>
- (2 uses),     <a href="http://hl7.org/fhir/R4/servicerequest.html">ServiceRequest</a>
+ (2 uses),     <a href="http://hl7.org/fhir/R4/organization.html">Organization</a>
+ (11 uses),     <a href="http://hl7.org/fhir/R4/servicerequest.html">ServiceRequest</a>
  (8 uses),     <a href="http://hl7.org/fhir/R4/valueset-common-tags.html">CommonTags</a>
  (3 uses),     <a href="http://hl7.org/fhir/R4/valueset-languages.html">CommonLanguages</a>
- (3 uses),     <a href="http://hl7.org/fhir/R4/organization.html">Organization</a>
- (8 uses),     <a href="http://hl7.org/fhir/R4/activitydefinition.html">ActivityDefinition</a>
+ (3 uses),     <a href="http://hl7.org/fhir/R4/activitydefinition.html">ActivityDefinition</a>
  (1 uses),     <a href="http://hl7.org/fhir/R4/plandefinition.html">PlanDefinition</a>
  (1 uses),     <a href="http://hl7.org/fhir/R4/careplan.html">CarePlan</a>
  (2 uses),     <a href="http://hl7.org/fhir/R4/medicationrequest.html">MedicationRequest</a>
@@ -191,7 +191,7 @@ hl7.fhir.uv.extensions.r4#5.3.0:     <a href="http://hl7.org/fhir/extensions/5.3
  <tr><td>IPA Comparison:</td><td> n/a</td></tr>
  <tr><td>IPS Comparison:</td><td> n/a</td></tr>
  <tr><td>Validation Flags:</td><td> On: autoLoad; Off: hintAboutNonMustSupport, anyExtensionsAllowed, checkAggregation, showReferenceMessages, noExperimentalContent, displayWarnings</td></tr>
- <tr><td>Summary:</td><td> errors = 0, warn = 35, info = 86, broken links = 0, pinned = 676 (all) (in manifest Parameters/mii-param-labor-manifest).  <button onclick="toggleCodes()">Show Message Ids</button></td></tr>
+ <tr><td>Summary:</td><td> errors = 0, warn = 35, info = 86, broken links = 0, pinned = 678 (all) (in manifest Parameters/mii-param-labor-manifest).  <button onclick="toggleCodes()">Show Message Ids</button></td></tr>
 </table>
  <table class="grid">
    <tr>
@@ -831,13 +831,13 @@ hl7.fhir.uv.extensions.r4#5.3.0:     <a href="http://hl7.org/fhir/extensions/5.3
      <td><b>Path</b></td><td><b>Severity</b></td><td><b>Message</b></td><td><b>Validating</b></td>
    </tr>
    <tr style="background-color: #ffffe6">
-     <td><b>StructureDefinition&#8203;.extension[9]&#8203;.value&#8203;.ofType(CodeableConcept) (l1&#8203;/c228209)</b></td><td><b>information</b></td><td><b>Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d</b> (from <a href="qa-txservers.html#http://127.0.0.1:8090/fhir">http://127.0.0.1:8090/fhir</a>) <span class="code-value code-hidden" style="font-size: 8px; color: navy"></span></td><td><a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablestructuredefinition.html">CRMI Shareable StructureDefinition</a></td>
+     <td><b>StructureDefinition&#8203;.extension[9]&#8203;.value&#8203;.ofType(CodeableConcept) (l1&#8203;/c280531)</b></td><td><b>information</b></td><td><b>Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d</b> (from <a href="qa-txservers.html#http://127.0.0.1:8090/fhir">http://127.0.0.1:8090/fhir</a>) <span class="code-value code-hidden" style="font-size: 8px; color: navy"></span></td><td><a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablestructuredefinition.html">CRMI Shareable StructureDefinition</a></td>
    </tr>
    <tr style="background-color: #ffffe6">
-     <td><b>StructureDefinition&#8203;.extension[10]&#8203;.value&#8203;.ofType(CodeableConcept) (l1&#8203;/c228390)</b></td><td><b>information</b></td><td><b>Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d</b> (from <a href="qa-txservers.html#http://127.0.0.1:8090/fhir">http://127.0.0.1:8090/fhir</a>) <span class="code-value code-hidden" style="font-size: 8px; color: navy"></span></td><td><a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablestructuredefinition.html">CRMI Shareable StructureDefinition</a></td>
+     <td><b>StructureDefinition&#8203;.extension[10]&#8203;.value&#8203;.ofType(CodeableConcept) (l1&#8203;/c280712)</b></td><td><b>information</b></td><td><b>Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d</b> (from <a href="qa-txservers.html#http://127.0.0.1:8090/fhir">http://127.0.0.1:8090/fhir</a>) <span class="code-value code-hidden" style="font-size: 8px; color: navy"></span></td><td><a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablestructuredefinition.html">CRMI Shareable StructureDefinition</a></td>
    </tr>
    <tr style="background-color: #ffebcc">
-     <td><b>StructureDefinition&#8203;.jurisdiction[0]&#8203;.coding[0]&#8203;.system (l1&#8203;/c230290)</b></td><td><b>warning</b></td><td><b>A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated</b> (from <a href="qa-txservers.html#http://127.0.0.1:8090/fhir">http://127.0.0.1:8090/fhir</a>, see <a href="qa-tx.html#l89">log</a>) <span class="code-value code-hidden" style="font-size: 8px; color: navy">UNKNOWN_CODESYSTEM</span></td><td><a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablestructuredefinition.html">CRMI Shareable StructureDefinition</a></td>
+     <td><b>StructureDefinition&#8203;.jurisdiction[0]&#8203;.coding[0]&#8203;.system (l1&#8203;/c282612)</b></td><td><b>warning</b></td><td><b>A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated</b> (from <a href="qa-txservers.html#http://127.0.0.1:8090/fhir">http://127.0.0.1:8090/fhir</a>, see <a href="qa-tx.html#l89">log</a>) <span class="code-value code-hidden" style="font-size: 8px; color: navy">UNKNOWN_CODESYSTEM</span></td><td><a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareablestructuredefinition.html">CRMI Shareable StructureDefinition</a></td>
    </tr>
    <tr style="background-color: #ffffe6">
      <td><b>Resource</b></td><td><b>information</b></td><td><b>The resource StructureDefinition/mii-lm-labor could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html#ig-parameters-auto-oid-root)</b> <span class="code-value code-hidden" style="font-size: 8px; color: navy"></span></td><td>--</td>
@@ -1759,7 +1759,7 @@ hl7.fhir.uv.extensions.r4#5.3.0:     <a href="http://hl7.org/fhir/extensions/5.3
  <li>%does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-% <span style="color: navy">(357 uses)</span></li>
 </ul>
 <p><b>Quittung fuer pin-canonicals: pin-all - der Publisher meldet jede Referenz, die er auf eine Version festlegt.</b></p><ul>
- <li>%Pinned the version of% <span style="color: navy">(676 uses)</span></li>
+ <li>%Pinned the version of% <span style="color: navy">(678 uses)</span></li>
 </ul>
 <a name="sorted"> </a>
 <p><b>Errors sorted by type</b></p>

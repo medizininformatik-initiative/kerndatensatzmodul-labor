@@ -224,7 +224,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-labor
   "title" : "MII LM Labor",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10T11:16:38+00:00",
+  "date" : "2026-12-10T12:22:24+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -289,14 +289,17 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-labor
       }]
     },
     {
-      "id" : "Laborbefund.KlinischerBezugszeitpunkt",
-      "path" : "Laborbefund.KlinischerBezugszeitpunkt",
+      "id" : "Laborbefund.KlinischerBezugszeitpunkt[x]",
+      "path" : "Laborbefund.KlinischerBezugszeitpunkt[x]",
       "short" : "Zeitpunkt, zu dem die gemessene Eigenschaft im Probenmaterial (e.g. Analytkonzentration) mutmaßlich der Eigenschaft im Patienten entsprach. Wenn der Zeitpunkt der Probenentnahme angegeben ist, wird dieses Datum verwendet. Andernfalls wird behelfsmäßig der Probeneingang im Labor gewählt. Das \"Gültigkeitsdatum\" ist wichtig um verschiedene Analysen im Zeitverlauf sortieren zu können.",
-      "definition" : "Zeitpunkt, zu dem die gemessene Eigenschaft im Probenmaterial (e.g. Analytkonzentration) mutmaßlich der Eigenschaft im Patienten entsprach. Wenn der Zeitpunkt der Probenentnahme angegeben ist, wird dieses Datum verwendet. Andernfalls wird behelfsmäßig der Probeneingang im Labor gewählt. Das \"Gültigkeitsdatum\" ist wichtig um verschiedene Analysen im Zeitverlauf sortieren zu können.",
+      "definition" : "Zeitpunkt, zu dem die gemessene Eigenschaft im Probenmaterial (e.g. Analytkonzentration) mutmaßlich der Eigenschaft im Patienten entsprach. Wenn der Zeitpunkt der Probenentnahme angegeben ist, wird dieses Datum verwendet. Andernfalls wird behelfsmäßig der Probeneingang im Labor gewählt. Das \"Gültigkeitsdatum\" ist wichtig um verschiedene Analysen im Zeitverlauf sortieren zu können. Wurde die Probe über einen Zeitraum gewonnen (z. B. 24-Stunden-Sammelurin) oder stammen die Untersuchungen aus mehreren Proben, ist es ein Zeitraum.",
       "min" : 1,
       "max" : "1",
       "type" : [{
         "code" : "dateTime"
+      },
+      {
+        "code" : "Period"
       }],
       "mapping" : [{
         "identity" : "FHIR",
@@ -316,6 +319,22 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-labor
       "mapping" : [{
         "identity" : "FHIR",
         "map" : "DiagnosticReport.issued"
+      }]
+    },
+    {
+      "id" : "Laborbefund.Labor",
+      "path" : "Laborbefund.Labor",
+      "short" : "Labor, das für den Laborbefund verantwortlich ist",
+      "definition" : "Labor, das für den Laborbefund verantwortlich ist",
+      "min" : 0,
+      "max" : "*",
+      "type" : [{
+        "code" : "Reference",
+        "targetProfile" : ["http://hl7.org/fhir/StructureDefinition/Organization"]
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "DiagnosticReport.performer"
       }]
     },
     {
@@ -349,18 +368,21 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-labor
       }]
     },
     {
-      "id" : "Laborbefund.Probenmaterial.EntAbnahmezeitpunkt",
-      "path" : "Laborbefund.Probenmaterial.EntAbnahmezeitpunkt",
+      "id" : "Laborbefund.Probenmaterial.EntAbnahmezeitpunkt[x]",
+      "path" : "Laborbefund.Probenmaterial.EntAbnahmezeitpunkt[x]",
       "short" : "Zeitpunkt der Ent- / Abnahme der Probe",
       "definition" : "Zeitpunkt der Ent- / Abnahme der Probe",
       "min" : 0,
       "max" : "*",
       "type" : [{
         "code" : "dateTime"
+      },
+      {
+        "code" : "Period"
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Specimen.collectedDateTime"
+        "map" : "Specimen.collection.collected[x]"
       }]
     },
     {
@@ -405,7 +427,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-labor
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Specimen.bodySite"
+        "map" : "Specimen.collection.bodySite"
       }]
     },
     {
@@ -585,7 +607,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-labor
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Observation.valueQuantity"
+        "map" : "Observation.code"
       }]
     },
     {
@@ -604,18 +626,21 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-labor
       }]
     },
     {
-      "id" : "Laborbefund.Laboruntersuchung.KlinischerBezugszeitpunkt",
-      "path" : "Laborbefund.Laboruntersuchung.KlinischerBezugszeitpunkt",
-      "short" : "Zeitpunkt, zu dem die gemessene Eigenschaft im Probenmaterial (e.g. Analytkonzentration) mutmaßlich der Eigenschaft im Patienten entsprach. Wenn der Zeitpunkt der Probenentnahme angegeben ist, wird dieses Datum verwendet. Andernfalls wird behelfsmäßig der Probeneingang im Labor gewählt. Das \"Gültigkeitsdatum\" ist wichtig um verschiedene Analysen im Zeitverlauf sortieren zu können.",
-      "definition" : "Zeitpunkt, zu dem die gemessene Eigenschaft im Probenmaterial (e.g. Analytkonzentration) mutmaßlich der Eigenschaft im Patienten entsprach. Wenn der Zeitpunkt der Probenentnahme angegeben ist, wird dieses Datum verwendet. Andernfalls wird behelfsmäßig der Probeneingang im Labor gewählt. Das \"Gültigkeitsdatum\" ist wichtig um verschiedene Analysen im Zeitverlauf sortieren zu können.",
+      "id" : "Laborbefund.Laboruntersuchung.KlinischerBezugszeitpunkt[x]",
+      "path" : "Laborbefund.Laboruntersuchung.KlinischerBezugszeitpunkt[x]",
+      "short" : "Untersuchungszeitpunkt (klinischer Bezugszeitpunkt der Laboruntersuchung)",
+      "definition" : "Untersuchungszeitpunkt: Zeitpunkt, zu dem die gemessene Eigenschaft im Probenmaterial (e.g. Analytkonzentration) mutmaßlich der Eigenschaft im Patienten entsprach. Wenn der Zeitpunkt der Probenentnahme angegeben ist, wird dieses Datum verwendet. Andernfalls wird behelfsmäßig der Probeneingang im Labor gewählt. Das \"Gültigkeitsdatum\" ist wichtig um verschiedene Analysen im Zeitverlauf sortieren zu können. Wurde die Probe über einen Zeitraum gewonnen (z. B. 24-Stunden-Sammelurin) oder stammen die Untersuchungen aus mehreren Proben, ist es ein Zeitraum.",
       "min" : 0,
       "max" : "1",
       "type" : [{
         "code" : "dateTime"
+      },
+      {
+        "code" : "Period"
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Observation.effective[x].extension[QuelleKlinischesBezugsdatum]"
+        "map" : "Observation.effective[x]"
       }]
     },
     {
@@ -634,33 +659,27 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-labor
       }]
     },
     {
-      "id" : "Laborbefund.Laboruntersuchung.Untersuchungszeitpunkt",
-      "path" : "Laborbefund.Laboruntersuchung.Untersuchungszeitpunkt",
-      "short" : "Zeitpunkt des Beginns der Untersuchung",
-      "definition" : "Zeitpunkt des Beginns der Untersuchung",
-      "min" : 0,
-      "max" : "*",
-      "type" : [{
-        "code" : "dateTime"
-      }],
-      "mapping" : [{
-        "identity" : "FHIR",
-        "map" : "Observation.effectiveDateTime"
-      }]
-    },
-    {
-      "id" : "Laborbefund.Laboruntersuchung.Messwert",
-      "path" : "Laborbefund.Laboruntersuchung.Messwert",
+      "id" : "Laborbefund.Laboruntersuchung.Messwert[x]",
+      "path" : "Laborbefund.Laboruntersuchung.Messwert[x]",
       "short" : "Wert der Analyse",
       "definition" : "Wert der Analyse",
       "min" : 0,
       "max" : "*",
       "type" : [{
         "code" : "Quantity"
+      },
+      {
+        "code" : "CodeableConcept"
+      },
+      {
+        "code" : "Range"
+      },
+      {
+        "code" : "Ratio"
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Observation.valueQuantity"
+        "map" : "Observation.value[x]"
       }]
     },
     {
@@ -739,18 +758,21 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-labor
       }]
     },
     {
-      "id" : "Laborbefund.Laboruntersuchung.Probenmaterial.EntAbnahmezeitpunkt",
-      "path" : "Laborbefund.Laboruntersuchung.Probenmaterial.EntAbnahmezeitpunkt",
+      "id" : "Laborbefund.Laboruntersuchung.Probenmaterial.EntAbnahmezeitpunkt[x]",
+      "path" : "Laborbefund.Laboruntersuchung.Probenmaterial.EntAbnahmezeitpunkt[x]",
       "short" : "Zeitpunkt der Ent- / Abnahme der Probe",
       "definition" : "Zeitpunkt der Ent- / Abnahme der Probe",
       "min" : 0,
       "max" : "*",
       "type" : [{
         "code" : "dateTime"
+      },
+      {
+        "code" : "Period"
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Specimen.collection.collected"
+        "map" : "Specimen.collection.collected[x]"
       }]
     },
     {
@@ -807,6 +829,10 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-labor
       "max" : "*",
       "type" : [{
         "code" : "string"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Specimen.note"
       }]
     },
     {
@@ -956,7 +982,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-labor
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "ServiceRequest.code.text"
+        "map" : "ServiceRequest.code.coding.display"
       }]
     },
     {
@@ -1005,18 +1031,21 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-labor
       }]
     },
     {
-      "id" : "Laborbefund.Laboranforderung.Probenmaterial.EntAbnahmezeitpunkt",
-      "path" : "Laborbefund.Laboranforderung.Probenmaterial.EntAbnahmezeitpunkt",
+      "id" : "Laborbefund.Laboranforderung.Probenmaterial.EntAbnahmezeitpunkt[x]",
+      "path" : "Laborbefund.Laboranforderung.Probenmaterial.EntAbnahmezeitpunkt[x]",
       "short" : "Zeitpunkt der Ent- / Abnahme der Probe",
       "definition" : "Zeitpunkt der Ent- / Abnahme der Probe",
       "min" : 0,
       "max" : "*",
       "type" : [{
         "code" : "dateTime"
+      },
+      {
+        "code" : "Period"
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Specimen.collected[x]"
+        "map" : "Specimen.collection.collected[x]"
       }]
     },
     {
@@ -1073,6 +1102,10 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-labor
       "max" : "*",
       "type" : [{
         "code" : "string"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Specimen.note"
       }]
     }]
   }

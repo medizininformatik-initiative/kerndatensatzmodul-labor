@@ -192,7 +192,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-labor-quel
   "title" : "MII EX Labor Quelle Klinisches Bezugsdatum",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10T11:16:38+00:00",
+  "date" : "2026-12-10T12:22:24+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
