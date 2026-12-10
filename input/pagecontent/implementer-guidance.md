@@ -19,7 +19,7 @@ The [UML Diagrams](uml-diagrams.html) illustrate the relationships between the e
 
 **3. Terms**
 
-The guide uses the terms of the logical models: *laboratory report*, *laboratory test*, *laboratory order*, *specimen*. The names of the FHIR resources — `DiagnosticReport`, `Observation`, `ServiceRequest`, `Specimen` — appear where a resource, an element or a path is meant, formatted as code. The points in time keep their own names, for example *request time* (see [Laboratory Timestamps](laboratory-timestamps.html)).
+The guide uses the terms of the logical models: *laboratory report*, *laboratory test*, *laboratory order*, *specimen*. The names of the FHIR resources (`DiagnosticReport`, `Observation`, `ServiceRequest`, `Specimen`) appear only where the resource, an element or a path is meant. The points in time keep their own names, for example *request time* (see [Laboratory Timestamps](laboratory-timestamps.html)).
 
 ### Conformance
 
