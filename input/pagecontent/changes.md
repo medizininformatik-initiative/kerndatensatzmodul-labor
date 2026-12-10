@@ -25,6 +25,9 @@ Changes compared to the ballot version 2027.0.0-ballot.
 - The 24-hour urine example states its collection period as `effectivePeriod`, the report the period from the earliest to the latest collection.
 - The laboratory test examples carry `performer.identifier`; `performer.display` names the referenced example organization. The reference range of the creatinine example carries its unit.
 
+##### Terminology:
+- LOINC is pinned to version 2.83 instead of 2.82, in step with the Microbiology module, so that both modules expand against the same LOINC version. The ValueSets MII_VS_Labor_Laborbereich and MII_VS_Labor_Order_Codes include LOINC 2.83; the expansion parameters (`system-version`, `force-system-version`) and the examples' `Coding.version` state 2.83. All LOINC codes listed in this module are active in 2.83, none with a changed display.
+
 ##### Logical Model
 - MII_LM_Labor follows the profiles and the UML diagram (issue #165):
   - `KlinischerBezugszeitpunkt[x]` on the laboratory report and the laboratory test, and `EntAbnahmezeitpunkt[x]` on the specimen, are a `dateTime` or a `Period`; `KlinischerBezugszeitraum` is removed.
