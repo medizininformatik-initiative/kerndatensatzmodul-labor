@@ -209,6 +209,7 @@
   },
   "status": "active",
   "experimental": false,
+  "date": "2026-11-23",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -1208,8 +1209,8 @@
           {
             "key": "mii-lab-1",
             "severity": "error",
-            "human": "Datetime must be at least to day",
-            "expression": "($this as dateTime).hasValue() implies ($this as dateTime).toString().length() >= 8",
+            "human": "A date and time, or the start and end of a period, must be given at least to the day",
+            "expression": "(($this as dateTime).hasValue() implies ($this as dateTime).toString().length() >= 8) and (($this as Period).start.hasValue() implies ($this as Period).start.toString().length() >= 8) and (($this as Period).end.hasValue() implies ($this as Period).end.toString().length() >= 8)",
             "source": "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab"
           }
         ],
@@ -1358,83 +1359,6 @@
             }
           ]
         },
-        "mustSupport": true
-      },
-      {
-        "id": "Observation.performer",
-        "path": "Observation.performer",
-        "short": "Durchführendes Labor",
-        "_short": {
-          "extension": [
-            {
-              "url": "http://hl7.org/fhir/StructureDefinition/translation",
-              "extension": [
-                {
-                  "url": "lang",
-                  "valueCode": "de-DE"
-                },
-                {
-                  "url": "content",
-                  "valueString": "Durchführendes Labor"
-                }
-              ]
-            },
-            {
-              "url": "http://hl7.org/fhir/StructureDefinition/translation",
-              "extension": [
-                {
-                  "url": "lang",
-                  "valueCode": "en-US"
-                },
-                {
-                  "url": "content",
-                  "valueString": "Performing laboratory"
-                }
-              ]
-            }
-          ]
-        },
-        "definition": "Organisation (Labor), die die Laboruntersuchung durchgeführt hat.",
-        "_definition": {
-          "extension": [
-            {
-              "url": "http://hl7.org/fhir/StructureDefinition/translation",
-              "extension": [
-                {
-                  "url": "lang",
-                  "valueCode": "de-DE"
-                },
-                {
-                  "url": "content",
-                  "valueString": "Organisation (Labor), die die Laboruntersuchung durchgeführt hat."
-                }
-              ]
-            },
-            {
-              "url": "http://hl7.org/fhir/StructureDefinition/translation",
-              "extension": [
-                {
-                  "url": "lang",
-                  "valueCode": "en-US"
-                },
-                {
-                  "url": "content",
-                  "valueString": "Organization (laboratory) that performed the laboratory test."
-                }
-              ]
-            }
-          ]
-        },
-        "mustSupport": true
-      },
-      {
-        "id": "Observation.performer.reference",
-        "path": "Observation.performer.reference",
-        "mustSupport": true
-      },
-      {
-        "id": "Observation.performer.identifier",
-        "path": "Observation.performer.identifier",
         "mustSupport": true
       },
       {

@@ -18,5 +18,6 @@ Description: "Kodierung der Quelle des klinischen Bezugsdatums"
 * insert CRMIArtifactContributors
 * ^status = #active
 * ^experimental = false
+* ^date = "2026-09-01"
 * $sct#399445004 "Specimen collection date"
 * $sct#281271004 "Date sample received in laboratory"
