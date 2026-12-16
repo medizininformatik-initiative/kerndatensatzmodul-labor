@@ -2,5 +2,11 @@ version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
+    target-branch: master
     schedule:
       interval: weekly
+    groups:
+      # Pins of the module template's reusable workflows get their own pull
+      # request, so the template's release notes are not buried in a batch.
+      mii-kds-module-template:
+        patterns: ["medizininformatik-initiative/mii-kds-module-template*"]
