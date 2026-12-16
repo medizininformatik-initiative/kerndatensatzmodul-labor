@@ -6,7 +6,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 Diese Seite dokumentiert die maschinenlesbaren Metadaten dieses Leitfadens — damit seine Artefakte auffindbar, beurteilbar, validierbar, zitierbar und nachnutzbar sind, für Menschen wie für Software.
 
-Das Modell folgt der [Canonical Resource Management Infrastructure](https://hl7.org/fhir/uv/crmi/STU2/en/index.html) (CRMI), hier auf Version 2.0.0 festgelegt. Der Leitfaden nutzt die Teile von CRMI, die für die Publikation eines versionierten MII-Kerndatensatzmoduls nützlich sind; vollständig umgesetzt ist CRMI nicht.
+Das Modell folgt der [Canonical Resource Management Infrastructure](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/index.html) (CRMI), hier auf Version 3.0.0-ballot festgelegt. Der Leitfaden nutzt die Teile von CRMI, die für die Publikation eines versionierten MII-Kerndatensatzmoduls nützlich sind; vollständig umgesetzt ist CRMI nicht.
 
 Das Beschriebene ist vorläufig. Es hält den aktuellen Stand fest und wird sich ändern, wenn CRMI reift und sich der MII-Publikationsprozess festigt.
 
@@ -26,13 +26,13 @@ Das Beschriebene ist vorläufig. Es hält den aktuellen Stand fest und wird sich
 
 | | | |
 | :--- | :--- | :--- |
-| [Artefakt-Lebenszyklus](https://hl7.org/fhir/uv/crmi/STU2/en/artifact-lifecycle.html) | Shareable-, Publishable- und Computable-Profile;`status`;`version`;`resource-approvalDate`;`resource-lastReviewDate`;`resource-effectivePeriod`; Beitragende | Verortet jedes Artefakt in Erstellung, Freigabe und Pflege. |
-| [Versions-Manifest](https://hl7.org/fhir/uv/crmi/STU2/en/version-manifest.html) | `CRMIManifestParameters`;`cqf-expansionParameters`;`pin-manifest`; Canonical-Versionsfestlegung | Macht die Terminologie-Expansion reproduzierbar. |
-| [Artefakt-Konventionen](https://hl7.org/fhir/uv/crmi/STU2/en/artifact-conventions.html) | `artifact-versionAlgorithm`(`semver`);`artifact-versionPolicy`(`package`) | Legt fest, wie Versionen gebildet werden und was ein Versionswechsel umfasst. |
-| [Packaging](https://hl7.org/fhir/uv/crmi/STU2/en/packaging.html) | `packageId`; Package-Version;`package-source` | Bindet jedes Artefakt an das Package, in dem es freigegeben wurde. |
-| [Publishing](https://hl7.org/fhir/uv/crmi/STU2/en/publishing.html) | Publishable-Profile; Autor, Editor, Reviewer, Endorser;`artifact-purpose`;`artifact-usage`;`artifact-topic` | Ergänzt Governance und erklärte Absicht. |
-| [Distribution](https://hl7.org/fhir/uv/crmi/STU2/en/distribution.html) | Publizierte Seiten; JSON und XML; das Package | Bedient nachgelagerte Werkzeuge. CRMI-Repository-Operationen sind nicht umgesetzt. |
-| [Signing](https://hl7.org/fhir/uv/crmi/STU2/en/artifact-signing.html) | nicht umgesetzt | Später denkbar. |
+| [Artefakt-Lebenszyklus](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/artifact-lifecycle.html) | Shareable-, Publishable- und Computable-Profile;`status`;`version`;`resource-approvalDate`;`resource-lastReviewDate`;`resource-effectivePeriod`; Beitragende | Verortet jedes Artefakt in Erstellung, Freigabe und Pflege. |
+| [Versions-Manifest](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/version-manifest.html) | `CRMIManifestParameters`;`cqf-expansionParameters`;`pin-manifest`; Canonical-Versionsfestlegung | Macht die Terminologie-Expansion reproduzierbar. |
+| [Artefakt-Konventionen](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/artifact-conventions.html) | `artifact-versionAlgorithm`(`semver`);`artifact-versionPolicy`(`package`) | Legt fest, wie Versionen gebildet werden und was ein Versionswechsel umfasst. |
+| [Packaging](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/packaging.html) | `packageId`; Package-Version;`package-source` | Bindet jedes Artefakt an das Package, in dem es freigegeben wurde. |
+| [Publishing](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/publishing.html) | Publishable-Profile; Autor, Editor, Reviewer, Endorser;`artifact-purpose`;`artifact-usage`;`artifact-topic` | Ergänzt Governance und erklärte Absicht. |
+| [Distribution](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/distribution.html) | Publizierte Seiten; JSON und XML; das Package | Bedient nachgelagerte Werkzeuge. CRMI-Repository-Operationen sind nicht umgesetzt. |
+| [Signing](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/artifact-signing.html) | nicht umgesetzt | Später denkbar. |
 
 Nicht vorhanden: eine `CRMIManifestLibrary`, Repository-Operationen wie `$package`, Publikation über ein Knowledge Artifact Repository, Syndication-Feeds, Artefakt-Signaturen.
 

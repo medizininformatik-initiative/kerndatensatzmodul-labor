@@ -326,7 +326,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </div>
 <p>Diese Seite dokumentiert die maschinenlesbaren Metadaten dieses Leitfadens — damit seine Artefakte auffindbar, beurteilbar, validierbar, zitierbar und nachnutzbar sind, für Menschen wie für Software.</p>
 
-<p>Das Modell folgt der <a href="https://hl7.org/fhir/uv/crmi/STU2/en/index.html">Canonical Resource Management Infrastructure</a> (CRMI), hier auf Version 2.0.0 festgelegt. Der Leitfaden nutzt die Teile von CRMI, die für die Publikation eines versionierten MII-Kerndatensatzmoduls nützlich sind; vollständig umgesetzt ist CRMI nicht.</p>
+<p>Das Modell folgt der <a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/index.html">Canonical Resource Management Infrastructure</a> (CRMI), hier auf Version 3.0.0-ballot festgelegt. Der Leitfaden nutzt die Teile von CRMI, die für die Publikation eines versionierten MII-Kerndatensatzmoduls nützlich sind; vollständig umgesetzt ist CRMI nicht.</p>
 
 <p>Das Beschriebene ist vorläufig. Es hält den aktuellen Stand fest und wird sich ändern, wenn CRMI reift und sich der MII-Publikationsprozess festigt.</p>
 
@@ -383,37 +383,37 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/artifact-lifecycle.html">Artefakt-Lebenszyklus</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/artifact-lifecycle.html">Artefakt-Lebenszyklus</a></td>
       <td>Shareable-, Publishable- und Computable-Profile; <code class="language-plaintext highlighter-rouge">status</code>; <code class="language-plaintext highlighter-rouge">version</code>; <code class="language-plaintext highlighter-rouge">resource-approvalDate</code>; <code class="language-plaintext highlighter-rouge">resource-lastReviewDate</code>; <code class="language-plaintext highlighter-rouge">resource-effectivePeriod</code>; Beitragende</td>
       <td>Verortet jedes Artefakt in Erstellung, Freigabe und Pflege.</td>
     </tr>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/version-manifest.html">Versions-Manifest</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/version-manifest.html">Versions-Manifest</a></td>
       <td><code class="language-plaintext highlighter-rouge">CRMIManifestParameters</code>; <code class="language-plaintext highlighter-rouge">cqf-expansionParameters</code>; <code class="language-plaintext highlighter-rouge">pin-manifest</code>; Canonical-Versionsfestlegung</td>
       <td>Macht die Terminologie-Expansion reproduzierbar.</td>
     </tr>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/artifact-conventions.html">Artefakt-Konventionen</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/artifact-conventions.html">Artefakt-Konventionen</a></td>
       <td><code class="language-plaintext highlighter-rouge">artifact-versionAlgorithm</code> (<code class="language-plaintext highlighter-rouge">semver</code>); <code class="language-plaintext highlighter-rouge">artifact-versionPolicy</code> (<code class="language-plaintext highlighter-rouge">package</code>)</td>
       <td>Legt fest, wie Versionen gebildet werden und was ein Versionswechsel umfasst.</td>
     </tr>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/packaging.html">Packaging</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/packaging.html">Packaging</a></td>
       <td><code class="language-plaintext highlighter-rouge">packageId</code>; Package-Version; <code class="language-plaintext highlighter-rouge">package-source</code></td>
       <td>Bindet jedes Artefakt an das Package, in dem es freigegeben wurde.</td>
     </tr>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/publishing.html">Publishing</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/publishing.html">Publishing</a></td>
       <td>Publishable-Profile; Autor, Editor, Reviewer, Endorser; <code class="language-plaintext highlighter-rouge">artifact-purpose</code>; <code class="language-plaintext highlighter-rouge">artifact-usage</code>; <code class="language-plaintext highlighter-rouge">artifact-topic</code></td>
       <td>Ergänzt Governance und erklärte Absicht.</td>
     </tr>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/distribution.html">Distribution</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/distribution.html">Distribution</a></td>
       <td>Publizierte Seiten; JSON und XML; das Package</td>
       <td>Bedient nachgelagerte Werkzeuge. CRMI-Repository-Operationen sind nicht umgesetzt.</td>
     </tr>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/artifact-signing.html">Signing</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/artifact-signing.html">Signing</a></td>
       <td>nicht umgesetzt</td>
       <td>Später denkbar.</td>
     </tr>
@@ -535,7 +535,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 09:42:00 +0000">
+  <span title="2026-12-16 09:54:00 +0000">
     2026-12-16
   </span>
 

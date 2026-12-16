@@ -13,6 +13,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 ##### Generell:
 
 * Alle Profile, Extensions, ValueSets, das logische Modell und der ImplementationGuide tragen `date`, das Datum ihrer letzten Änderung, wie es die CRMI-Profile „publishable“ verlangen.
+* Die Abhängigkeiten folgen den Versionen, die das Modul Meta 2027.0.0 festlegt: Meta `2027.0.0` (bisher `2027.0.0-ballot`), CRMI `3.0.0-ballot` (bisher `2.0.0`), HL7 Extensions Pack `5.4.1` (bisher `5.2.0`), HL7 Terminology `7.5.0` (bisher `7.1.0`). Die CodeSystem-Versionen aus HL7 Terminology, auf die die ValueSets festgelegt sind, bleiben gleich.
 
 ##### MII_PR_Labor_Laborbefund und MII_PR_Labor_Laboruntersuchung
 

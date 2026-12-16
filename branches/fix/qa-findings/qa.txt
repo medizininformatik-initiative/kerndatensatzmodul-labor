@@ -1,14 +1,14 @@
 MII_IG_Labor : Validation Results
 =========================================
 
-err = 0, warn = 39, info = 81, broken links = 0
+err = 0, warn = 36, info = 81, broken links = 0
 IG Publisher Version: 3.0.11
-Generated Wed Dec 16 09:44:14 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci (canonical = https://www.medizininformatik-initiative.de/fhir/core/modul-labor)
+Generated Wed Dec 16 09:57:10 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci (canonical = https://www.medizininformatik-initiative.de/fhir/core/modul-labor)
  Build Errors : 0 / 7 / 0
  /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/CapabilityStatement-mii-cps-labor-capabilitystatement : 0 / 2 / 75
  /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/DiagnosticReport-mii-exa-labor-laborbefund : 0 / 0 / 3
  /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/Encounter-555 : 0 / 0 / 1
- /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/ImplementationGuide-mii-ig-labor : 0 / 5 / 56
+ /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/ImplementationGuide-mii-ig-labor : 0 / 2 / 56
  /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/Observation-mii-exa-labor-laborwert : 0 / 1 / 10
  /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/Observation-mii-exa-labor-laborwert-data-absent-reason : 0 / 0 / 4
  /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/Observation-mii-exa-labor-laborwert-haemolyse : 0 / 1 / 9
@@ -68,9 +68,6 @@ INFORMATION: ImplementationGuide/mii-ig-labor: ImplementationGuide.language: Ref
 INFORMATION: ImplementationGuide/mii-ig-labor: ImplementationGuide.extension[17].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d
 INFORMATION: ImplementationGuide/mii-ig-labor: ImplementationGuide.extension[18].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d
 WARNING: ImplementationGuide/mii-ig-labor: ImplementationGuide.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
-WARNING: ImplementationGuide/mii-ig-labor: ImplementationGuide.dependsOn[1]: The ImplementationGuide uses package de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot released on 2026-09-10, but the most recent appropriate version is 2027.0.0. This reference is getting old and the more recent version should be considered
-WARNING: ImplementationGuide/mii-ig-labor: ImplementationGuide.dependsOn[3]: The ImplementationGuide uses package hl7.fhir.uv.extensions.r4#5.2.0 released on 2025-02-10, but the most recent appropriate version is 5.4.1. This reference is getting old and the more recent version should be considered
-WARNING: ImplementationGuide/mii-ig-labor: ImplementationGuide.dependsOn[4]: The ImplementationGuide uses package hl7.terminology.r4#7.1.0 released on 2026-03-08, but the most recent appropriate version is 7.5.0. This reference is getting old and the more recent version should be considered
 INFORMATION: Resource: The resource ImplementationGuide/mii-ig-labor could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
@@ -156,7 +153,7 @@ INFORMATION: Resource: The resource StructureDefinition/mii-lm-labor could usefu
 INFORMATION: StructureDefinition/mii-pr-labor-laboranforderung: StructureDefinition.extension[9].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d
 INFORMATION: StructureDefinition/mii-pr-labor-laboranforderung: StructureDefinition.extension[10].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d
 WARNING: StructureDefinition/mii-pr-labor-laboranforderung: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
-INFORMATION: StructureDefinition/mii-pr-labor-laboranforderung: StructureDefinition.snapshot.element[12].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.3.0 is deprecated with the note: 'Use additionalBinding extension or element instead'
+INFORMATION: StructureDefinition/mii-pr-labor-laboranforderung: StructureDefinition.snapshot.element[12].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead'
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-labor-laboranforderung could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
@@ -172,7 +169,7 @@ INFORMATION: StructureDefinition/mii-pr-labor-laboruntersuchung: StructureDefini
 INFORMATION: StructureDefinition/mii-pr-labor-laboruntersuchung: StructureDefinition.extension[9].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d
 INFORMATION: StructureDefinition/mii-pr-labor-laboruntersuchung: StructureDefinition.extension[10].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d
 WARNING: StructureDefinition/mii-pr-labor-laboruntersuchung: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
-INFORMATION: StructureDefinition/mii-pr-labor-laboruntersuchung: StructureDefinition.snapshot.element[99].type[0].extension[1]: The extension http://hl7.org/fhir/StructureDefinition/regex|5.3.0 is deprecated with the note: 'This was deprecated in favor of using a constraint on the element using FHIRPath, since constraints allow for the provision of a human readable message associated with the regex'
+INFORMATION: StructureDefinition/mii-pr-labor-laboruntersuchung: StructureDefinition.snapshot.element[99].type[0].extension[1]: The extension http://hl7.org/fhir/StructureDefinition/regex|5.4.1 is deprecated with the note: 'This was deprecated in favor of using a constraint on the element using FHIRPath, since constraints allow for the provision of a human readable message associated with the regex'
 INFORMATION: StructureDefinition/mii-pr-labor-laboruntersuchung: StructureDefinition.snapshot.element[67].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-labor-laboruntersuchung could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 

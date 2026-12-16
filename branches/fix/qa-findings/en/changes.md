@@ -11,6 +11,7 @@ Changes compared to the ballot version 2027.0.0-ballot.
 ##### General:
 
 * All profiles, extensions, ValueSets, the logical model and the ImplementationGuide carry `date`, the date of their last change, as the CRMI publishable profiles require.
+* Dependencies follow the versions the Meta module 2027.0.0 pins: Meta `2027.0.0` (was `2027.0.0-ballot`), CRMI `3.0.0-ballot` (was `2.0.0`), HL7 Extensions Pack `5.4.1` (was `5.2.0`), HL7 Terminology `7.5.0` (was `7.1.0`). The CodeSystem versions the ValueSets pin from HL7 Terminology are unchanged.
 
 ##### MII_PR_Labor_Laborbefund and MII_PR_Labor_Laboruntersuchung
 
