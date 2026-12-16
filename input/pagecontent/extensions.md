@@ -17,9 +17,7 @@ This page documents the extensions specific to the Laboratory Report module. The
 
 **Cardinality**: 0..1
 
-#### Profile
-
-{% include structure-tabs.html artifact="StructureDefinition-mii-ex-labor-quelle-klinisches-bezugsdatum" id="reference-date-source" %}
+**Structure**: [MII EX Labor Quelle Klinisches Bezugsdatum](StructureDefinition-mii-ex-labor-quelle-klinisches-bezugsdatum.html)
 
 #### ValueSet: Source of the clinical reference date
 
@@ -45,9 +43,7 @@ On clinical laboratory reports this property is usually found in a free-text com
 
 **Particularity**: This extension is flagged `isModifier`. That means it modifies the meaning of `Observation.value[x]`. Receiving systems SHALL take this qualifier into account when displaying, trending or comparing results and when triggering decision support; ignoring it can lead to misinterpretation.
 
-#### Profile
-
-{% include structure-tabs.html artifact="StructureDefinition-mii-ex-labor-interpretationsbeeinflussende-eigenschaft" id="interpretation-property" %}
+**Structure**: [MII EX Labor Interpretationsbeeinflussende Eigenschaft](StructureDefinition-mii-ex-labor-interpretationsbeeinflussende-eigenschaft.html)
 
 #### ValueSet: Interpretation-affecting properties
 
