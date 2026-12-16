@@ -187,27 +187,27 @@
       "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "concept" : [{
         "code" : "260347006",
-        "display" : "Present + out of ++++ (qualifier value)"
+        "display" : "+"
       },
       {
         "code" : "260348001",
-        "display" : "Present ++ out of ++++ (qualifier value)"
+        "display" : "++"
       },
       {
         "code" : "260349009",
-        "display" : "Present +++ out of ++++ (qualifier value)"
+        "display" : "+++"
       },
       {
         "code" : "260350009",
-        "display" : "Present ++++ out of ++++ (qualifier value)"
+        "display" : "++++"
       },
       {
         "code" : "410594000",
-        "display" : "Definitely NOT present (qualifier value)"
+        "display" : "Definitely not present"
       },
       {
         "code" : "260405006",
-        "display" : "Trace (qualifier value)"
+        "display" : "Trace"
       },
       {
         "code" : "441614007",

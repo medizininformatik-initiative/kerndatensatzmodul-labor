@@ -4,7 +4,7 @@
 
 This page documents the computable metadata this guide carries, so that its artifacts can be found, judged, validated, cited and reused — by people and by software alike.
 
-The model follows the [Canonical Resource Management Infrastructure](https://hl7.org/fhir/uv/crmi/STU2/en/index.html) (CRMI), pinned here to version 2.0.0. This guide applies the parts of CRMI that are useful for publishing a versioned MII core data set module; it does not implement CRMI in full.
+The model follows the [Canonical Resource Management Infrastructure](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/index.html) (CRMI), pinned here to version 3.0.0-ballot. This guide applies the parts of CRMI that are useful for publishing a versioned MII core data set module; it does not implement CRMI in full.
 
 What is described here is preliminary. It records the current state and will change as CRMI matures and the MII publication process settles.
 
@@ -24,13 +24,13 @@ What is described here is preliminary. It records the current state and will cha
 
 | | | |
 | :--- | :--- | :--- |
-| [Artifact lifecycle](https://hl7.org/fhir/uv/crmi/STU2/en/artifact-lifecycle.html) | Shareable, publishable and computable profiles;`status`;`version`;`resource-approvalDate`;`resource-lastReviewDate`;`resource-effectivePeriod`; contributor extensions | Places each artifact in authoring, release and maintenance. |
-| [Version manifest](https://hl7.org/fhir/uv/crmi/STU2/en/version-manifest.html) | `CRMIManifestParameters`;`cqf-expansionParameters`;`pin-manifest`; canonical version pinning | Makes terminology expansion reproducible. |
-| [Artifact conventions](https://hl7.org/fhir/uv/crmi/STU2/en/artifact-conventions.html) | `artifact-versionAlgorithm`(`semver`);`artifact-versionPolicy`(`package`) | Declares how versions are formed and what a version change covers. |
-| [Packaging](https://hl7.org/fhir/uv/crmi/STU2/en/packaging.html) | `packageId`; package version;`package-source` | Ties every artifact to the package it was released in. |
-| [Publishing](https://hl7.org/fhir/uv/crmi/STU2/en/publishing.html) | Publishable profiles; author, editor, reviewer, endorser;`artifact-purpose`;`artifact-usage`;`artifact-topic` | Adds governance and stated intent. |
-| [Distribution](https://hl7.org/fhir/uv/crmi/STU2/en/distribution.html) | Published pages; JSON and XML; the package | Serves downstream tooling. CRMI repository operations are not implemented. |
-| [Signing](https://hl7.org/fhir/uv/crmi/STU2/en/artifact-signing.html) | not implemented | Possible later. |
+| [Artifact lifecycle](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/artifact-lifecycle.html) | Shareable, publishable and computable profiles;`status`;`version`;`resource-approvalDate`;`resource-lastReviewDate`;`resource-effectivePeriod`; contributor extensions | Places each artifact in authoring, release and maintenance. |
+| [Version manifest](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/version-manifest.html) | `CRMIManifestParameters`;`cqf-expansionParameters`;`pin-manifest`; canonical version pinning | Makes terminology expansion reproducible. |
+| [Artifact conventions](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/artifact-conventions.html) | `artifact-versionAlgorithm`(`semver`);`artifact-versionPolicy`(`package`) | Declares how versions are formed and what a version change covers. |
+| [Packaging](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/packaging.html) | `packageId`; package version;`package-source` | Ties every artifact to the package it was released in. |
+| [Publishing](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/publishing.html) | Publishable profiles; author, editor, reviewer, endorser;`artifact-purpose`;`artifact-usage`;`artifact-topic` | Adds governance and stated intent. |
+| [Distribution](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/distribution.html) | Published pages; JSON and XML; the package | Serves downstream tooling. CRMI repository operations are not implemented. |
+| [Signing](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/artifact-signing.html) | not implemented | Possible later. |
 
 Not present: a `CRMIManifestLibrary`, repository operations such as `$package`, publication through a knowledge artifact repository, syndication feeds, artifact signing.
 

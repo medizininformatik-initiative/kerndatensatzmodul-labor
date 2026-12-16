@@ -13,6 +13,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 ##### Generell:
 
 * Alle Profile, Extensions, ValueSets, das logische Modell und der ImplementationGuide tragen `date`, das Datum ihrer letzten Änderung, wie es die CRMI-Profile „publishable“ verlangen.
+* Die Abhängigkeiten folgen den Versionen, die das Modul Meta 2027.0.0 festlegt: Meta `2027.0.0` (bisher `2027.0.0-ballot`), CRMI `3.0.0-ballot` (bisher `2.0.0`), HL7 Extensions Pack `5.4.1` (bisher `5.2.0`), HL7 Terminology `7.5.0` (bisher `7.1.0`). Die CodeSystem-Versionen aus HL7 Terminology, auf die die ValueSets festgelegt sind, bleiben gleich.
 
 ##### MII_PR_Labor_Laborbefund und MII_PR_Labor_Laboruntersuchung
 
@@ -45,6 +46,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 ##### Terminologie:
 
 * LOINC ist auf Version 2.83 statt 2.82 festgelegt, gemeinsam mit dem Modul Mikrobiologie, damit beide Module gegen dieselbe LOINC-Version expandieren. Die ValueSets MII_VS_Labor_Laborbereich und MII_VS_Labor_Order_Codes binden LOINC 2.83 ein; die Expansionsparameter (`system-version`, `force-system-version`) und `Coding.version` in den Beispielen nennen 2.83. Alle in diesem Modul aufgeführten LOINC-Codes sind in 2.83 aktiv, keiner mit geändertem Display.
+* MII_VS_Labor_Laborergebnis_Qualitativ und MII_VS_Labor_Laborergbenis_Semiquantitativ führen ihre SNOMED-CT-Konzepte mit dem Preferred Term statt mit dem Fully Specified Name, z. B. `Negative` statt `Negative (qualifier value)`. Die Codes bleiben gleich.
 
 ##### Logisches Modell
 

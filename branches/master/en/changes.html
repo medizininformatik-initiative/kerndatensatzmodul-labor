@@ -355,6 +355,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <h5 id="general">General:</h5>
 <ul>
   <li>All profiles, extensions, ValueSets, the logical model and the ImplementationGuide carry <code class="language-plaintext highlighter-rouge">date</code>, the date of their last change, as the CRMI publishable profiles require.</li>
+  <li>Dependencies follow the versions the Meta module 2027.0.0 pins: Meta <code class="language-plaintext highlighter-rouge">2027.0.0</code> (was <code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code>), CRMI <code class="language-plaintext highlighter-rouge">3.0.0-ballot</code> (was <code class="language-plaintext highlighter-rouge">2.0.0</code>), HL7 Extensions Pack <code class="language-plaintext highlighter-rouge">5.4.1</code> (was <code class="language-plaintext highlighter-rouge">5.2.0</code>), HL7 Terminology <code class="language-plaintext highlighter-rouge">7.5.0</code> (was <code class="language-plaintext highlighter-rouge">7.1.0</code>). The CodeSystem versions the ValueSets pin from HL7 Terminology are unchanged.</li>
 </ul>
 
 <h5 id="mii_pr_labor_laborbefund-and-mii_pr_labor_laboruntersuchung">MII_PR_Labor_Laborbefund and MII_PR_Labor_Laboruntersuchung</h5>
@@ -394,6 +395,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <h5 id="terminology">Terminology:</h5>
 <ul>
   <li>LOINC is pinned to version 2.83 instead of 2.82, in step with the Microbiology module, so that both modules expand against the same LOINC version. The ValueSets MII_VS_Labor_Laborbereich and MII_VS_Labor_Order_Codes include LOINC 2.83; the expansion parameters (<code class="language-plaintext highlighter-rouge">system-version</code>, <code class="language-plaintext highlighter-rouge">force-system-version</code>) and the examples' <code class="language-plaintext highlighter-rouge">Coding.version</code> state 2.83. All LOINC codes listed in this module are active in 2.83, none with a changed display.</li>
+  <li>MII_VS_Labor_Laborergebnis_Qualitativ and MII_VS_Labor_Laborergbenis_Semiquantitativ list their SNOMED CT concepts with the preferred term instead of the fully specified name, for example <code class="language-plaintext highlighter-rouge">Negative</code> instead of <code class="language-plaintext highlighter-rouge">Negative (qualifier value)</code>. The codes are unchanged.</li>
 </ul>
 
 <h5 id="logical-model">Logical Model</h5>
@@ -645,7 +647,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 08:28:00 +0000">
+  <span title="2026-12-16 09:59:00 +0000">
     2026-12-16
   </span>
 

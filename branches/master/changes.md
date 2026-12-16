@@ -5,6 +5,7 @@ Changes compared to the ballot version 2027.0.0-ballot.
 #### FHIR / Content Changes:
 ##### General:
 - All profiles, extensions, ValueSets, the logical model and the ImplementationGuide carry `date`, the date of their last change, as the CRMI publishable profiles require.
+- Dependencies follow the versions the Meta module 2027.0.0 pins: Meta `2027.0.0` (was `2027.0.0-ballot`), CRMI `3.0.0-ballot` (was `2.0.0`), HL7 Extensions Pack `5.4.1` (was `5.2.0`), HL7 Terminology `7.5.0` (was `7.1.0`). The CodeSystem versions the ValueSets pin from HL7 Terminology are unchanged.
 
 ##### MII_PR_Labor_Laborbefund and MII_PR_Labor_Laboruntersuchung
 - effective[x]: `Period` is allowed alongside `dateTime`; Must Support applies to both types. The element is not sliced, its element ids are unchanged (issue #140). A period states a collection interval, for example of 24-hour urine. Instances with a `dateTime` stay valid; systems processing the data must now be able to handle a period. On the laboratory test, constraint mii-lab-1 requires the start and end of a period to be given at least to the day, as for a `dateTime`.
@@ -30,6 +31,7 @@ Changes compared to the ballot version 2027.0.0-ballot.
 
 ##### Terminology:
 - LOINC is pinned to version 2.83 instead of 2.82, in step with the Microbiology module, so that both modules expand against the same LOINC version. The ValueSets MII_VS_Labor_Laborbereich and MII_VS_Labor_Order_Codes include LOINC 2.83; the expansion parameters (`system-version`, `force-system-version`) and the examples' `Coding.version` state 2.83. All LOINC codes listed in this module are active in 2.83, none with a changed display.
+- MII_VS_Labor_Laborergebnis_Qualitativ and MII_VS_Labor_Laborergbenis_Semiquantitativ list their SNOMED CT concepts with the preferred term instead of the fully specified name, for example `Negative` instead of `Negative (qualifier value)`. The codes are unchanged.
 
 ##### Logical Model
 - MII_LM_Labor follows the profiles and the UML diagram (issue #165):
