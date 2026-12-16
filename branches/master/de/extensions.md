@@ -23,7 +23,7 @@ Diese Seite dokumentiert die spezifischen Extensions für das Modul Laborbefund.
 
 **Kardinalität**: 0..1
 
-#### Profil
+**Struktur**: [MII EX Labor Quelle Klinisches Bezugsdatum](StructureDefinition-mii-ex-labor-quelle-klinisches-bezugsdatum.md)
 
 #### ValueSet: Quelle Klinisches Bezugsdatum
 
@@ -50,7 +50,7 @@ Auf klinischen Laborbefunden findet sich diese Eigenschaft meistens in einem Fre
 
 **Besonderheit**: Diese Extension ist als `isModifier` gekennzeichnet. Das bedeutet, dass sie die Bedeutung von `Observation.value[x]` modifiziert. Empfängersysteme MÜSSEN diesen Qualifizierer bei der Darstellung, Trendanalyse, dem Vergleich oder der Auslösung von Entscheidungsunterstützung berücksichtigen; ein Ignorieren kann zu Fehlinterpretationen führen.
 
-#### Profil
+**Struktur**: [MII EX Labor Interpretationsbeeinflussende Eigenschaft](StructureDefinition-mii-ex-labor-interpretationsbeeinflussende-eigenschaft.md)
 
 #### ValueSet: Interpretationsbeeinflussende Eigenschaften
 
