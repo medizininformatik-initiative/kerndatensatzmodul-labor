@@ -57,3 +57,6 @@ Alias: $quantity-translation-ex = http://hl7.org/fhir/StructureDefinition/extens
 Alias: $quantity-precision-ex = http://hl7.org/fhir/StructureDefinition/quantity-precision
 Alias: $standard-status-ex = http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
 Alias: $identifier-type = http://hl7.org/fhir/ValueSet/identifier-type
+
+// SpecimenCore liegt seit 2027.0.0 im Basis-Paket; die Canonical stammt aus dem Modul Biobank und bleibt.
+Alias: $SpecimenCore = https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore

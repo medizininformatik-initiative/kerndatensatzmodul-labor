@@ -18,7 +18,7 @@ Description: "Kodierung für semi-quantitative Laborergebnisse"
 * insert CRMIArtifactContributors
 * ^status = #active
 * ^experimental = false
-* ^date = "2023-12-12"
+* ^date = "2026-12-16"
 * $sct#260347006 "+"
 * $sct#260348001 "++"
 * $sct#260349009 "+++"

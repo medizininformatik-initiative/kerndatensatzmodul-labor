@@ -4,7 +4,7 @@ name: MII_IG_Labor
 title: MII IG Laborbefund
 description: "Medizininformatik Initiative - Modul Labor"
 status: active
-date: 2026-12-10
+date: 2026-12-16
 version: 2027.0.0-ci
 packageId: de.medizininformatikinitiative.kerndatensatz.laborbefund
 fhirVersion: 4.0.1
@@ -131,6 +131,7 @@ extension:
 dependencies:
   hl7.fhir.uv.ips: 2.0.1
   de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0
+  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0
   hl7.fhir.uv.crmi: 3.0.0-ballot
   hl7.fhir.uv.extensions.r4: 5.4.1
   hl7.terminology.r4: 7.5.0

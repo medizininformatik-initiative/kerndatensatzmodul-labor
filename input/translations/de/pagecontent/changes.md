@@ -6,6 +6,7 @@
 ##### Generell:
 - Alle Profile, Extensions, ValueSets, das logische Modell und der ImplementationGuide tragen `date`, das Datum ihrer letzten Änderung, wie es die CRMI-Profile „publishable“ verlangen.
 - Die Abhängigkeiten folgen den Versionen, die das Modul Meta 2027.0.0 festlegt: Meta `2027.0.0` (bisher `2027.0.0-ballot`), CRMI `3.0.0-ballot` (bisher `2.0.0`), HL7 Extensions Pack `5.4.1` (bisher `5.2.0`), HL7 Terminology `7.5.0` (bisher `7.1.0`). Die CodeSystem-Versionen aus HL7 Terminology, auf die die ValueSets festgelegt sind, bleiben gleich.
+- **Breaking Change:** specimen in MII_PR_Labor_Laboranforderung, MII_PR_Labor_Laborbefund und MII_PR_Labor_Laboruntersuchung verweist nur noch auf SpecimenCore, das aus dem Modul Biobank in das Basis-Paket gewandert ist; die Canonical bleibt. Das Modul hängt von `de.medizininformatikinitiative.kerndatensatz.base` 2027.0.0 ab. Proben müssen die Pflichtelemente von SpecimenCore erfüllen: `status`, ein SNOMED-CT-Code in `type` (lokale Probenarten sind abzubilden), `subject` und der Entnahmezeitpunkt `collection.collected[x]` (Issue #184).
 
 ##### MII_PR_Labor_Laborbefund und MII_PR_Labor_Laboruntersuchung
 - effective[x]: Neben `dateTime` ist `Period` zulässig; Must Support gilt für beide Typen. Das Element ist nicht geschnitten, seine Element-IDs bleiben unverändert (Issue #140). Ein Zeitraum gibt ein Sammelintervall an, z. B. bei 24-Stunden-Sammelurin. Instanzen mit `dateTime` bleiben valide; Systeme, die die Daten verarbeiten, müssen nun auch einen Zeitraum verarbeiten können. An der Laboruntersuchung verlangt der Constraint mii-lab-1 für Beginn und Ende eines Zeitraums mindestens eine taggenaue Angabe, wie für ein `dateTime`.
@@ -28,6 +29,7 @@
 - `mii-exa-labor-laborwert-data-absent-reason` ist Kreatinin im Spontanurin mit dem Status `cancelled`: Das Urinsediment hat die Probe aufgebraucht. Es trägt weder eine Interpretation noch einen Referenzbereich (Issue #117).
 - Das Beispiel aus dem 24-Stunden-Sammelurin gibt seinen Sammelzeitraum als `effectivePeriod` an, der Befund den Zeitraum von der frühesten bis zur spätesten Entnahme.
 - Die Beispiele der Laboruntersuchung tragen `performer.identifier`; `performer.display` nennt die referenzierte Beispiel-Organisation. Der Referenzbereich des Kreatinin-Beispiels trägt seine Einheit.
+- Die Probenbeispiele 4997, 4998 und 4999 entsprechen SpecimenCore: `status`, ein SNOMED-CT-Code in `type`, das versionierte `meta.profile` und die Kennzeichnung als Testdaten.
 
 ##### Terminologie:
 - LOINC ist auf Version 2.83 statt 2.82 festgelegt, gemeinsam mit dem Modul Mikrobiologie, damit beide Module gegen dieselbe LOINC-Version expandieren. Die ValueSets MII_VS_Labor_Laborbereich und MII_VS_Labor_Order_Codes binden LOINC 2.83 ein; die Expansionsparameter (`system-version`, `force-system-version`) und `Coding.version` in den Beispielen nennen 2.83. Alle in diesem Modul aufgeführten LOINC-Codes sind in 2.83 aktiv, keiner mit geändertem Display.

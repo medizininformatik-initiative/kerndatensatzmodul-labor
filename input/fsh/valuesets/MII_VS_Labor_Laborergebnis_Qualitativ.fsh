@@ -18,7 +18,7 @@ Description: "Kodierung für qualitative Laborergebnisse"
 * insert CRMIArtifactContributors
 * ^status = #active
 * ^experimental = false
-* ^date = "2023-12-12"
+* ^date = "2026-12-16"
 * $sct#10828004 "Positive"
 * $sct#280416009 "Indeterminate result"
 * $sct#260385009 "Negative"

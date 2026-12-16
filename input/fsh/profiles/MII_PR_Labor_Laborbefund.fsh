@@ -25,7 +25,7 @@ Description: "Dieses Profil beschreibt einen Laborbefund in der Medizininformati
 * insert CRMIArtifactContributors
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-12-10"
+* ^date = "2026-12-16"
 * ^purpose = "Dieses Profil beschreibt einen Laborbefund in der Medizininformatik-Initiative."
 * id MS
 * meta MS
@@ -168,6 +168,7 @@ Description: "Dieses Profil beschreibt einen Laborbefund in der Medizininformati
 * insert Translation(performer ^short, en-US, Performer)
 * insert Translation(performer ^definition, de-DE, [[Verantwortliche Person oder Organisation, die für die Ausstellung des Befunds verantwortlich ist.]])
 * insert Translation(performer ^definition, en-US, [[Person or organization responsible for issuing the report.]])
+* specimen only Reference($SpecimenCore)
 * specimen MS
   * ^short = "Probenmaterial"
   * ^definition = "Bioproben, auf denen dieser Laborbefund basiert."

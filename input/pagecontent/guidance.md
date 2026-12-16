@@ -6,4 +6,4 @@ This page introduces the module and points at the subjects treated in detail on 
 
 * [Laboratory Timestamps](laboratory-timestamps.html) — the clinical reference time and the other times a report records
 * [Interpretations and Comments](interpretation.html) — the coded assessment of a result, comments, and interpretation-affecting properties
-* [Specimen](specimen.html) — how the specimen is represented, reusing the Biobank module
+* [Specimen](specimen.html) — how the specimen is represented, with the SpecimenCore profile of the base package
