@@ -1,0 +1,24 @@
+{
+  "list" : [{
+    "version" : "current",
+    "path" : "https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/branches/master/",
+    "status" : "ci-build",
+    "sequence" : "ci-build",
+    "desc" : "Continuous Integration Build (latest in version control) - Content subject to frequent changes"
+  },
+  {
+    "version" : "2027.0.0",
+    "path" : "https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/2027.0.0",
+    "status" : "release",
+    "sequence" : "2027",
+    "fhirversion" : "4.0.1",
+    "date" : "2026-12-16",
+    "current" : true,
+    "desc" : "Release 2027.0.0 of the MII Core Dataset module Laboratory Report."
+  }],
+  "package-id" : "de.medizininformatikinitiative.kerndatensatz.laborbefund",
+  "canonical" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor",
+  "title" : "MII IG Laborbefund",
+  "category" : "Research",
+  "introduction" : "The Laboratory Report module of the MII Core Dataset describes laboratory orders, laboratory reports and laboratory tests with their results."
+}
