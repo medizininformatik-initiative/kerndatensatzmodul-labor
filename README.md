@@ -32,7 +32,9 @@ Mit denselben Versionen von IG Publisher und SUSHI, die die CI verwendet:
 scripts/build-local.sh
 ```
 
-Das Skript liest die Versionen aus `.github/workflows/ig-publisher.yml`, lädt den IG Publisher nach `input-cache/` und prüft dessen Prüfsumme. `scripts/build-local.sh --sushi-only` führt nur SUSHI aus, `--tx <url>` wählt den Terminologieserver.
+Die Versionen legt die CI fest: `.github/workflows/ig-publisher.yml` ruft die wiederverwendbare Build-Workflow `ci_build.yml` des [Modul-Templates](https://github.com/medizininformatik-initiative/mii-kds-module-template) auf, und das Skript liest die Pins aus genau der Fassung, auf die der Aufruf zeigt. Es lädt den IG Publisher nach `input-cache/` und prüft dessen Prüfsumme. `scripts/build-local.sh --sushi-only` führt nur SUSHI aus, `--tx <url>` wählt den Terminologieserver, `--print-pins` zeigt die Versionen und ihre Quelle.
+
+Über das Basis-Paket hängt das Modul von zwei Paketen ab, die es nur auf dem [Zentralen Terminologieserver des BfArM](https://terminologien.bfarm.de) gibt: `kbv.all.terminology.allergyintolerance` 1.0.0 und `bfarm.terminologien.icdo3` 2019.0.0. Die CI installiert sie selbst; für einen lokalen Build lädt man sie einmal dort herunter (die Download-Bedingungen gelten) und entpackt sie nach `~/.fhir/packages/<name>#<version>/`.
 
 Die Skripte von HL7 (`_build`, `_genonce`, `_gencontinuous`, `_updatePublisher`) gehören nicht ins Repository: Seit Version 3.0.6 meldet der IG Publisher Skripte im Wurzelverzeichnis eines IG als Fehler, und eine künftige Version bricht den Build dort ab. Wer sie verwenden möchte, lädt sie aus [HL7/ig-publisher-scripts](https://github.com/HL7/ig-publisher-scripts); `.gitignore` hält sie aus dem Repository heraus.
 
