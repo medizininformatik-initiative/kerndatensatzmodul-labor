@@ -25,13 +25,13 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
 | :--- | :--- |
 | Patient.id | Must Support, but optional |
 | Patient.meta | Must Support, but optional |
-| ServiceRequest.identifier | Request number of the test requested, identified unambiguously at least by system and value. Serves to link the laboratory system and the requesting system. |
-| ServiceRequest.status | Fixed value, since only final requests are to be represented. |
-| ServiceRequest.intent | Fixed value, a ServiceRequest always represents the request for diagnostics. |
+| ServiceRequest.identifier | Order number of the requested test, identified unambiguously at least by system and value. Serves to link the laboratory system and the ordering system. |
+| ServiceRequest.status | Fixed value, since only final orders are to be represented. |
+| ServiceRequest.intent | Fixed value, a laboratory order always orders diagnostics. |
 | ServiceRequest.category | Fixed coding`laboratory`(observation-category), further codings permitted. |
 | ServiceRequest.code | Preferably a LOINC code for orders from[MII VS Labor Order Codes](ValueSet-mii-vs-labor-order-codes.md)(binding preferred); other codes are permitted. If the laboratory parameters requested are not available in coded form -> CodeableConcept.text |
 | ServiceRequest.subject | A reference to the patient must always be present |
-| ServiceRequest.authoredOn | Creation date of the request; if that is not available, the date the request was received |
+| ServiceRequest.authoredOn | Creation date of the order; if that is not available, the date the order was received |
 | ServiceRequest.specimen | Optional reference; future specifications of further Core Dataset modules may set out requirements in this regard. |
 
 ### Mapping to the logical model
@@ -228,7 +228,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-27",
+  "date" : "2026-12-10",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -246,7 +246,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
       },
       {
         "url" : "content",
-        "valueString" : "Auftrag für eine Laboruntersuchung"
+        "valueString" : "Anforderung einer Laboruntersuchung"
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     },
@@ -591,7 +591,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Auftrag",
+      "definition" : "Anforderung",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -611,7 +611,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
           },
           {
             "url" : "content",
-            "valueString" : "auftrag"
+            "valueString" : "Anforderung"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -647,7 +647,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Klassifikation als Laborauftrag",
+      "definition" : "Klassifikation als Laboranforderung",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -656,7 +656,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
           },
           {
             "url" : "content",
-            "valueString" : "Klassifikation als Laborauftrag"
+            "valueString" : "Klassifikation als Laboranforderung"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },
@@ -746,7 +746,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Ein LOINC Code für den Laborparameter bzw. Labortest, der beauftragt wurde.",
+      "definition" : "Ein LOINC Code für den Laborparameter bzw. Labortest, der angefordert wurde.",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -755,7 +755,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
           },
           {
             "url" : "content",
-            "valueString" : "Ein LOINC Code für den Laborparameter bzw. Labortest, der beauftragt wurde."
+            "valueString" : "Ein LOINC Code für den Laborparameter bzw. Labortest, der angefordert wurde."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },
@@ -898,7 +898,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Fall oder Kontakt, in dem der Laborauftrag gestellt wurde.",
+      "definition" : "Fall oder Kontakt, in dem die Laboranforderung gestellt wurde.",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -907,7 +907,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
           },
           {
             "url" : "content",
-            "valueString" : "Fall oder Kontakt, in dem der Laborauftrag gestellt wurde."
+            "valueString" : "Fall oder Kontakt, in dem die Laboranforderung gestellt wurde."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },
@@ -963,7 +963,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Das Datum und ggfs. Uhrzeit, an dem der Laborauftrag ursprünglich verfasst wurde.",
+      "definition" : "Das Datum und ggfs. Uhrzeit, an dem die Laboranforderung ursprünglich verfasst wurde.",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -972,7 +972,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
           },
           {
             "url" : "content",
-            "valueString" : "Das Datum und ggfs. Uhrzeit, an dem der Laborauftrag ursprünglich verfasst wurde."
+            "valueString" : "Das Datum und ggfs. Uhrzeit, an dem die Laboranforderung ursprünglich verfasst wurde."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },

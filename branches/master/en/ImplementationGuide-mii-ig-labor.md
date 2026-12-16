@@ -1318,7 +1318,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ValueSet/mii-vs-labor-order-codes"
       },
       "name" : "MII VS Labor Order Codes",
-      "description" : "Kodierung der Beauftragungen von Laboruntersuchungen",
+      "description" : "Kodierung von Laboranforderungen",
       "exampleBoolean" : false
     },
     {

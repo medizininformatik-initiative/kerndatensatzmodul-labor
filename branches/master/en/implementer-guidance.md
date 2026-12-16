@@ -21,6 +21,10 @@ Their data types and cardinalities are not normative; the profiles define the bi
 
 The [UML Diagrams](uml-diagrams.md) illustrate the relationships between the elements and the references between the resources.
 
+**3. Terms**
+
+The guide uses the terms of the logical models: **laboratory report**, **laboratory test**, **laboratory order**, **specimen**. The names of the FHIR resources (`DiagnosticReport`, `Observation`, `ServiceRequest`, `Specimen`) appear only where the resource, an element or a path is meant. The points in time keep their own names, for example **request time** (see [Laboratory Timestamps](laboratory-timestamps.md)).
+
 ### Conformance
 
 The conformance rules apply across the whole Core Dataset and are maintained by the Meta module, not repeated here:
@@ -33,7 +37,7 @@ The conformance rules apply across the whole Core Dataset and are maintained by 
 
 ### Technical Artifacts
 
-* [Profiles](profiles.md) — the laboratory report, laboratory test and laboratory request profiles with their constraints and notes
+* [Profiles](profiles.md) — the laboratory report, laboratory test and laboratory order profiles with their constraints and notes
 * [Extensions](extensions.md) — source of the clinical reference date, interpretation-affecting property
 * [Value Sets](value-sets.md) — the nine value sets the module defines
 * [Terminology](terminology.md) — LOINC coding, the MII-300 subset, units and UCUM

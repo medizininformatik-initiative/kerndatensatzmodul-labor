@@ -164,7 +164,7 @@
   "title" : "MII VS Labor Order Codes",
   "status" : "active",
   "experimental" : false,
-  "date" : "2023-12-12",
+  "date" : "2026-12-10",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -173,7 +173,7 @@
       "value" : "https://www.medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Kodierung der Beauftragungen von Laboruntersuchungen",
+  "description" : "Kodierung von Laboranforderungen",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

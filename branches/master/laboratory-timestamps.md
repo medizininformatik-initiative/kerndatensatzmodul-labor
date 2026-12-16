@@ -24,7 +24,7 @@ If different collection or laboratory receipt times are available for the indivi
 
 Interpretation: This point in time matters for sorting analyses over time. It always precedes the documentation time.
 
-Data model: The clinical reference time is modelled both as a property of the individual test (Observation) and of the laboratory report (DiagnosticReport). This introduces redundancy in most cases. In addition, laboratory receipt time and collection time are modelled as properties of the specimen (Specimen Bioprobe Core, Biobank module), which creates further redundancy.
+Data model: The clinical reference time is modelled both as a property of the individual test (`Observation`) and of the laboratory report (`DiagnosticReport`). This introduces redundancy in most cases. In addition, laboratory receipt time and collection time are modelled as properties of the specimen (Specimen Bioprobe Core, Biobank module), which creates further redundancy.
 
 #### Collection time
 
@@ -48,17 +48,17 @@ Data model: The laboratory receipt time is modelled as a property of the specime
 
 #### Request time
 
-Description: Time at which a request (laboratory request, service request) for a laboratory test was sent or — if that is not available — the time at which this request reached the laboratory.
+Description: Time at which the laboratory order (`ServiceRequest`) for a laboratory test was sent or — if that is not available — the time at which this order reached the laboratory.
 
-Interpretation: As a rule this is the earliest documented point in time of a laboratory test, but in the case of add-on requests it can also fall after the blood draw, by days or even weeks.
+Interpretation: As a rule this is the earliest documented point in time of a laboratory test, but in the case of add-on orders it can also fall after the blood draw, by days or even weeks.
 
-Depending on the kind of request (electronic and ahead of the specimen's arrival, or on paper and almost simultaneous with the specimen's receipt) and on whether add-on request times are documented, this timestamp can be interpreted only very heterogeneously and site-dependently. It is usually less relevant for clinical questions, but can be used for questions of process optimisation or plausibility checking.
+Depending on the kind of order (electronic and ahead of the specimen's arrival, or on paper and almost simultaneous with the specimen's receipt) and on whether the request times of add-on orders are documented, this timestamp can be interpreted only very heterogeneously and site-dependently. It is usually less relevant for clinical questions, but can be used for questions of process optimisation or plausibility checking.
 
-Data model: Modelled as a property of the order (ServiceRequest).
+Data model: Modelled as a property of the laboratory order (`ServiceRequest`).
 
 #### ~~Order time~~ – term not used
 
-The term "order time" is deliberately not used, because it is used ambiguously. On the one hand it can denote the time at which a laboratory test was ordered (the request time). On the other hand the word "order" is sometimes used synonymously for a laboratory report, so "order time" can be misread as "time of a laboratory report" and thus as any of several different timestamps (clinical reference time or documentation time of the report).
+The term "order time" (German *Auftragszeitpunkt*) is deliberately not used, because it is ambiguous. On the one hand it can denote the time at which a laboratory test was ordered (the request time). On the other hand, in German laboratory usage *Auftrag* (order) sometimes stands for the laboratory report, so "order time" can be misread as "time of a laboratory report" and thus as any of several different timestamps (clinical reference time or documentation time of the report).
 
 #### Documentation time of the test
 
@@ -68,7 +68,7 @@ Interpretation: A release time, a transmission time, or a printing time where re
 
 Only from this point onwards are medical decisions on the basis of the laboratory result possible. Depending on how long the test takes, hours or days — rarely weeks — can pass between the clinical reference time and the documentation time.
 
-Data model: Modelled as a property of the laboratory test (Observation).
+Data model: Modelled as a property of the laboratory test (`Observation`).
 
 #### Documentation time of the report
 
@@ -80,7 +80,7 @@ Interpretation: Stating the "time the report was issued" (Rili-BÄK 2023) is one
 
 Its availability is therefore expected to be higher than that of the documentation time of the individual laboratory test. For some questions the documentation time of the report can thus serve as a surrogate for the point from which medical decisions on the basis of the laboratory result became possible. It should be noted, though, that deviations of days — rarely weeks — can occur.
 
-Data model: Modelled as a property of the laboratory report (DiagnosticReport).
+Data model: Modelled as a property of the laboratory report (`DiagnosticReport`).
 
 ### FHIR mapping
 

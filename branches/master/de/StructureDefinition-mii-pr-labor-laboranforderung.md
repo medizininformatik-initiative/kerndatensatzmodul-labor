@@ -66,8 +66,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
 | Patient.id | Must-support, jedoch optional |
 | Patient.meta | Must-support, jedoch optional |
 | ServiceRequest.identifier | Anforderungsnummer der gewünschten Untersuchung, min. eindeutig durch System und Value identifiziert. Dient zur Verknüfung des Labor-Systems und dem anfordernden System. |
-| ServiceRequest.status | Fixed value, da nur finale Anforderungen abgebildet werden sollen. |
-| ServiceRequest.intent | Fixed value, ServiceRequest repräsentiert immer die Anforderung der Diagnostik. |
+| ServiceRequest.status | Fester Wert, da nur finale Anforderungen abgebildet werden sollen. |
+| ServiceRequest.intent | Fester Wert, eine Laboranforderung fordert immer Diagnostik an. |
 | ServiceRequest.category | Festes Coding`laboratory`(observation-category), weitere Codings erlaubt. |
 | ServiceRequest.code | Vorzugsweise ein LOINC-Code für Anforderungen aus[MII VS Labor Order Codes](ValueSet-mii-vs-labor-order-codes.md)(Binding preferred); andere Codes sind zulässig. Falls angeforderte Laborparameter nicht kodiert vorliegen -> CodeableConcept.text |
 | ServiceRequest.subject | Bezug zum Patienten muss stets gegeben sein |
@@ -268,7 +268,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-27",
+  "date" : "2026-12-10",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -286,7 +286,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
       },
       {
         "url" : "content",
-        "valueString" : "Auftrag für eine Laboruntersuchung"
+        "valueString" : "Anforderung einer Laboruntersuchung"
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     },
@@ -631,7 +631,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Auftrag",
+      "definition" : "Anforderung",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -651,7 +651,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
           },
           {
             "url" : "content",
-            "valueString" : "auftrag"
+            "valueString" : "Anforderung"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -687,7 +687,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Klassifikation als Laborauftrag",
+      "definition" : "Klassifikation als Laboranforderung",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -696,7 +696,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
           },
           {
             "url" : "content",
-            "valueString" : "Klassifikation als Laborauftrag"
+            "valueString" : "Klassifikation als Laboranforderung"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },
@@ -786,7 +786,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Ein LOINC Code für den Laborparameter bzw. Labortest, der beauftragt wurde.",
+      "definition" : "Ein LOINC Code für den Laborparameter bzw. Labortest, der angefordert wurde.",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -795,7 +795,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
           },
           {
             "url" : "content",
-            "valueString" : "Ein LOINC Code für den Laborparameter bzw. Labortest, der beauftragt wurde."
+            "valueString" : "Ein LOINC Code für den Laborparameter bzw. Labortest, der angefordert wurde."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },
@@ -938,7 +938,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Fall oder Kontakt, in dem der Laborauftrag gestellt wurde.",
+      "definition" : "Fall oder Kontakt, in dem die Laboranforderung gestellt wurde.",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -947,7 +947,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
           },
           {
             "url" : "content",
-            "valueString" : "Fall oder Kontakt, in dem der Laborauftrag gestellt wurde."
+            "valueString" : "Fall oder Kontakt, in dem die Laboranforderung gestellt wurde."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },
@@ -1003,7 +1003,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "Das Datum und ggfs. Uhrzeit, an dem der Laborauftrag ursprünglich verfasst wurde.",
+      "definition" : "Das Datum und ggfs. Uhrzeit, an dem die Laboranforderung ursprünglich verfasst wurde.",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -1012,7 +1012,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
           },
           {
             "url" : "content",
-            "valueString" : "Das Datum und ggfs. Uhrzeit, an dem der Laborauftrag ursprünglich verfasst wurde."
+            "valueString" : "Das Datum und ggfs. Uhrzeit, an dem die Laboranforderung ursprünglich verfasst wurde."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },

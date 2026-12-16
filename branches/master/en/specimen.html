@@ -242,7 +242,7 @@
       <li><a href="profiles.html">Profiles</a></li>
       <li><a href="StructureDefinition-mii-pr-labor-laborbefund.html">Laboratory Report</a></li>
       <li><a href="StructureDefinition-mii-pr-labor-laboruntersuchung.html">Laboratory Test</a></li>
-      <li><a href="StructureDefinition-mii-pr-labor-laboranforderung.html">Laboratory Request</a></li>
+      <li><a href="StructureDefinition-mii-pr-labor-laboranforderung.html">Laboratory Order</a></li>
       <li><a href="extensions.html">Extensions</a></li>
       <li><a href="capability-statements.html">Capability Statements</a></li>
       <li><a href="logical-models.html">Logical Models</a></li>
@@ -339,7 +339,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div>
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-<p>Laboratory reports frequently carry comments about the specimen as well (for example, "specimen haemolytic"). At present this information is not captured in the Laboratory Report module, but it can be captured in the FHIR profile Specimen (Specimen Bioprobe Core) of the Biobank extension module. Alternatively, comments relating to a specimen can be stored unstructured, as additional information on the corresponding measured values. That can even be the more sensible solution where the primary systems likewise handle the assignment of such comments at the level of the individual test.</p>
+<p>Laboratory reports frequently carry comments about the specimen as well (for example, "specimen haemolytic"). At present this information is not captured in the Laboratory Report module, but it can be captured in the FHIR profile Specimen Bioprobe Core (<code class="language-plaintext highlighter-rouge">Specimen</code>) of the Biobank extension module. Alternatively, comments relating to a specimen can be stored unstructured, as additional information on the corresponding measured values. That can even be the more sensible solution where the primary systems likewise handle the assignment of such comments at the level of the individual test.</p>
 
 <h3 id="existing-profiles-in-the-mii-core-dataset">Existing profiles in the MII Core Dataset</h3>
 
@@ -417,7 +417,7 @@ See the profile <a href="https://simplifier.net/medizininformatikinitiative-modu
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 10:08:00 +0000">
+  <span title="2026-12-16 10:14:00 +0000">
     2026-12-16
   </span>
 

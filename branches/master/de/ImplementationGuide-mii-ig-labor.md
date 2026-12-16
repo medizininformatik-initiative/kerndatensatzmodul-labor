@@ -1320,7 +1320,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "ValueSet/mii-vs-labor-order-codes"
       },
       "name" : "MII VS Labor Order Codes",
-      "description" : "Kodierung der Beauftragungen von Laboruntersuchungen",
+      "description" : "Kodierung von Laboranforderungen",
       "exampleBoolean" : false
     },
     {

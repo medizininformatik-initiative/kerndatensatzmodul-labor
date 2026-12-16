@@ -242,7 +242,7 @@
       <li><a href="profiles.html">Profiles</a></li>
       <li><a href="StructureDefinition-mii-pr-labor-laborbefund.html">Laboratory Report</a></li>
       <li><a href="StructureDefinition-mii-pr-labor-laboruntersuchung.html">Laboratory Test</a></li>
-      <li><a href="StructureDefinition-mii-pr-labor-laboranforderung.html">Laboratory Request</a></li>
+      <li><a href="StructureDefinition-mii-pr-labor-laboranforderung.html">Laboratory Order</a></li>
       <li><a href="extensions.html">Extensions</a></li>
       <li><a href="capability-statements.html">Capability Statements</a></li>
       <li><a href="logical-models.html">Logical Models</a></li>
@@ -370,7 +370,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Interpretation: This point in time matters for sorting analyses over time. It always precedes the documentation time.</p>
 
-<p>Data model: The clinical reference time is modelled both as a property of the individual test (Observation) and of the laboratory report (DiagnosticReport). This introduces redundancy in most cases. In addition, laboratory receipt time and collection time are modelled as properties of the specimen (Specimen Bioprobe Core, Biobank module), which creates further redundancy.</p>
+<p>Data model: The clinical reference time is modelled both as a property of the individual test (<code class="language-plaintext highlighter-rouge">Observation</code>) and of the laboratory report (<code class="language-plaintext highlighter-rouge">DiagnosticReport</code>). This introduces redundancy in most cases. In addition, laboratory receipt time and collection time are modelled as properties of the specimen (Specimen Bioprobe Core, Biobank module), which creates further redundancy.</p>
 
 <h4 id="collection-time">Collection time</h4>
 
@@ -394,17 +394,17 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h4 id="request-time">Request time</h4>
 
-<p>Description: Time at which a request (laboratory request, service request) for a laboratory test was sent or — if that is not available — the time at which this request reached the laboratory.</p>
+<p>Description: Time at which the laboratory order (<code class="language-plaintext highlighter-rouge">ServiceRequest</code>) for a laboratory test was sent or — if that is not available — the time at which this order reached the laboratory.</p>
 
-<p>Interpretation: As a rule this is the earliest documented point in time of a laboratory test, but in the case of add-on requests it can also fall after the blood draw, by days or even weeks.</p>
+<p>Interpretation: As a rule this is the earliest documented point in time of a laboratory test, but in the case of add-on orders it can also fall after the blood draw, by days or even weeks.</p>
 
-<p>Depending on the kind of request (electronic and ahead of the specimen's arrival, or on paper and almost simultaneous with the specimen's receipt) and on whether add-on request times are documented, this timestamp can be interpreted only very heterogeneously and site-dependently. It is usually less relevant for clinical questions, but can be used for questions of process optimisation or plausibility checking.</p>
+<p>Depending on the kind of order (electronic and ahead of the specimen's arrival, or on paper and almost simultaneous with the specimen's receipt) and on whether the request times of add-on orders are documented, this timestamp can be interpreted only very heterogeneously and site-dependently. It is usually less relevant for clinical questions, but can be used for questions of process optimisation or plausibility checking.</p>
 
-<p>Data model: Modelled as a property of the order (ServiceRequest).</p>
+<p>Data model: Modelled as a property of the laboratory order (<code class="language-plaintext highlighter-rouge">ServiceRequest</code>).</p>
 
 <h4 id="order-time--term-not-used"><del>Order time</del> – term not used</h4>
 
-<p>The term "order time" is deliberately not used, because it is used ambiguously. On the one hand it can denote the time at which a laboratory test was ordered (the request time). On the other hand the word "order" is sometimes used synonymously for a laboratory report, so "order time" can be misread as "time of a laboratory report" and thus as any of several different timestamps (clinical reference time or documentation time of the report).</p>
+<p>The term "order time" (German <em>Auftragszeitpunkt</em>) is deliberately not used, because it is ambiguous. On the one hand it can denote the time at which a laboratory test was ordered (the request time). On the other hand, in German laboratory usage <em>Auftrag</em> (order) sometimes stands for the laboratory report, so "order time" can be misread as "time of a laboratory report" and thus as any of several different timestamps (clinical reference time or documentation time of the report).</p>
 
 <h4 id="documentation-time-of-the-test">Documentation time of the test</h4>
 
@@ -414,7 +414,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Only from this point onwards are medical decisions on the basis of the laboratory result possible. Depending on how long the test takes, hours or days — rarely weeks — can pass between the clinical reference time and the documentation time.</p>
 
-<p>Data model: Modelled as a property of the laboratory test (Observation).</p>
+<p>Data model: Modelled as a property of the laboratory test (<code class="language-plaintext highlighter-rouge">Observation</code>).</p>
 
 <h4 id="documentation-time-of-the-report">Documentation time of the report</h4>
 
@@ -426,7 +426,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Its availability is therefore expected to be higher than that of the documentation time of the individual laboratory test. For some questions the documentation time of the report can thus serve as a surrogate for the point from which medical decisions on the basis of the laboratory result became possible. It should be noted, though, that deviations of days — rarely weeks — can occur.</p>
 
-<p>Data model: Modelled as a property of the laboratory report (DiagnosticReport).</p>
+<p>Data model: Modelled as a property of the laboratory report (<code class="language-plaintext highlighter-rouge">DiagnosticReport</code>).</p>
 
 <h3 id="fhir-mapping">FHIR mapping</h3>
 
@@ -505,7 +505,7 @@ The test time is not meant to be the time of the actual measurement, however, an
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 10:08:00 +0000">
+  <span title="2026-12-16 10:14:00 +0000">
     2026-12-16
   </span>
 

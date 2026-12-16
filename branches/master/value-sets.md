@@ -3,7 +3,7 @@ Alongside the international terminologies it uses, the Laboratory Report module 
 | ValueSet | Purpose |
 |---|---|
 | [Laboratory area](ValueSet-mii-vs-labor-laborbereich.html) | Laboratory tests are grouped into diagnostic disciplines. |
-| [Order codes](ValueSet-mii-vs-labor-order-codes.html) | Coding of laboratory test requests. |
+| [Order codes](ValueSet-mii-vs-labor-order-codes.html) | Coding of laboratory orders. |
 | [Coded laboratory results](ValueSet-mii-vs-labor-laborergebnis-codiert.html) | Coded results, covering qualitative and semiquantitative findings. |
 | [Qualitative laboratory results](ValueSet-mii-vs-labor-laborergebnis-qualitativ.html) | Coding for qualitative laboratory results. |
 | [Semiquantitative laboratory results](ValueSet-mii-vs-labor-laborergbenis-semiquantitativ.html) | Coding for semiquantitative laboratory results. |
