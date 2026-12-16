@@ -25,7 +25,7 @@ Description: "Dieses Profil beschreibt eine Laboranforderung in der Medizininfor
 * insert CRMIArtifactContributors
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-12-10"
+* ^date = "2026-12-16"
 * ^purpose = "Dieses Profil beschreibt eine Laboranforderung in der Medizininformatik-Initiative."
 * id MS
 * meta MS
@@ -140,6 +140,7 @@ Description: "Dieses Profil beschreibt eine Laboranforderung in der Medizininfor
 * insert Translation(specimen ^short, en-US, Specimen)
 * insert Translation(specimen ^definition, de-DE, [[Eine oder mehrere Bioproben, die der Labortest verwendet.]])
 * insert Translation(specimen ^definition, en-US, One or more specimens that are used by the laboratory test.)
+* specimen only Reference($SpecimenCore)
 * specimen
   * reference MS
   * identifier MS

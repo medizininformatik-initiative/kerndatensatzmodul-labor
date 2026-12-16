@@ -34,7 +34,7 @@ Description: "Dieses Profil beschreibt eine Laborergebnis in der Medizininformat
 * insert Translation(modifierExtension[interpretationsbeeinflussendeEigenschaft] ^definition, en-US, [[Description of interpretation-influencing specimen property]])
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-12-10"
+* ^date = "2026-12-16"
 * ^purpose = "Dieses Profil beschreibt ein Laborergebnis in der Medizininformatik-Initiative."
 * obeys mii-lab-2
 * id MS
@@ -235,6 +235,7 @@ Description: "Dieses Profil beschreibt eine Laborergebnis in der Medizininformat
 * insert Translation(method ^short, en-US, Method)
 * insert Translation(method ^definition, de-DE, [[Konkrete Untersuchungsmethode, wenn der verwendete LOINC-Code für den Laborparameter keine Methode enthält.]])
 * insert Translation(method ^definition, en-US, [[Specific examination method, if the LOINC code for the laboratory test does not contain a method]])
+* specimen only Reference($SpecimenCore)
 * specimen MS
   * ^short = "Probenmaterial"
   * ^definition = "Probe, auf deren Basis die Laboruntersuchungen angefertigt werden"
