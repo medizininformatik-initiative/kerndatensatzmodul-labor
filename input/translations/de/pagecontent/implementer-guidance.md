@@ -17,6 +17,10 @@ Datentypen und Kardinalitäten darin sind nicht verpflichtend; die verbindlichen
 
 Die [UML-Diagramme](uml-diagrams.html) veranschaulichen die Beziehungen zwischen den Elementen und die Verweise zwischen den Ressourcen.
 
+**3. Begriffe**
+
+Der Leitfaden verwendet die Begriffe der logischen Modelle: *Laborbefund*, *Laboruntersuchung*, *Laboranforderung*, *Probenmaterial*. Die Namen der FHIR-Ressourcen (`DiagnosticReport`, `Observation`, `ServiceRequest`, `Specimen`) stehen nur dort, wo die Ressource, ein Element oder ein Pfad gemeint ist. Die Zeitpunkte behalten ihre eigenen Namen, etwa *Anforderungszeitpunkt* (siehe [Laborzeitstempel](laboratory-timestamps.html)).
+
 ### Konformität
 
 Die Konformitätsregeln gelten für den gesamten Kerndatensatz und werden vom Modul Meta gepflegt, nicht hier wiederholt:

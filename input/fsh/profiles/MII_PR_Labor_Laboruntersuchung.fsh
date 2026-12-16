@@ -34,7 +34,7 @@ Description: "Dieses Profil beschreibt eine Laborergebnis in der Medizininformat
 * insert Translation(modifierExtension[interpretationsbeeinflussendeEigenschaft] ^definition, en-US, [[Description of interpretation-influencing specimen property]])
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-11-23"
+* ^date = "2026-12-10"
 * ^purpose = "Dieses Profil beschreibt ein Laborergebnis in der Medizininformatik-Initiative."
 * obeys mii-lab-2
 * id MS
@@ -75,10 +75,10 @@ Description: "Dieses Profil beschreibt eine Laborergebnis in der Medizininformat
 * basedOn only Reference(ServiceRequest)
 * basedOn MS
   * ^short = "Basiert auf"
-  * ^definition = "Bezug zum Laborauftrag, auf dem diese Laboruntersuchung basiert."
+  * ^definition = "Bezug zur Laboranforderung, auf der diese Laboruntersuchung basiert."
 * insert Translation(basedOn ^short, de-DE, Basiert auf)
 * insert Translation(basedOn ^short, en-US, Based on)
-* insert Translation(basedOn ^definition, de-DE, [[Bezug zum Laborauftrag, auf dem diese Laboruntersuchung basiert.]])
+* insert Translation(basedOn ^definition, de-DE, [[Bezug zur Laboranforderung, auf der diese Laboruntersuchung basiert.]])
 * insert Translation(basedOn ^definition, en-US, [[Reference to the laboratory order on which this laboratory test is based.]])
 * status MS
   * ^short = "Status"
