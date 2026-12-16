@@ -39,3 +39,9 @@ The discriminator type 'pattern' is deprecated in R5+. For future compatibility,
 
 # IG Publisher 3.x: scripts in sub-folders are the template tooling (sync-scripts.yml), not run by the publisher; root scripts stay an error.
 %scripts or programs in sub-folders: scripts/%
+
+# Die Jurisdiction-Bindung von FHIR R4 nennt urn:iso:std:iso:3166:-2, das kein Paket liefert; das Modul nutzt nur urn:iso:std:iso:3166#DE.
+%A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found%
+
+# Die IG-ID mii-ig-labor ist Teil der Canonical der ImplementationGuide-Ressource und bleibt stabil.
+%The Implementation Guide Resource id should be de.medizininformatikinitiative.kerndatensatz.laborbefund%
