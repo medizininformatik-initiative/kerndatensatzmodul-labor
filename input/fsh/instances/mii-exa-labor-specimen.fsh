@@ -8,7 +8,7 @@ Description: "Venous blood specimen of the renal diagnostics order. It arrived h
 * identifier.system = "https://example.org/fhir/sid/test-specimens"
 * identifier.value = "4999"
 * status = #available
-* type.coding[sct] = $sct#122555007 "Venous blood specimen"
+* type.coding[sct] = $sct-no-ver#122555007 "Venous blood specimen"
 * type.text = "Venöses Vollblut"
 * condition = $v2-0493#HEM "Hemolyzed"
 * subject.reference = "Patient/111"
@@ -25,7 +25,7 @@ Description: "24-hour urine collection of the renal diagnostics order."
 * identifier.system = "https://example.org/fhir/sid/test-specimens"
 * identifier.value = "4998"
 * status = #available
-* type.coding[sct] = $sct#276833005 "24 hour urine specimen"
+* type.coding[sct] = $sct-no-ver#276833005 "24 hour urine specimen"
 * type.text = "24-Stunden-Sammelurin"
 * subject.reference = "Patient/111"
 * receivedTime = "2018-11-20T08:40:00+01:00"
@@ -42,7 +42,7 @@ Description: "Spot urine specimen of the renal diagnostics order, for the urine 
 * identifier.system = "https://example.org/fhir/sid/test-specimens"
 * identifier.value = "4997"
 * status = #available
-* type.coding[sct] = $sct#278020009 "Spot urine specimen"
+* type.coding[sct] = $sct-no-ver#278020009 "Spot urine specimen"
 * type.text = "Spontanurin"
 * subject.reference = "Patient/111"
 * receivedTime = "2018-11-20T08:40:00+01:00"
