@@ -13,7 +13,9 @@ Diese Seite dokumentiert die spezifischen Extensions für das Modul Laborbefund.
 
 **Kontext**: 
 - `Observation.effective.ofType(dateTime)`
+- `Observation.effective.ofType(Period)`
 - `DiagnosticReport.effective.ofType(dateTime)`
+- `DiagnosticReport.effective.ofType(Period)`
 
 **Kardinalität**: 0..1
 
@@ -135,7 +137,7 @@ Auf klinischen Laborbefunden findet sich diese Eigenschaft meistens in einem Fre
 ### Hinweise zur Implementierung
 
 #### Quelle Klinisches Bezugsdatum
-- Diese Extension wird an das `effectiveDateTime` Element angehängt
+- Diese Extension wird an `effective[x]` (`dateTime` oder `Period`) der Laboruntersuchung oder des Laborbefunds angehängt
 - Sie ermöglicht die präzise Dokumentation, ob das angegebene Datum dem Zeitpunkt der Probenentnahme oder dem Eingang im Labor entspricht
 - Dies ist besonders relevant für die korrekte zeitliche Einordnung von Laborwerten im klinischen Kontext
 

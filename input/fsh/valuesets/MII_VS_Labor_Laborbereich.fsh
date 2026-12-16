@@ -18,7 +18,7 @@ Description: "Laboruntersuchungen werden in diagnostische Fachbereiche (untersuc
 * insert CRMIArtifactContributors
 * ^status = #active
 * ^experimental = false
-* ^date = "2023-12-12"
+* ^date = "2026-12-10"
 * $loinc#18717-9 "Blood bank studies (set)"
 * $loinc#18718-7 "Cell marker studies (set)"
 * $loinc#18719-5 "Chemistry studies (set)"

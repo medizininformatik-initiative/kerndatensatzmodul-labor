@@ -44,8 +44,8 @@ The specimen is not profiled here. The module uses the SpecimenCore profile of t
 
 | Publication | |
 |---|---|
-| Date | not yet published |
-| Version | 2027.0.0-ci |
+| Date | 2026-12-16 |
+| Version | 2027.0.0 |
 | Status | active |
 | Realm | DE |
 

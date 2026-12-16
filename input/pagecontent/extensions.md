@@ -13,7 +13,9 @@ This page documents the extensions specific to the Laboratory Report module. The
 
 **Context**:
 - `Observation.effective.ofType(dateTime)`
+- `Observation.effective.ofType(Period)`
 - `DiagnosticReport.effective.ofType(dateTime)`
+- `DiagnosticReport.effective.ofType(Period)`
 
 **Cardinality**: 0..1
 
@@ -135,7 +137,7 @@ On clinical laboratory reports this property is usually found in a free-text com
 ### Implementation notes
 
 #### Source of the clinical reference date
-- This extension is attached to the `effectiveDateTime` element
+- This extension is attached to `effective[x]` (`dateTime` or `Period`) of the laboratory test or the laboratory report
 - It allows precise documentation of whether the date given corresponds to the time of specimen collection or to receipt in the laboratory
 - This matters particularly for placing laboratory values correctly in time within the clinical context
 
