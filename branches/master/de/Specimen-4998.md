@@ -1,9 +1,5 @@
 # mii-exa-labor-specimen-24h-urin - MII IG Laborbefund v2027.0.0-ci
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-labor-specimen-24h-urin**
-
 ## Beispiel Specimen: mii-exa-labor-specimen-24h-urin
 
 -------

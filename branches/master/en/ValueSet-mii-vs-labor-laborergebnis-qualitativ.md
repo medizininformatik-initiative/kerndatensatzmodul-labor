@@ -1,18 +1,6 @@
 # MII VS Labor Laborergebnis Qualitativ - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Labor Laborergebnis Qualitativ**
-
 ## ValueSet: MII VS Labor Laborergebnis Qualitativ 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborergebnis-qualitativ | *Version*:2027.0.0-ci |
-| Active as of 2023-12-12 | *Computable Name*:MII_VS_Labor_Laborergebnis_Qualitativ |
-
- 
-Kodierung für qualitative Laborergebnisse 
 
  **References** 
 

@@ -1,18 +1,6 @@
 # MII VS Labor Laborbereich - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Labor Laborbereich**
-
 ## ValueSet: MII VS Labor Laborbereich 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborbereich | *Version*:2027.0.0-ci |
-| Active as of 2023-12-12 | *Computable Name*:MII_VS_Labor_Laborbereich |
-
- 
-Laboruntersuchungen werden in diagnostische Fachbereiche (untersuchende Fachbereiche) gruppiert. 
 
  **References** 
 

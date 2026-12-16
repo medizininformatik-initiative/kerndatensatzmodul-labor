@@ -1,9 +1,5 @@
 # mii-exa-labor-specimen - MII IG Laborbefund v2027.0.0-ci
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-labor-specimen**
-
 ## Beispiel Specimen: mii-exa-labor-specimen
 
 -------

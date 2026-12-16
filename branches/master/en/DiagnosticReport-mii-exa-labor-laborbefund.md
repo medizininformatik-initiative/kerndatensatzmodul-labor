@@ -1,9 +1,5 @@
 # Laboratory report: renal diagnostics - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Laboratory report: renal diagnostics**
-
 ## Example DiagnosticReport: Laboratory report: renal diagnostics
 
 -------
@@ -16,7 +12,7 @@ Profile: [MII PR Labor Laborbefund](StructureDefinition-mii-pr-labor-laborbefund
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.2.0/CodeSystem-v3-ActReason.html)
 
-## Laboratory report (Laboratory) 
+### Laboratory report (Laboratory) 
 
 | | |
 | :--- | :--- |

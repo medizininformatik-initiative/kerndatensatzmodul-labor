@@ -1,9 +1,5 @@
 # Metadata Overview - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Versioning**](version-history.md)
-* **Metadata Overview**
-
 ## Metadata Overview
 
 This page documents the computable metadata this guide carries, so that its artifacts can be found, judged, validated, cited and reused — by people and by software alike.

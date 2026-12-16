@@ -1,9 +1,5 @@
 # mii-exa-labor-patient - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-labor-patient**
-
 ## Example Patient: mii-exa-labor-patient
 
 -------

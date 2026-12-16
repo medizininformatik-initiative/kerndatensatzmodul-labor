@@ -1,9 +1,5 @@
 # Guidance for Implementers - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Implementers**
-
 ## Guidance for Implementers
 
 This page collects what is needed to implement the Laboratory Report module in FHIR-based systems.

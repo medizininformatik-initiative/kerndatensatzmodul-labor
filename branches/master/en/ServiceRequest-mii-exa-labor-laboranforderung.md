@@ -1,9 +1,5 @@
 # Laboratory order: renal diagnostics - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Laboratory order: renal diagnostics**
-
 ## Example ServiceRequest: Laboratory order: renal diagnostics
 
 -------
@@ -34,9 +30,9 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **specimen**: 
 
-* [Specimen: identifier = https://example.org/fhir/sid/test-specimens#4999; type = ; receivedTime = 2018-11-20 08:40:00+0100; condition = Hemolyzed](Specimen-4999.md)
-* [Specimen: identifier = https://example.org/fhir/sid/test-specimens#4998; type = ; receivedTime = 2018-11-20 08:40:00+0100](Specimen-4998.md)
-* [Specimen: identifier = https://example.org/fhir/sid/test-specimens#4997; type = ; receivedTime = 2018-11-20 08:40:00+0100](Specimen-4997.md)
+* [Specimen: identifier = https://example.org/fhir/sid/test-specimens#4999; type = Venöses Vollblut; receivedTime = 2018-11-20 08:40:00+0100; condition = Hemolyzed](Specimen-4999.md)
+* [Specimen: identifier = https://example.org/fhir/sid/test-specimens#4998; type = 24-Stunden-Sammelurin; receivedTime = 2018-11-20 08:40:00+0100](Specimen-4998.md)
+* [Specimen: identifier = https://example.org/fhir/sid/test-specimens#4997; type = Spontanurin; receivedTime = 2018-11-20 08:40:00+0100](Specimen-4997.md)
 
 
 

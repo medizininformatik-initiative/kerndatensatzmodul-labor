@@ -1,17 +1,6 @@
 # MII EX Labor Interpretationsbeeinflussende Eigenschaft - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Labor Interpretationsbeeinflussende Eigenschaft**
-
 ## Extension: MII EX Labor Interpretationsbeeinflussende Eigenschaft 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/InterpretationsbeeinflussendeEigenschaft | *Version*:2027.0.0-ci |
-| Active as of 2026-08-24 | *Computable Name*:MII_EX_Labor_Interpretationsbeeinflussende_Eigenschaft |
-
-Interpretationsbeeinflussenden Eigenschaft einer Laboruntersuchung oder Probe.
 
 **Context of Use**
 
@@ -20,12 +9,13 @@ Interpretationsbeeinflussenden Eigenschaft einer Laboruntersuchung oder Probe.
 **Usages:**
 
 * Use this Extension: [MII PR Labor Laboruntersuchung](StructureDefinition-mii-pr-labor-laboruntersuchung.md)
+* Examples for this Extension: [Observation/mii-exa-labor-laborwert-haemolyse](Observation-mii-exa-labor-laborwert-haemolyse.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.laborbefund|current/StructureDefinition/StructureDefinition-mii-ex-labor-interpretationsbeeinflussende-eigenschaft.json)
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

@@ -1,9 +1,5 @@
 # Laboratory result: albumin in 24-hour urine - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Laboratory result: albumin in 24-hour urine**
-
 ## Example Observation: Laboratory result: albumin in 24-hour urine
 
 -------
@@ -38,7 +34,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **value**: 15 mg/24h (Details: UCUM codemg/(24.h) = 'mg/(24.h)')
 
-**specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimens#4998; type = ; receivedTime = 2018-11-20 08:40:00+0100](Specimen-4998.md)
+**specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimens#4998; type = 24-Stunden-Sammelurin; receivedTime = 2018-11-20 08:40:00+0100](Specimen-4998.md)
 
 
 

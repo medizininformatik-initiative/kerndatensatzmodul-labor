@@ -1,8 +1,5 @@
 # Profiles - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* **Profiles**
-
 ## Profiles
 
 The work on the Core Dataset specifications builds, where possible, on international standards and terminologies. The [International Patient Summary](http://hl7.org/fhir/uv/ips/history.html) deserves particular mention here. Adaptation to the general circumstances of the German healthcare system is achieved by using the [German base profiles](https://simplifier.net/guide/basisprofil-de-r4/home) of HL7 Germany.

@@ -1,8 +1,5 @@
 # Guidance - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* **Guidance**
-
 ## Guidance
 
 The elements of this module and their meaning are described by the [logical model](logical-models.md); the [UML diagrams](uml-diagrams.md) show how report, tests, specimen and order relate.

@@ -1,9 +1,5 @@
 # mii-exa-labor-specimen-spontanurin - MII IG Laborbefund v2027.0.0-ci
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-labor-specimen-spontanurin**
-
 ## Beispiel Specimen: mii-exa-labor-specimen-spontanurin
 
 -------

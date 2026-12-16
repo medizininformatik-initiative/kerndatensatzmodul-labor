@@ -1,18 +1,6 @@
 # MII VS Labor Quelle klinisches Bezugsdatum - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Labor Quelle klinisches Bezugsdatum**
-
 ## ValueSet: MII VS Labor Quelle klinisches Bezugsdatum 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/QuelleKlinischesBezugsdatum | *Version*:2027.0.0-ci |
-| Active as of 2026-09-01 | *Computable Name*:MII_VS_Labor_Quelle_Klinisches_Bezugsdatum |
-
- 
-Kodierung der Quelle des klinischen Bezugsdatums 
 
  **References** 
 

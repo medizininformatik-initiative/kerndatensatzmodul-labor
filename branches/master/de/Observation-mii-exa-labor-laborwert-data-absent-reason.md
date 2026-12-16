@@ -1,9 +1,5 @@
 # Laboratory result: creatinine in spot urine without a value (Data Absent Reason) - MII IG Laborbefund v2027.0.0-ci
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Laboratory result: creatinine in spot urine without a value (Data Absent Reason)**
-
 ## Beispiel Observation: Laboratory result: creatinine in spot urine without a value (Data Absent Reason)
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Labor Laboruntersuchung](StructureDefinition-mii-pr-labor-laboruntersuchung.md) version: 2027.0.0-ci
+Profil: [MII PR Labor Laboruntersuchung](StructureDefinition-mii-pr-labor-laboruntersuchung.md) version: 2027.0.0-ci
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.2.0/CodeSystem-v3-ActReason.html)
 
@@ -45,7 +41,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 Probenmenge nach dem Urinsediment nicht ausreichend.
 
 
-**specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimens#4997; type = ; receivedTime = 2018-11-20 08:40:00+0100](Specimen-4997.md)
+**specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimens#4997; type = Spontanurin; receivedTime = 2018-11-20 08:40:00+0100](Specimen-4997.md)
 
 
 

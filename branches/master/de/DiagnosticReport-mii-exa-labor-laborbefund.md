@@ -1,9 +1,5 @@
 # Laboratory report: renal diagnostics - MII IG Laborbefund v2027.0.0-ci
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Laboratory report: renal diagnostics**
-
 ## Beispiel DiagnosticReport: Laboratory report: renal diagnostics
 
 -------
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Labor Laborbefund](StructureDefinition-mii-pr-labor-laborbefund.md) version: 2027.0.0-ci
+Profil: [MII PR Labor Laborbefund](StructureDefinition-mii-pr-labor-laborbefund.md) version: 2027.0.0-ci
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.2.0/CodeSystem-v3-ActReason.html)
 
-## Laboratory report (Laboratory) 
+### Laboratory report (Laboratory) 
 
 | | |
 | :--- | :--- |
@@ -29,31 +25,31 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 **Report Details**
 
 * **Code**: [Kreatinin](Observation-mii-exa-labor-laborwert.md)
-  * **Value**: 72 µmol/l (Details: UCUM codeumol/L = 'umol/L')
+  * **Wert**: 72 µmol/l (Details: UCUM codeumol/L = 'umol/L')
   * **Reference Range**: Normal Range: 72 µmol/l (Details: UCUM codeumol/L = 'umol/L')- 127 µmol/l (Details: UCUM codeumol/L = 'umol/L')
   * **Flags**: Final,Normal
   * **Note**: 
   * **Relevant Time**: 2018-11-20 08:00:00+0100
 * **Code**: [Kalium](Observation-mii-exa-labor-laborwert-haemolyse.md)
-  * **Value**: 6.2 mmol/l (Details: UCUM codemmol/L = 'mmol/L')
+  * **Wert**: 6.2 mmol/l (Details: UCUM codemmol/L = 'mmol/L')
   * **Reference Range**: Normal Range: 3.5 mmol/l (Details: UCUM codemmol/L = 'mmol/L')- 5.1 mmol/l (Details: UCUM codemmol/L = 'mmol/L')
   * **Flags**: Final,High
   * **Note**: > Probe hämolytisch, Kaliumwert möglicherweise falsch hoch.
   * **Relevant Time**: 2018-11-20 08:00:00+0100
 * **Code**: [Kreatinin im Urin](Observation-mii-exa-labor-laborwert-data-absent-reason.md)
-  * **Value**: Error: **Not Performed**
+  * **Wert**: Error: **Not Performed**
   * **Reference Range**: 
   * **Flags**: Cancelled
   * **Note**: > Probenmenge nach dem Urinsediment nicht ausreichend.
   * **Relevant Time**: 2018-11-20 08:15:00+0100
 * **Code**: [Albumin (24H U) [Mass/Time]](Observation-mii-exa-labor-laborwert-ratio.md)
-  * **Value**: 15 mg/24h (Details: UCUM codemg/(24.h) = 'mg/(24.h)')
+  * **Wert**: 15 mg/24h (Details: UCUM codemg/(24.h) = 'mg/(24.h)')
   * **Reference Range**: 
   * **Flags**: Final
   * **Note**: 
   * **Relevant Time**: 2018-11-19 08:00:00+0100 --> 2018-11-20 08:00:00+0100
 * **Code**: [Urinsediment Epithelzellen Semi-quantitative Schätzung](Observation-mii-exa-labor-laborwert-range.md)
-  * **Value**: 2-5 /HPF
+  * **Wert**: 2-5 /HPF
   * **Reference Range**: 
   * **Flags**: Final
   * **Note**: 
