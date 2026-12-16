@@ -10,11 +10,11 @@ Das vorliegende Projekt beschreibt die FHIR-Spezifikation des Basismoduls 'Labor
 
 ### Status:
 
-**Aktuelle stabile Version: 2026.0.3**
-[Leitfaden](https://simplifier.net/guide/miiigmodullaborbefund?version=2026.0.3) · [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/2026.0.3)
+**Aktuelle stabile Version: 2027.0.0**
+[Gerenderter Leitfaden](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/branches/release/2027.0.0/) · [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/2027.0.0) · [GitHub-Release](https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor/releases/tag/v2027.0.0) · [Änderungen](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/branches/release/2027.0.0/de/changes.html)
 
-**Aktuelle Ballot-Fassung: 2027.0.0-ballot**
-[Gerenderter Leitfaden](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/branches/release-2027.0.0-ballot/) · [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/2027.0.0-ballot) · [GitHub-Release](https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor/releases/tag/v2027.0.0-ballot) · [Änderungen](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/branches/release-2027.0.0-ballot/de/changes.html)
+**Vorherige stabile Version: 2026.0.3**
+[Leitfaden](https://simplifier.net/guide/miiigmodullaborbefund?version=2026.0.3) · [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/2026.0.3)
 
 **Entwicklungsstand**
 [Gerenderter Leitfaden aus master](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/branches/master/) — enthält Änderungen, die noch in keiner Version publiziert sind.

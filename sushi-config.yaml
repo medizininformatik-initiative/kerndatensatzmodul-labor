@@ -5,7 +5,7 @@ title: MII IG Laborbefund
 description: "Medizininformatik Initiative - Modul Labor"
 status: active
 date: 2026-12-16
-version: 2027.0.0-ci
+version: 2027.0.0
 packageId: de.medizininformatikinitiative.kerndatensatz.laborbefund
 fhirVersion: 4.0.1
 applyExtensionMetadataToRoot: false
@@ -17,7 +17,7 @@ copyrightYear: 2019+
 # (ci-build, draft, qa-preview, ballot, trial-use, release, update). Preview
 # and CI builds override the label with "Local Development build", so the
 # value only becomes visible on publication.
-releaseLabel: ci-build
+releaseLabel: release
 license: CC-BY-4.0
 jurisdiction: urn:iso:std:iso:3166#DE "Germany"
 publisher:
@@ -55,7 +55,7 @@ extension:
       - url: packageId
         valueId: de.medizininformatikinitiative.kerndatensatz.laborbefund
       - url: version
-        valueString: 2027.0.0-ci
+        valueString: 2027.0.0
       - url: uri
         valueUri: https://www.medizininformatik-initiative.de/fhir/core/modul-labor
   - url: http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod
