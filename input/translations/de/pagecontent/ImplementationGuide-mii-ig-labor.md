@@ -1,10 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!-- Intro fuer die Artefaktseite der ImplementationGuide-Ressource. Der
-     Publisher rendert die Seite nur, wenn dieses Fragment existiert und nach
-     der IG-ID benannt ist; ohne sie bleibt sie leer - keine Dependency-
-     Tabelle, keine Cross-Version-Analyse, keine Copyright-Angaben.
-     Uebernommen aus mii-kds-module-template v0.13.2; die deutsche Fassung
-     unter input/translations/de/pagecontent/ muss dasselbe sagen. -->
 Diese ImplementationGuide-Ressource definiert die technischen Details dieser
 Publikation, einschließlich Abhängigkeiten und Veröffentlichungsparametern.
 
@@ -22,7 +15,7 @@ Dieser IG enthält die folgenden Abhängigkeiten von anderen IGs.
 {% lang-fragment dependency-table.xhtml %}
 
 > **Woher die Versionen kommen.** Jedes Paket der Tabelle ist direkt in
-> [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor/blob/main/sushi-config.yaml)
+> [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor/blob/master/sushi-config.yaml)
 > (`dependencies:`) gepinnt — auch `hl7.terminology.r4` (THO) und
 > `hl7.fhir.uv.extensions.r4`, und diese beiden mit Bedacht: Die
 > [Automatik des IG Publishers](https://build.fhir.org/ig/FHIR/ig-guidance/versions.html#automatic-packages)
@@ -55,9 +48,20 @@ expandiert wird — also wie die vollständige Liste der Codes aus der
 ValueSet-Definition erzeugt wird. Die für diesen IG verwendeten
 [IG-Parameter](https://hl7.org/fhir/tools/en/CodeSystem-ig-parameters.html)
 sind in
-[`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor/blob/main/sushi-config.yaml)
+[`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor/blob/master/sushi-config.yaml)
 (`parameters:`) deklariert. Ein Modul, das seine Expansionsparameter über ein
 CRMI-Manifest pinnt, verlinkt hier zusätzlich die generierte
 `Parameters`-Ressource (siehe die auskommentierten Manifest-Blöcke in
 `sushi-config.yaml` und die Seite Metadata Overview, sofern das Modul sie
 behält).
+
+{% lang-fragment expansion-params.xhtml %}
+
+
+<!-- markdownlint-disable MD041 -->
+<!-- Intro fuer die Artefaktseite der ImplementationGuide-Ressource. Der
+     Publisher rendert die Seite nur, wenn dieses Fragment existiert und nach
+     der IG-ID benannt ist; ohne sie bleibt sie leer - keine Dependency-
+     Tabelle, keine Cross-Version-Analyse, keine Copyright-Angaben.
+     Uebernommen aus mii-kds-module-template v0.13.2; die deutsche Fassung
+     unter input/translations/de/pagecontent/ muss dasselbe sagen. -->
