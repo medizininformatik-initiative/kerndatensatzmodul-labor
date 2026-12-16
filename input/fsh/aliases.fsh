@@ -25,7 +25,7 @@
 // THO-Paket tatsaechlich ausliefert, und die Extension-Aliase gegen den
 // extensions.r4-Pin in sushi-config.yaml.
 //
-Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701
+Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115
 Alias: $loinc = http://loinc.org|2.83
 // Versionslose Aliase: für Patterns/fixed values in Profilen — ein Pattern mit
 // versionsbehafteter `system`-URL würde nicht matchen.

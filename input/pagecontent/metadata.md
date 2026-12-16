@@ -56,7 +56,7 @@ Terminology versions are pinned in `input/resources/Parameters-expansion-manifes
 | Parameter | Value | Effect |
 |---|---|---|
 | `force-system-version` | `http://loinc.org|2.83` | Forces the LOINC version even where a foreign value set names another. |
-| `system-version` | SNOMED CT `900000000000207008/version/20260701` | The version the policy of the Meta module prescribes for v2027.\* |
+| `system-version` | SNOMED CT German Edition `11000274103/version/20261115` | The version the policy of the Meta module prescribes for v2027.\* |
 | `system-version` | `http://loinc.org|2.83` | |
 | `system-version` | `artifact-version-policy-codes|3.0.0` | |
 
