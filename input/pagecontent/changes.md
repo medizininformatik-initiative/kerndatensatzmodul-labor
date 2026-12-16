@@ -5,6 +5,7 @@ Changes compared to the ballot version 2027.0.0-ballot.
 #### FHIR / Content Changes:
 ##### General:
 - All profiles, extensions, ValueSets, the logical model and the ImplementationGuide carry `date`, the date of their last change, as the CRMI publishable profiles require.
+- Dependencies follow the versions the Meta module 2027.0.0 pins: Meta `2027.0.0` (was `2027.0.0-ballot`), CRMI `3.0.0-ballot` (was `2.0.0`), HL7 Extensions Pack `5.4.1` (was `5.2.0`), HL7 Terminology `7.5.0` (was `7.1.0`). The CodeSystem versions the ValueSets pin from HL7 Terminology are unchanged.
 
 ##### MII_PR_Labor_Laborbefund and MII_PR_Labor_Laboruntersuchung
 - effective[x]: `Period` is allowed alongside `dateTime`; Must Support applies to both types. The element is not sliced, its element ids are unchanged (issue #140). A period states a collection interval, for example of 24-hour urine. Instances with a `dateTime` stay valid; systems processing the data must now be able to handle a period. On the laboratory test, constraint mii-lab-1 requires the start and end of a period to be given at least to the day, as for a `dateTime`.
