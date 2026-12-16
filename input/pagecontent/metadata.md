@@ -53,12 +53,10 @@ Note that declaring several profiles at once has a visible consequence in the qu
 
 Terminology versions are pinned in `input/resources/Parameters-expansion-manifest.json`, referenced three times over: by `cqf-expansionParameters` on the ImplementationGuide, and by the publisher parameters `path-expansion-params` and `pin-manifest`.
 
-| Parameter | Value | Effect |
-|---|---|---|
-| `force-system-version` | `http://loinc.org|2.83` | Forces the LOINC version even where a foreign value set names another. |
-| `system-version` | SNOMED CT German Edition `11000274103/version/20261115` | The version the policy of the Meta module prescribes for v2027.\* |
-| `system-version` | `http://loinc.org|2.83` | |
-| `system-version` | `artifact-version-policy-codes|3.0.0` | |
+The [ImplementationGuide resource page](ImplementationGuide-mii-ig-labor.html) lists the parameters with their values, generated from the manifest. Two of them need explaining:
+
+- `force-system-version` for LOINC forces the pinned LOINC version even where a foreign value set names another.
+- `system-version` for SNOMED CT names the German Edition that the policy of the Meta module prescribes for v2027.\*.
 
 `pin-canonicals: pin-all` additionally fixes every canonical reference to a version. The publisher reports each of those as an informational line; they are suppressed.
 

@@ -53,12 +53,10 @@ Die Mehrfach-Profilierung hat eine sichtbare Folge im Qualitätsbericht. Der Val
 
 Die Terminologie-Versionen stehen in `input/resources/Parameters-expansion-manifest.json` und werden dreifach referenziert: über `cqf-expansionParameters` an der ImplementationGuide-Ressource sowie über die Publisher-Parameter `path-expansion-params` und `pin-manifest`.
 
-| Parameter | Wert | Wirkung |
-|---|---|---|
-| `force-system-version` | `http://loinc.org|2.83` | Erzwingt die LOINC-Version auch dort, wo ein fremdes ValueSet eine andere nennt. |
-| `system-version` | SNOMED CT German Edition `11000274103/version/20261115` | Die von der Policy des Moduls Meta für v2027.\* vorgeschriebene Version. |
-| `system-version` | `http://loinc.org|2.83` | |
-| `system-version` | `artifact-version-policy-codes|3.0.0` | |
+Die [Seite der ImplementationGuide-Ressource](ImplementationGuide-mii-ig-labor.html) listet die Parameter mit ihren Werten, erzeugt aus dem Manifest. Zwei davon brauchen eine Erklärung:
+
+- `force-system-version` für LOINC erzwingt die gepinnte LOINC-Version auch dort, wo ein fremdes ValueSet eine andere nennt.
+- `system-version` für SNOMED CT nennt die German Edition, die die Policy des Moduls Meta für v2027.\* vorschreibt.
 
 `pin-canonicals: pin-all` legt zusätzlich jede Canonical-Referenz auf eine Version fest. Der Publisher meldet jede davon als Information; sie sind unterdrückt.
 
