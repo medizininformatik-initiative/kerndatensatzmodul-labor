@@ -55,7 +55,6 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "type" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "122555007",
       "display" : "Venous blood specimen"
     }],
