@@ -8,7 +8,13 @@
 
 -------
 
+Profil: [MII PR Biobank Specimen Bioprobe Core](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-specimen-core.html) version: 2027.0.0
+
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
+
 **identifier**: `https://example.org/fhir/sid/test-specimens`/4998
+
+**status**: Available
 
 **type**: 24-Stunden-Sammelurin
 
@@ -31,11 +37,25 @@
 {
   "resourceType" : "Specimen",
   "id" : "4998",
+  "meta" : {
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore|2027.0.0"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
+  },
   "identifier" : [{
     "system" : "https://example.org/fhir/sid/test-specimens",
     "value" : "4998"
   }],
+  "status" : "available",
   "type" : {
+    "coding" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "276833005",
+      "display" : "24 hour urine specimen"
+    }],
     "text" : "24-Stunden-Sammelurin"
   },
   "subject" : {

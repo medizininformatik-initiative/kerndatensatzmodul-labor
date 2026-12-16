@@ -36,7 +36,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **interpretation**: Normal
 
-**specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimens#4999; type = Venöses Vollblut; receivedTime = 2018-11-20 08:40:00+0100; condition = Hemolyzed](Specimen-4999.md)
+**specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimens#4999; status = available; type = Venöses Vollblut; receivedTime = 2018-11-20 08:40:00+0100; condition = Hemolyzed](Specimen-4999.md)
 
 ### ReferenceRanges
 

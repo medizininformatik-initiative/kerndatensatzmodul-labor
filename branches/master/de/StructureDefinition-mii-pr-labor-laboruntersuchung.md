@@ -80,7 +80,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
 | Observation.valueCodeableConcept | Für die Kodierung von semi-quantitativen (0 - +++) Ergebnissen, siehe ValueSet 'Semi_quantitative_Laborergebnisse' |
 | Observation.note | Optionaler Text |
 | Observation.method | Kodierte Methode zur welche verwendet wurde zur Messung von`Observation.value`. Nur zu befüllen falls Methode nicht implizit in`Observation.code`enthalten ist (z.B. im LOINC Code). Es wird keine Codierungsempfehlung angegeben, da diese Information meist nicht strukturiert vorliegt in den Quellsystemen. |
-| Observation.specimen | Optionale Referenz; Probeninformationen sind im FHIR-Profil Specimen Bioprobe Core (`Specimen`) des Erweiterungsmoduls Biobank hinterlegt. |
+| Observation.specimen | Optionale Referenz auf eine Probe nach dem Profil SpecimenCore (`Specimen`) des Basis-Pakets.. |
 | Observation.referenceRange | Der Referenzbereich, den das Labor diesem Patienten zuordnet, z. B. nach Alter und Geschlecht; auf ihn bezieht sich die Interpretation. Untergrenze und Obergrenze stehen in`low`und`high`, jeweils als Menge mit Einheit (SimpleQuantity); hat der Bereich nur eine Grenze, z. B. „< 5 mg/l“, wird nur diese angegeben. Nur wenn sich der Bereich so nicht angeben lässt, z. B. „negativ“, steht er in`text`. Weitere Bereiche, z. B. ein therapeutischer Bereich, dürfen zusätzlich angegeben werden;`type`gibt dann an, um welchen Bereich es sich handelt. |
 | Observation.component | `Observation.hasMember`ist im Bereich der klinischen Chemie zu bevorzugen (passendere Semantik). Element ist für die Harmonisierung mit Genetischen Befunden erlaubt. |
 
@@ -285,7 +285,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10",
+  "date" : "2026-12-16",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -1836,6 +1836,10 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "type" : [{
+        "code" : "Reference",
+        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore"]
+      }],
       "mustSupport" : true
     },
     {

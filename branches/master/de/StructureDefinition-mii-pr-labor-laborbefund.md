@@ -69,7 +69,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
 | DiagnosticReport.effective[x] | Klinischer Bezugszeitpunkt des Laborberichts und damit entweder </br>1.) Zeitpunkt der Probenentnahme (Zeitpunkt zu dem die gemessene Eigenschaft im Probenmaterial (e.g. Analytkonzentration) mutmaßlich der Eigenschaft im Patienten entsprach) oderfalls nicht bzw. nicht ausreichend dokumentiert, </br>2.) Laboreingangszeitpunkt als am nächsten liegender und im Allgemeinen gut dokumentierter Zeitpunkt. Wurde die Probe über einen Zeitraum gewonnen, z. B. 24-Stunden-Sammelurin, gibt effectivePeriod den Sammelzeitraum an. Stammen alle Untersuchungen des Befunds aus einer Probe, ist er identisch zu`Observation.effective[x]`dieser Untersuchungen. Stammen sie aus mehreren Proben, umfasst effectivePeriod den Zeitraum von der frühesten bis zur spätesten Entnahme; bei einer über einen Zeitraum gewonnenen Probe zählen dessen Beginn und Ende. </br>Die Information wird sowohl im Laborbefund als auch in der Laboruntersuchung gespeichert um anschließend Datenauswertungen zu erleichtern. Per Extension 'ExtensionQuelleKlinischesBezugsdatum' soll spezifiziert werden, ob es sich um einen Entnahme- oder Probeneingangszeitpunkt handelt. |
 | DiagnosticReport.issued | Dokumentationszeitpunkt des Laborbefunds, damit Zeitpunkt der Freigabe (oder Ausgabe) des Befundes |
 | DiagnosticReport.performer | Hier wird das Labor angegeben, das für den Befund verantwortlich ist (`Organization`), als Referenz, als Identifier oder mit beidem. |
-| DiagnosticReport.specimen | Optionale Referenz, Probeninformationen sind im FHIR-Profil Specimen Bioprobe Core (`Specimen`) des Erweiterungsmoduls Biobank hinterlegt. |
+| DiagnosticReport.specimen | Optionale Referenz auf eine Probe nach dem Profil SpecimenCore (`Specimen`) des Basis-Pakets.. |
 | DiagnosticReport.result | Der Laborbefund sollte min. ein Ergebnis in Form eines Laborergebnisses enthalten |
 | DiagnosticReport.conclusion | Optional, Textuelle Beschreibung der abschließenden ärztlichen Bewertung des Befundes |
 
@@ -268,7 +268,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10",
+  "date" : "2026-12-16",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -1262,6 +1262,10 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "type" : [{
+        "code" : "Reference",
+        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore"]
+      }],
       "mustSupport" : true
     },
     {

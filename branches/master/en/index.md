@@ -39,7 +39,7 @@ The module covers:
 * the laboratory order the tests were performed for ([`ServiceRequest`](StructureDefinition-mii-pr-labor-laboranforderung.md))
 * two extensions: the [source of the clinical reference date](StructureDefinition-mii-ex-labor-quelle-klinisches-bezugsdatum.md) and the [interpretation-affecting property](StructureDefinition-mii-ex-labor-interpretationsbeeinflussende-eigenschaft.md)
 
-The specimen is not profiled here. The module reuses the Biobank module's profile; the mapping is described under [Specimen](specimen.md).
+The specimen is not profiled here. The module uses the SpecimenCore profile of the base package; the mapping is described under [Specimen](specimen.md).
 
 | | |
 | :--- | :--- |

@@ -333,6 +333,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <ul>
   <li>Alle Profile, Extensions, ValueSets, das logische Modell und der ImplementationGuide tragen <code class="language-plaintext highlighter-rouge">date</code>, das Datum ihrer letzten Änderung, wie es die CRMI-Profile „publishable“ verlangen.</li>
   <li>Die Abhängigkeiten folgen den Versionen, die das Modul Meta 2027.0.0 festlegt: Meta <code class="language-plaintext highlighter-rouge">2027.0.0</code> (bisher <code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code>), CRMI <code class="language-plaintext highlighter-rouge">3.0.0-ballot</code> (bisher <code class="language-plaintext highlighter-rouge">2.0.0</code>), HL7 Extensions Pack <code class="language-plaintext highlighter-rouge">5.4.1</code> (bisher <code class="language-plaintext highlighter-rouge">5.2.0</code>), HL7 Terminology <code class="language-plaintext highlighter-rouge">7.5.0</code> (bisher <code class="language-plaintext highlighter-rouge">7.1.0</code>). Die CodeSystem-Versionen aus HL7 Terminology, auf die die ValueSets festgelegt sind, bleiben gleich.</li>
+  <li><strong>Breaking Change:</strong> specimen in MII_PR_Labor_Laboranforderung, MII_PR_Labor_Laborbefund und MII_PR_Labor_Laboruntersuchung verweist nur noch auf SpecimenCore, das aus dem Modul Biobank in das Basis-Paket gewandert ist; die Canonical bleibt. Das Modul hängt von <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.base</code> 2027.0.0 ab. Proben müssen die Pflichtelemente von SpecimenCore erfüllen: <code class="language-plaintext highlighter-rouge">status</code>, ein SNOMED-CT-Code in <code class="language-plaintext highlighter-rouge">type</code> (lokale Probenarten sind abzubilden), <code class="language-plaintext highlighter-rouge">subject</code> und der Entnahmezeitpunkt <code class="language-plaintext highlighter-rouge">collection.collected[x]</code> (Issue #184).</li>
 </ul>
 
 <h5 id="mii_pr_labor_laborbefund-und-mii_pr_labor_laboruntersuchung">MII_PR_Labor_Laborbefund und MII_PR_Labor_Laboruntersuchung</h5>
@@ -367,6 +368,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><code class="language-plaintext highlighter-rouge">mii-exa-labor-laborwert-data-absent-reason</code> ist Kreatinin im Spontanurin mit dem Status <code class="language-plaintext highlighter-rouge">cancelled</code>: Das Urinsediment hat die Probe aufgebraucht. Es trägt weder eine Interpretation noch einen Referenzbereich (Issue #117).</li>
   <li>Das Beispiel aus dem 24-Stunden-Sammelurin gibt seinen Sammelzeitraum als <code class="language-plaintext highlighter-rouge">effectivePeriod</code> an, der Befund den Zeitraum von der frühesten bis zur spätesten Entnahme.</li>
   <li>Die Beispiele der Laboruntersuchung tragen <code class="language-plaintext highlighter-rouge">performer.identifier</code>; <code class="language-plaintext highlighter-rouge">performer.display</code> nennt die referenzierte Beispiel-Organisation. Der Referenzbereich des Kreatinin-Beispiels trägt seine Einheit.</li>
+  <li>Die Probenbeispiele 4997, 4998 und 4999 entsprechen SpecimenCore: <code class="language-plaintext highlighter-rouge">status</code>, ein SNOMED-CT-Code in <code class="language-plaintext highlighter-rouge">type</code>, das versionierte <code class="language-plaintext highlighter-rouge">meta.profile</code> und die Kennzeichnung als Testdaten.</li>
 </ul>
 
 <h5 id="terminologie">Terminologie:</h5>
@@ -625,7 +627,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 10:14:00 +0000">
+  <span title="2026-12-16 10:49:00 +0000">
     2026-12-16
   </span>
 

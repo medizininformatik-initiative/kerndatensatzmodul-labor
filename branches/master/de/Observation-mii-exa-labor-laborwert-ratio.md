@@ -34,7 +34,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **value**: 15 mg/24h (Details: UCUM codemg/(24.h) = 'mg/(24.h)')
 
-**specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimens#4998; type = 24-Stunden-Sammelurin; receivedTime = 2018-11-20 08:40:00+0100](Specimen-4998.md)
+**specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimens#4998; status = available; type = 24-Stunden-Sammelurin; receivedTime = 2018-11-20 08:40:00+0100](Specimen-4998.md)
 
 
 

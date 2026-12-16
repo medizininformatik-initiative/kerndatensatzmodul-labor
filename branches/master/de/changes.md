@@ -14,6 +14,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 * Alle Profile, Extensions, ValueSets, das logische Modell und der ImplementationGuide tragen `date`, das Datum ihrer letzten Änderung, wie es die CRMI-Profile „publishable“ verlangen.
 * Die Abhängigkeiten folgen den Versionen, die das Modul Meta 2027.0.0 festlegt: Meta `2027.0.0` (bisher `2027.0.0-ballot`), CRMI `3.0.0-ballot` (bisher `2.0.0`), HL7 Extensions Pack `5.4.1` (bisher `5.2.0`), HL7 Terminology `7.5.0` (bisher `7.1.0`). Die CodeSystem-Versionen aus HL7 Terminology, auf die die ValueSets festgelegt sind, bleiben gleich.
+* **Breaking Change:** specimen in MII_PR_Labor_Laboranforderung, MII_PR_Labor_Laborbefund und MII_PR_Labor_Laboruntersuchung verweist nur noch auf SpecimenCore, das aus dem Modul Biobank in das Basis-Paket gewandert ist; die Canonical bleibt. Das Modul hängt von `de.medizininformatikinitiative.kerndatensatz.base` 2027.0.0 ab. Proben müssen die Pflichtelemente von SpecimenCore erfüllen: `status`, ein SNOMED-CT-Code in `type` (lokale Probenarten sind abzubilden), `subject` und der Entnahmezeitpunkt `collection.collected[x]` (Issue #184).
 
 ##### MII_PR_Labor_Laborbefund und MII_PR_Labor_Laboruntersuchung
 
@@ -42,6 +43,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 * `mii-exa-labor-laborwert-data-absent-reason` ist Kreatinin im Spontanurin mit dem Status `cancelled`: Das Urinsediment hat die Probe aufgebraucht. Es trägt weder eine Interpretation noch einen Referenzbereich (Issue #117).
 * Das Beispiel aus dem 24-Stunden-Sammelurin gibt seinen Sammelzeitraum als `effectivePeriod` an, der Befund den Zeitraum von der frühesten bis zur spätesten Entnahme.
 * Die Beispiele der Laboruntersuchung tragen `performer.identifier`; `performer.display` nennt die referenzierte Beispiel-Organisation. Der Referenzbereich des Kreatinin-Beispiels trägt seine Einheit.
+* Die Probenbeispiele 4997, 4998 und 4999 entsprechen SpecimenCore: `status`, ein SNOMED-CT-Code in `type`, das versionierte `meta.profile` und die Kennzeichnung als Testdaten.
 
 ##### Terminologie:
 

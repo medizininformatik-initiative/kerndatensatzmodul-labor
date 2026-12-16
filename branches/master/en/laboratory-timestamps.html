@@ -370,7 +370,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Interpretation: This point in time matters for sorting analyses over time. It always precedes the documentation time.</p>
 
-<p>Data model: The clinical reference time is modelled both as a property of the individual test (<code class="language-plaintext highlighter-rouge">Observation</code>) and of the laboratory report (<code class="language-plaintext highlighter-rouge">DiagnosticReport</code>). This introduces redundancy in most cases. In addition, laboratory receipt time and collection time are modelled as properties of the specimen (Specimen Bioprobe Core, Biobank module), which creates further redundancy.</p>
+<p>Data model: The clinical reference time is modelled both as a property of the individual test (<code class="language-plaintext highlighter-rouge">Observation</code>) and of the laboratory report (<code class="language-plaintext highlighter-rouge">DiagnosticReport</code>). This introduces redundancy in most cases. In addition, laboratory receipt time and collection time are modelled as properties of the specimen (SpecimenCore, base package), which creates further redundancy.</p>
 
 <h4 id="collection-time">Collection time</h4>
 
@@ -380,7 +380,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Collection times are not documented across the board, are recorded manually, and are therefore hard to standardise. Exceptions occur, for instance with study data or particular questions such as diurnal hormone profiles, but even there they are not always reliable. Systems for capturing the time of a blood draw automatically — by scanning a label at the patient's wristband or bed, say — are not yet widespread.</p>
 
-<p>Data model: The collection time is modelled as a property of the specimen (Specimen Bioprobe Core, Biobank module) and, where applicable, additionally as the test time (clinical reference time, see above). If the specimen was collected over a defined interval (24-hour urine, for example), that interval can likewise be recorded as a property of the specimen. In that case the collection time represents a period.</p>
+<p>Data model: The collection time is modelled as a property of the specimen (SpecimenCore, base package) and, where applicable, additionally as the test time (clinical reference time, see above). If the specimen was collected over a defined interval (24-hour urine, for example), that interval can likewise be recorded as a property of the specimen. In that case the collection time represents a period.</p>
 
 <h4 id="laboratory-receipt-time">Laboratory receipt time</h4>
 
@@ -390,7 +390,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Beyond that, the laboratory receipt time is documented automatically in many laboratories working with pre-labelled specimens. This yields high documentation quality and availability, which is why the laboratory receipt time is often better suited as the test time (clinical reference time) than the collection time.</p>
 
-<p>Data model: The laboratory receipt time is modelled as a property of the specimen (Specimen Bioprobe Core, Biobank module) and in many cases additionally as the test time (clinical reference time, see above).</p>
+<p>Data model: The laboratory receipt time is modelled as a property of the specimen (SpecimenCore, base package) and in many cases additionally as the test time (clinical reference time, see above).</p>
 
 <h4 id="request-time">Request time</h4>
 
@@ -444,11 +444,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     </tr>
     <tr>
       <td>Collection time</td>
-      <td>Specimen.collection.collected[x] (Biobank module) and &lt;/br&gt;where applicable Observation.effective[x]</td>
+      <td>Specimen.collection.collected[x] (SpecimenCore) and &lt;/br&gt;where applicable Observation.effective[x]</td>
     </tr>
     <tr>
       <td>Laboratory receipt time</td>
-      <td>Specimen.receivedTime (Biobank module) and &lt;/br&gt;where applicable Observation.effective[x]</td>
+      <td>Specimen.receivedTime (SpecimenCore) and &lt;/br&gt;where applicable Observation.effective[x]</td>
     </tr>
     <tr>
       <td>Test time<sup id="fnref:1:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup> (clinical reference time of the test)</td>
@@ -505,7 +505,7 @@ The test time is not meant to be the time of the actual measurement, however, an
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 10:14:00 +0000">
+  <span title="2026-12-16 10:49:00 +0000">
     2026-12-16
   </span>
 

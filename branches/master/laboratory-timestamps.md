@@ -24,7 +24,7 @@ If different collection or laboratory receipt times are available for the indivi
 
 Interpretation: This point in time matters for sorting analyses over time. It always precedes the documentation time.
 
-Data model: The clinical reference time is modelled both as a property of the individual test (`Observation`) and of the laboratory report (`DiagnosticReport`). This introduces redundancy in most cases. In addition, laboratory receipt time and collection time are modelled as properties of the specimen (Specimen Bioprobe Core, Biobank module), which creates further redundancy.
+Data model: The clinical reference time is modelled both as a property of the individual test (`Observation`) and of the laboratory report (`DiagnosticReport`). This introduces redundancy in most cases. In addition, laboratory receipt time and collection time are modelled as properties of the specimen (SpecimenCore, base package), which creates further redundancy.
 
 #### Collection time
 
@@ -34,7 +34,7 @@ Interpretation: The documented collection time is often less well suited as the 
 
 Collection times are not documented across the board, are recorded manually, and are therefore hard to standardise. Exceptions occur, for instance with study data or particular questions such as diurnal hormone profiles, but even there they are not always reliable. Systems for capturing the time of a blood draw automatically — by scanning a label at the patient's wristband or bed, say — are not yet widespread.
 
-Data model: The collection time is modelled as a property of the specimen (Specimen Bioprobe Core, Biobank module) and, where applicable, additionally as the test time (clinical reference time, see above). If the specimen was collected over a defined interval (24-hour urine, for example), that interval can likewise be recorded as a property of the specimen. In that case the collection time represents a period.
+Data model: The collection time is modelled as a property of the specimen (SpecimenCore, base package) and, where applicable, additionally as the test time (clinical reference time, see above). If the specimen was collected over a defined interval (24-hour urine, for example), that interval can likewise be recorded as a property of the specimen. In that case the collection time represents a period.
 
 #### Laboratory receipt time
 
@@ -44,7 +44,7 @@ Interpretation: The "date and time of receipt of the material to be examined" is
 
 Beyond that, the laboratory receipt time is documented automatically in many laboratories working with pre-labelled specimens. This yields high documentation quality and availability, which is why the laboratory receipt time is often better suited as the test time (clinical reference time) than the collection time.
 
-Data model: The laboratory receipt time is modelled as a property of the specimen (Specimen Bioprobe Core, Biobank module) and in many cases additionally as the test time (clinical reference time, see above).
+Data model: The laboratory receipt time is modelled as a property of the specimen (SpecimenCore, base package) and in many cases additionally as the test time (clinical reference time, see above).
 
 #### Request time
 
@@ -87,8 +87,8 @@ Data model: Modelled as a property of the laboratory report (`DiagnosticReport`)
 | Timestamp | FHIR mapping |
 |-----------|--------------|
 | Request time | ServiceRequest.authoredOn |
-| Collection time | Specimen.collection.collected[x] (Biobank module) and </br>where applicable Observation.effective[x] |
-| Laboratory receipt time | Specimen.receivedTime (Biobank module) and </br>where applicable Observation.effective[x] |
+| Collection time | Specimen.collection.collected[x] (SpecimenCore) and </br>where applicable Observation.effective[x] |
+| Laboratory receipt time | Specimen.receivedTime (SpecimenCore) and </br>where applicable Observation.effective[x] |
 | Test time[^1] (clinical reference time of the test) | Observation.effectiveDateTime |
 | Clinical reference time of the report | DiagnosticReport.effective[x] |
 | Documentation time of the test | Observation.issued |

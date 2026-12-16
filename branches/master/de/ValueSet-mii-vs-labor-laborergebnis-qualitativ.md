@@ -164,7 +164,7 @@
   "title" : "MII VS Labor Laborergebnis Qualitativ",
   "status" : "active",
   "experimental" : false,
-  "date" : "2023-12-12",
+  "date" : "2026-12-16",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

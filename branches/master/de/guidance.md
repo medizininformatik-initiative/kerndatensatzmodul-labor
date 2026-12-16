@@ -12,5 +12,5 @@ Diese Seite führt in das Modul ein und verweist auf die Themen, die eigene Seit
 
 * [Zeitpunkte im Labor](laboratory-timestamps.md) — der klinische Bezugszeitpunkt und die übrigen Zeitpunkte eines Befundes
 * [Interpretationen und Kommentare](interpretation.md) — die kodierte Bewertung eines Ergebnisses, Kommentare und interpretationsbeeinflussende Eigenschaften
-* [Probenmaterial](specimen.md) — wie das Probenmaterial abgebildet wird, unter Nachnutzung des Moduls Biobank
+* [Probenmaterial](specimen.md) — wie das Probenmaterial abgebildet wird, mit dem Profil SpecimenCore des Basis-Pakets
 

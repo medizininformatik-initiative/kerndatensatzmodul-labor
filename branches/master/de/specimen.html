@@ -316,18 +316,26 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div>
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-<p>Häufig werden in einem Laborbefund auch Kommentare zur Probe angegeben (z.B. "Probe hämolytisch"). Zum jetzigen Zeitpunkt werden diese Informationen nicht im Modul Laborbefund erfasst, können aber im FHIR-Profil Specimen Bioprobe Core (<code class="language-plaintext highlighter-rouge">Specimen</code>) des Erweiterungsmoduls Biobank erfasst werden. Alternativ können Kommentare, die sich auf eine Probe beziehen, unstrukturiert als Zusatzinformation zu den entsprechenden Messwerten abgelegt werden. Dies kann auch die sinnvollere Lösung sein, wenn diese Kommentarzuordnung auch in den Primärsystemen auf Untersuchungsebene gehandhabt wird.</p>
+<p>Häufig werden in einem Laborbefund auch Kommentare zur Probe angegeben (z.B. "Probe hämolytisch"). Zum jetzigen Zeitpunkt werden diese Informationen nicht im Modul Laborbefund erfasst, können aber im Probenprofil SpecimenCore (<code class="language-plaintext highlighter-rouge">Specimen</code>) des Basis-Pakets erfasst werden. Alternativ können Kommentare, die sich auf eine Probe beziehen, unstrukturiert als Zusatzinformation zu den entsprechenden Messwerten abgelegt werden. Dies kann auch die sinnvollere Lösung sein, wenn diese Kommentarzuordnung auch in den Primärsystemen auf Untersuchungsebene gehandhabt wird.</p>
 
 <h3 id="bestehende-profile-kerndatensatz-medizininformatik-initiative">Bestehende Profile Kerndatensatz Medizininformatik-Initiative</h3>
 
-<p><strong>Modul Biobank</strong></p>
+<p><strong>Basis-Paket</strong></p>
 
-<p>Durch den Kerndatensatz der Medizininformatik Initative wird bereits das Konzept der "Bioprobe" im Modul Biobank definiert. Diese Spezifikation wird im Rahmen dieses Moduls wiederverwendet.
-Siehe Profil <a href="https://simplifier.net/medizininformatikinitiative-modulbiobank/mii_pr_biobank_specimen_bioprobe_core">"Specimen Bioprobe Core"</a>.</p>
+<p>Das Probenprofil SpecimenCore („MII PR Biobank Specimen Bioprobe Core“) wurde im Modul Biobank definiert. Seit Version 2027.0.0 ist es Teil des Basis-Pakets des Kerndatensatzes der Medizininformatik-Initiative (<code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.base</code>), damit alle Module es nutzen können. <code class="language-plaintext highlighter-rouge">specimen</code> in Laboranforderung, Laborbefund und Laboruntersuchung verweist auf dieses Profil.
+Siehe Profil <a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/StructureDefinition-mii-pr-biobank-specimen-core.html">"MII PR Biobank Specimen Bioprobe Core"</a>.</p>
 
 <p>Canonical URL: <code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore</code></p>
 
-<p>Es ist zu beachten, dass alle weiteren Vorgaben und Pflichtfelder des Kerndatensatz-Moduls einzuhalten sind.</p>
+<table>
+  <tbody>
+    <tr>
+      <td>Für Laborproben gelten alle Vorgaben und Pflichtelemente von SpecimenCore, darunter <code class="language-plaintext highlighter-rouge">status</code>, ein SNOMED-CT-Code in <code class="language-plaintext highlighter-rouge">type</code> (lokale Probenarten sind darauf abzubilden; ist die Art unbekannt, 119324002</td>
+      <td>Specimen of unknown material</td>
+      <td>), der Patient in <code class="language-plaintext highlighter-rouge">subject</code> und der Entnahmezeitpunkt in <code class="language-plaintext highlighter-rouge">collection.collected[x]</code>; ist er nicht dokumentiert, steht dort eine Data Absent Reason.</td>
+    </tr>
+  </tbody>
+</table>
 
 <p>Alle Elemente für das Konzept 'Probenmaterial' lassen sich durch das Profil wie folgt abbilden:</p>
 
@@ -393,7 +401,7 @@ Siehe Profil <a href="https://simplifier.net/medizininformatikinitiative-modulbi
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 10:14:00 +0000">
+  <span title="2026-12-16 10:49:00 +0000">
     2026-12-16
   </span>
 

@@ -356,6 +356,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <ul>
   <li>All profiles, extensions, ValueSets, the logical model and the ImplementationGuide carry <code class="language-plaintext highlighter-rouge">date</code>, the date of their last change, as the CRMI publishable profiles require.</li>
   <li>Dependencies follow the versions the Meta module 2027.0.0 pins: Meta <code class="language-plaintext highlighter-rouge">2027.0.0</code> (was <code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code>), CRMI <code class="language-plaintext highlighter-rouge">3.0.0-ballot</code> (was <code class="language-plaintext highlighter-rouge">2.0.0</code>), HL7 Extensions Pack <code class="language-plaintext highlighter-rouge">5.4.1</code> (was <code class="language-plaintext highlighter-rouge">5.2.0</code>), HL7 Terminology <code class="language-plaintext highlighter-rouge">7.5.0</code> (was <code class="language-plaintext highlighter-rouge">7.1.0</code>). The CodeSystem versions the ValueSets pin from HL7 Terminology are unchanged.</li>
+  <li><strong>Breaking change:</strong> specimen in MII_PR_Labor_Laboranforderung, MII_PR_Labor_Laborbefund and MII_PR_Labor_Laboruntersuchung refers only to SpecimenCore, which moved from the Biobank module into the base package; its canonical is unchanged. The module depends on <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.base</code> 2027.0.0. Specimens have to meet SpecimenCore's mandatory elements: <code class="language-plaintext highlighter-rouge">status</code>, a SNOMED CT code in <code class="language-plaintext highlighter-rouge">type</code> (local specimen types have to be mapped), <code class="language-plaintext highlighter-rouge">subject</code> and the collection time <code class="language-plaintext highlighter-rouge">collection.collected[x]</code> (issue #184).</li>
 </ul>
 
 <h5 id="mii_pr_labor_laborbefund-and-mii_pr_labor_laboruntersuchung">MII_PR_Labor_Laborbefund and MII_PR_Labor_Laboruntersuchung</h5>
@@ -390,6 +391,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><code class="language-plaintext highlighter-rouge">mii-exa-labor-laborwert-data-absent-reason</code> is creatinine in spot urine with the status <code class="language-plaintext highlighter-rouge">cancelled</code>: the urine sediment used up the specimen. It carries neither an interpretation nor a reference range (issue #117).</li>
   <li>The 24-hour urine example states its collection period as <code class="language-plaintext highlighter-rouge">effectivePeriod</code>, the report the period from the earliest to the latest collection.</li>
   <li>The laboratory test examples carry <code class="language-plaintext highlighter-rouge">performer.identifier</code>; <code class="language-plaintext highlighter-rouge">performer.display</code> names the referenced example organization. The reference range of the creatinine example carries its unit.</li>
+  <li>The specimen examples 4997, 4998 and 4999 conform to SpecimenCore: <code class="language-plaintext highlighter-rouge">status</code>, a SNOMED CT code in <code class="language-plaintext highlighter-rouge">type</code>, the versioned <code class="language-plaintext highlighter-rouge">meta.profile</code> and the test data label.</li>
 </ul>
 
 <h5 id="terminology">Terminology:</h5>
@@ -648,7 +650,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 10:14:00 +0000">
+  <span title="2026-12-16 10:49:00 +0000">
     2026-12-16
   </span>
 

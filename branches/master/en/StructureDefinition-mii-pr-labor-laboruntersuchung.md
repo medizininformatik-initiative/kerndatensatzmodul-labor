@@ -36,7 +36,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
 | Observation.valueCodeableConcept | For coding semiquantitative results (0 to +++), see the ValueSet 'Semi_quantitative_Laborergebnisse' |
 | Observation.note | Optional text |
 | Observation.method | Coded method that was used to measure`Observation.value`. Only to be populated if the method is not implicitly contained in`Observation.code`(in the LOINC code, for instance). No coding recommendation is given, because this information is usually not available in structured form in the source systems. |
-| Observation.specimen | Optional reference; specimen information is held in the FHIR profile Specimen Bioprobe Core (`Specimen`) of the Biobank extension module. |
+| Observation.specimen | Optional reference to a specimen conforming to SpecimenCore (`Specimen`) of the base package. |
 | Observation.referenceRange | The reference range the laboratory assigns to this patient, for example by age and sex; the interpretation refers to it. The lower and upper limits go into`low`and`high`, each a quantity with its unit (SimpleQuantity); a range with one limit only, such as "< 5 mg/L", gives only that limit. Only a range that cannot be stated this way, such as "negative", goes into`text`. Further ranges, such as a therapeutic range, may be added;`type`then states which range it is. |
 | Observation.component | `Observation.hasMember`is to be preferred in clinical chemistry (more fitting semantics). The element is permitted for harmonisation with genetic findings. |
 
@@ -241,7 +241,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-10",
+  "date" : "2026-12-16",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -1792,6 +1792,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "type" : [{
+        "code" : "Reference",
+        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore"]
+      }],
       "mustSupport" : true
     },
     {
