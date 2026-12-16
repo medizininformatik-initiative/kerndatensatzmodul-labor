@@ -1,10 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-<!-- Intro fuer die Artefaktseite der ImplementationGuide-Ressource. Der
-     Publisher rendert die Seite nur, wenn dieses Fragment existiert und nach
-     der IG-ID benannt ist; ohne sie bleibt sie leer - keine Dependency-
-     Tabelle, keine Cross-Version-Analyse, keine Copyright-Angaben.
-     Uebernommen aus mii-kds-module-template v0.13.2; die deutsche Fassung
-     unter input/translations/de/pagecontent/ muss dasselbe sagen. -->
 This ImplementationGuide resource defines the technical details of this
 publication, including dependencies and publishing parameters.
 
@@ -23,7 +16,7 @@ This IG contains the following dependencies on other IGs.
 
 > **Where the versions come from.** Every package in the table is pinned
 > directly in
-> [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor/blob/main/sushi-config.yaml)
+> [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor/blob/master/sushi-config.yaml)
 > (`dependencies:`) — including `hl7.terminology.r4` (THO) and
 > `hl7.fhir.uv.extensions.r4`, and those two deliberately so: the IG
 > Publisher's
@@ -56,8 +49,18 @@ Expansion parameters are query parameters that can be passed to a `ValueSet`
 full list of codes is generated from the ValueSet definition. The
 [IG Parameters](https://hl7.org/fhir/tools/en/CodeSystem-ig-parameters.html)
 used for this IG are declared in
-[`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor/blob/main/sushi-config.yaml)
+[`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor/blob/master/sushi-config.yaml)
 (`parameters:`). A module that pins its expansion parameters through a CRMI
 manifest additionally links the generated `Parameters` resource from here (see
 the commented manifest blocks in `sushi-config.yaml` and the Metadata Overview
 page, if the module keeps it).
+
+{% include expansion-params-en.xhtml %}
+
+<!-- markdownlint-disable MD041 -->
+<!-- Intro fuer die Artefaktseite der ImplementationGuide-Ressource. Der
+     Publisher rendert die Seite nur, wenn dieses Fragment existiert und nach
+     der IG-ID benannt ist; ohne sie bleibt sie leer - keine Dependency-
+     Tabelle, keine Cross-Version-Analyse, keine Copyright-Angaben.
+     Uebernommen aus mii-kds-module-template v0.13.2; die deutsche Fassung
+     unter input/translations/de/pagecontent/ muss dasselbe sagen. -->

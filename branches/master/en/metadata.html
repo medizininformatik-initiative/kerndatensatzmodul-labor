@@ -488,37 +488,12 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Terminology versions are pinned in <code class="language-plaintext highlighter-rouge">input/resources/Parameters-expansion-manifest.json</code>, referenced three times over: by <code class="language-plaintext highlighter-rouge">cqf-expansionParameters</code> on the ImplementationGuide, and by the publisher parameters <code class="language-plaintext highlighter-rouge">path-expansion-params</code> and <code class="language-plaintext highlighter-rouge">pin-manifest</code>.</p>
 
-<table>
-  <thead>
-    <tr>
-      <th>Parameter</th>
-      <th>Value</th>
-      <th>Effect</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">force-system-version</code></td>
-      <td><code class="language-plaintext highlighter-rouge">http://loinc.org|2.83</code></td>
-      <td>Forces the LOINC version even where a foreign value set names another.</td>
-    </tr>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">system-version</code></td>
-      <td>SNOMED CT German Edition <code class="language-plaintext highlighter-rouge">11000274103/version/20261115</code></td>
-      <td>The version the policy of the Meta module prescribes for v2027.*</td>
-    </tr>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">system-version</code></td>
-      <td><code class="language-plaintext highlighter-rouge">http://loinc.org|2.83</code></td>
-      <td> </td>
-    </tr>
-    <tr>
-      <td><code class="language-plaintext highlighter-rouge">system-version</code></td>
-      <td><code class="language-plaintext highlighter-rouge">artifact-version-policy-codes|3.0.0</code></td>
-      <td> </td>
-    </tr>
-  </tbody>
-</table>
+<p>The <a href="ImplementationGuide-mii-ig-labor.html">ImplementationGuide resource page</a> lists the parameters with their values, generated from the manifest. Two of them need explaining:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">force-system-version</code> for LOINC forces the pinned LOINC version even where a foreign value set names another.</li>
+  <li><code class="language-plaintext highlighter-rouge">system-version</code> for SNOMED CT names the German Edition that the policy of the Meta module prescribes for v2027.*.</li>
+</ul>
 
 <p><code class="language-plaintext highlighter-rouge">pin-canonicals: pin-all</code> additionally fixes every canonical reference to a version. The publisher reports each of those as an informational line; they are suppressed.</p>
 
@@ -558,7 +533,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 11:23:00 +0000">
+  <span title="2026-12-16 11:47:00 +0000">
     2026-12-16
   </span>
 

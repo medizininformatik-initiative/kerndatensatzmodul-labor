@@ -31,7 +31,7 @@ This IG contains the following dependencies on other IGs.
 
 
 
-> **Where the versions come from.** Every package in the table is pinned directly in [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor/blob/main/sushi-config.yaml) (`dependencies:`) — including `hl7.terminology.r4` (THO) and `hl7.fhir.uv.extensions.r4`, and those two deliberately so: the IG Publisher's [automatic-packages rule](https://build.fhir.org/ig/FHIR/ig-guidance/versions.html#automatic-packages) consults only this guide's **own** dependency list, so without a direct pin every build would silently inject the latest THO/extensions release — a version pinned by the MII meta package alone cannot control the build (verified in the publisher source at the pinned release). A weekly check warns when these two pins drift from what the pinned meta package ships, and the exact versions a concrete build used are recorded in its `qa-versions.json` output.
+> **Where the versions come from.** Every package in the table is pinned directly in [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor/blob/master/sushi-config.yaml) (`dependencies:`) — including `hl7.terminology.r4` (THO) and `hl7.fhir.uv.extensions.r4`, and those two deliberately so: the IG Publisher's [automatic-packages rule](https://build.fhir.org/ig/FHIR/ig-guidance/versions.html#automatic-packages) consults only this guide's **own** dependency list, so without a direct pin every build would silently inject the latest THO/extensions release — a version pinned by the MII meta package alone cannot control the build (verified in the publisher source at the pinned release). A weekly check warns when these two pins drift from what the pinned meta package ships, and the exact versions a concrete build used are recorded in its `qa-versions.json` output.
 
 ### Global Profiles
 
@@ -78,7 +78,118 @@ This publication includes IP covered under the following statements.
 
 ### IG Parameter Settings and Expansion Parameters
 
-Expansion parameters are query parameters that can be passed to a `ValueSet` `$expand` operation to control how the ValueSet is expanded — that is, how the full list of codes is generated from the ValueSet definition. The [IG Parameters](https://hl7.org/fhir/tools/en/CodeSystem-ig-parameters.html) used for this IG are declared in [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor/blob/main/sushi-config.yaml) (`parameters:`). A module that pins its expansion parameters through a CRMI manifest additionally links the generated `Parameters` resource from here (see the commented manifest blocks in `sushi-config.yaml` and the Metadata Overview page, if the module keeps it).
+Expansion parameters are query parameters that can be passed to a `ValueSet` `$expand` operation to control how the ValueSet is expanded — that is, how the full list of codes is generated from the ValueSet definition. The [IG Parameters](https://hl7.org/fhir/tools/en/CodeSystem-ig-parameters.html) used for this IG are declared in [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor/blob/master/sushi-config.yaml) (`parameters:`). A module that pins its expansion parameters through a CRMI manifest additionally links the generated `Parameters` resource from here (see the commented manifest blocks in `sushi-config.yaml` and the Metadata Overview page, if the module keeps it).
+
+* Parameter: force-system-version
+  * Value: LOINC[2.83]
+* Parameter: system-version
+  * Value: SNOMED CT[DE rel. null 0274]
+* Parameter: system-version
+  * Value: LOINC[2.83]
+* Parameter: system-version
+  * Value: [Artifact Version Policy Codes v3.0.0](http://terminology.hl7.org/7.5.0/CodeSystem-artifact-version-policy-codes.html)
+* Parameter: default-canonical-version
+  * Value: [Shareable ValueSet](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-shareablevalueset.html)
+* Parameter: default-canonical-version
+  * Value: [CRMI Shareable ValueSet](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareablevalueset.html)
+* Parameter: default-canonical-version
+  * Value: [CRMI Publishable ValueSet](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishablevalueset.html)
+* Parameter: default-canonical-version
+  * Value: [CRMI Computable ValueSet](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-computablevalueset.html)
+* Parameter: default-valueset-version
+  * Value: [MII VS Labor Laborergbenis Semiquantitativ v2027.0.0-ci](ValueSet-mii-vs-labor-laborergbenis-semiquantitativ.md)
+* Parameter: default-canonical-version
+  * Value: [CRMI Shareable CapabilityStatement](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareablecapabilitystatement.html)
+* Parameter: default-canonical-version
+  * Value: [CRMI Publishable CapabilityStatement](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishablecapabilitystatement.html)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Resource-id|4.0.1](http://hl7.org/fhir/SearchParameter/Resource-id|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Resource-lastUpdated|4.0.1](http://hl7.org/fhir/SearchParameter/Resource-lastUpdated|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Resource-profile|4.0.1](http://hl7.org/fhir/SearchParameter/Resource-profile|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-based-on|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-based-on|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-category|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-category|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/clinical-code|4.0.1](http://hl7.org/fhir/SearchParameter/clinical-code|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-code-value-concept|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-code-value-concept|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-code-value-date|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-code-value-date|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-data-absent-reason|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-data-absent-reason|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/clinical-date|4.0.1](http://hl7.org/fhir/SearchParameter/clinical-date|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-device|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-device|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/clinical-encounter|4.0.1](http://hl7.org/fhir/SearchParameter/clinical-encounter|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/clinical-identifier|4.0.1](http://hl7.org/fhir/SearchParameter/clinical-identifier|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [MII_SP_Meta_Observation_Interpretation](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-observation-interpretation.html)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-method|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-method|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/clinical-patient|4.0.1](http://hl7.org/fhir/SearchParameter/clinical-patient|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-specimen|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-specimen|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-status|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-status|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-subject|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-subject|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-value-concept|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-value-concept|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/Observation-value-quantity|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-value-quantity|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [MII_SP_Meta_Observation_Value_Ratio](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-observation-value-ratio.html)
+* Parameter: default-canonical-version
+  * Value: [MII_SP_Meta_Observation_Value_Ratio_Denominator](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-observation-value-ratio-denominator.html)
+* Parameter: default-canonical-version
+  * Value: [MII_SP_Meta_Observation_Value_Ratio_Numerator](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/SearchParameter-mii-sp-meta-observation-value-ratio-numerator.html)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-status|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-status|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-category|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-category|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-subject|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-subject|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-issued|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-issued|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-performer|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-performer|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-specimen|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-specimen|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-result|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-result|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-conclusion|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-conclusion|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/ServiceRequest-subject|4.0.1](http://hl7.org/fhir/SearchParameter/ServiceRequest-subject|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/ServiceRequest-authored|4.0.1](http://hl7.org/fhir/SearchParameter/ServiceRequest-authored|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/ServiceRequest-category|4.0.1](http://hl7.org/fhir/SearchParameter/ServiceRequest-category|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/ServiceRequest-status|4.0.1](http://hl7.org/fhir/SearchParameter/ServiceRequest-status|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/ServiceRequest-intent|4.0.1](http://hl7.org/fhir/SearchParameter/ServiceRequest-intent|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [CRMI Shareable ImplementationGuide](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareableimplementationguide.html)
+* Parameter: default-canonical-version
+  * Value: [CRMI Publishable ImplementationGuide](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishableimplementationguide.html)
+* Parameter: default-canonical-version
+  * Value: [CRMI ImplementationGuide](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-implementationguide.html)
+* Parameter: default-canonical-version
+  * Value: [MII PR Labor Laboranforderung](StructureDefinition-mii-pr-labor-laboranforderung.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR Labor Laborbefund](StructureDefinition-mii-pr-labor-laborbefund.md)
+* Parameter: default-canonical-version
+  * Value: [MII PR Labor Laboruntersuchung](StructureDefinition-mii-pr-labor-laboruntersuchung.md)
 
 
 
