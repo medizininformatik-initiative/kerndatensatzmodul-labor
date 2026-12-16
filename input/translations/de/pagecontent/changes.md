@@ -30,6 +30,7 @@
 
 ##### Terminologie:
 - LOINC ist auf Version 2.83 statt 2.82 festgelegt, gemeinsam mit dem Modul Mikrobiologie, damit beide Module gegen dieselbe LOINC-Version expandieren. Die ValueSets MII_VS_Labor_Laborbereich und MII_VS_Labor_Order_Codes binden LOINC 2.83 ein; die Expansionsparameter (`system-version`, `force-system-version`) und `Coding.version` in den Beispielen nennen 2.83. Alle in diesem Modul aufgeführten LOINC-Codes sind in 2.83 aktiv, keiner mit geändertem Display.
+- MII_VS_Labor_Laborergebnis_Qualitativ und MII_VS_Labor_Laborergbenis_Semiquantitativ führen ihre SNOMED-CT-Konzepte mit dem Preferred Term statt mit dem Fully Specified Name, z. B. `Negative` statt `Negative (qualifier value)`. Die Codes bleiben gleich.
 
 ##### Logisches Modell
 - MII_LM_Labor entspricht den Profilen und dem UML-Diagramm (Issue #165):
