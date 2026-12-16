@@ -6,6 +6,7 @@ Changes compared to the ballot version 2027.0.0-ballot.
 ##### General:
 - All profiles, extensions, ValueSets, the logical model and the ImplementationGuide carry `date`, the date of their last change, as the CRMI publishable profiles require.
 - Dependencies follow the versions the Meta module 2027.0.0 pins: Meta `2027.0.0` (was `2027.0.0-ballot`), CRMI `3.0.0-ballot` (was `2.0.0`), HL7 Extensions Pack `5.4.1` (was `5.2.0`), HL7 Terminology `7.5.0` (was `7.1.0`). The CodeSystem versions the ValueSets pin from HL7 Terminology are unchanged.
+- **Breaking change:** specimen in MII_PR_Labor_Laboranforderung, MII_PR_Labor_Laborbefund and MII_PR_Labor_Laboruntersuchung refers only to SpecimenCore, which moved from the Biobank module into the base package; its canonical is unchanged. The module depends on `de.medizininformatikinitiative.kerndatensatz.base` 2027.0.0. Specimens have to meet SpecimenCore's mandatory elements: `status`, a SNOMED CT code in `type` (local specimen types have to be mapped), `subject` and the collection time `collection.collected[x]` (issue #184).
 
 ##### MII_PR_Labor_Laborbefund and MII_PR_Labor_Laboruntersuchung
 - effective[x]: `Period` is allowed alongside `dateTime`; Must Support applies to both types. The element is not sliced, its element ids are unchanged (issue #140). A period states a collection interval, for example of 24-hour urine. Instances with a `dateTime` stay valid; systems processing the data must now be able to handle a period. On the laboratory test, constraint mii-lab-1 requires the start and end of a period to be given at least to the day, as for a `dateTime`.
@@ -28,6 +29,7 @@ Changes compared to the ballot version 2027.0.0-ballot.
 - `mii-exa-labor-laborwert-data-absent-reason` is creatinine in spot urine with the status `cancelled`: the urine sediment used up the specimen. It carries neither an interpretation nor a reference range (issue #117).
 - The 24-hour urine example states its collection period as `effectivePeriod`, the report the period from the earliest to the latest collection.
 - The laboratory test examples carry `performer.identifier`; `performer.display` names the referenced example organization. The reference range of the creatinine example carries its unit.
+- The specimen examples 4997, 4998 and 4999 conform to SpecimenCore: `status`, a SNOMED CT code in `type`, the versioned `meta.profile` and the test data label.
 
 ##### Terminology:
 - LOINC is pinned to version 2.83 instead of 2.82, in step with the Microbiology module, so that both modules expand against the same LOINC version. The ValueSets MII_VS_Labor_Laborbereich and MII_VS_Labor_Order_Codes include LOINC 2.83; the expansion parameters (`system-version`, `force-system-version`) and the examples' `Coding.version` state 2.83. All LOINC codes listed in this module are active in 2.83, none with a changed display.
