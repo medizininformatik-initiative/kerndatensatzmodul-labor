@@ -16,6 +16,9 @@ Das vorliegende Projekt beschreibt die FHIR-Spezifikation des Basismoduls 'Labor
 **Vorherige stabile Version: 2026.0.3**
 [Leitfaden](https://simplifier.net/guide/miiigmodullaborbefund?version=2026.0.3) · [Package](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/2026.0.3)
 
+**Veröffentlichte Versionen**
+[Versionshistorie](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/history.html) — formale Publikationen ab 2027.0.0; ältere Versionen auf Simplifier.
+
 **Entwicklungsstand**
 [Gerenderter Leitfaden aus master](https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/branches/master/) — enthält Änderungen, die noch in keiner Version publiziert sind.
 
