@@ -1,9 +1,5 @@
 # Guidance for Researchers - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Researchers**
-
 ## Guidance for Researchers
 
 Laboratory tests are central to most medical diagnoses. Preliminary results can matter for time-critical applications, while final results are normally used for patient care and research alike. The central document this module represents is the laboratory report produced by a medical laboratory. Because the module is broadly applicable, it does not prescribe consortium-specific scenarios.

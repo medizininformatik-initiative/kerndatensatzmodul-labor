@@ -1,8 +1,5 @@
 # Changelog - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* **Changelog**
-
 ## Changelog
 
 ### Version: 2027.0.0

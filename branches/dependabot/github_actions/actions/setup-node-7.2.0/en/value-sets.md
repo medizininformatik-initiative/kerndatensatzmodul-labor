@@ -1,8 +1,5 @@
 # Value Sets - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* **Value Sets**
-
 ## Value Sets
 
 Alongside the international terminologies it uses, the Laboratory Report module defines its own ValueSets. None of them carries an embedded expansion — expand them with a terminology server before use.

@@ -1,23 +1,11 @@
 # MII PR Labor Laboruntersuchung - MII IG Laborbefund v2027.0.0-ci
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Labor Laboruntersuchung**
-
 ## Ressourcenprofil: MII PR Labor Laboruntersuchung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab | *Version*:2027.0.0-ci |
-| Active Stand: 2026-11-23 | *Maschinenlesbarer Name*:MII_PR_Labor_Laboruntersuchung |
-
- 
-Ergebnis einer Laboruntersuchung 
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-labor-laborwert-data-absent-reason](Observation-mii-exa-labor-laborwert-data-absent-reason.md), [Observation/mii-exa-labor-laborwert-haemolyse](Observation-mii-exa-labor-laborwert-haemolyse.md), [Observation/mii-exa-labor-laborwert-range](Observation-mii-exa-labor-laborwert-range.md), [Observation/mii-exa-labor-laborwert-ratio](Observation-mii-exa-labor-laborwert-ratio.md) and [Observation/mii-exa-labor-laborwert](Observation-mii-exa-labor-laborwert.md)
-* CapabilityStatements using this Profile: [MII CPS Labor CapabilityStatement](CapabilityStatement-mii-cps-labor-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-labor-laborwert-data-absent-reason](Observation-mii-exa-labor-laborwert-data-absent-reason.md), [Observation/mii-exa-labor-laborwert-haemolyse](Observation-mii-exa-labor-laborwert-haemolyse.md), [Observation/mii-exa-labor-laborwert-range](Observation-mii-exa-labor-laborwert-range.md), [Observation/mii-exa-labor-laborwert-ratio](Observation-mii-exa-labor-laborwert-ratio.md) and [Observation/mii-exa-labor-laborwert](Observation-mii-exa-labor-laborwert.md)
+* CapabilityStatements using this Profil: [MII CPS Labor CapabilityStatement](CapabilityStatement-mii-cps-labor-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.laborbefund|current/StructureDefinition/StructureDefinition-mii-pr-labor-laboruntersuchung.json)
 
@@ -47,32 +35,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 14 elements(13 nested mandatory elements)
- Must-Support: 72 elements
- Fixed: 3 elements
- Prohibited: 1 element
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/InterpretationsbeeinflussendeEigenschaft](StructureDefinition-mii-ex-labor-interpretationsbeeinflussende-eigenschaft.md) (**Modifier**) 
-* [https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum](StructureDefinition-mii-ex-labor-quelle-klinisches-bezugsdatum.md)
-* [http://hl7.org/fhir/StructureDefinition/extension-quantity-translation](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-extension-quantity-translation.html)
-* [http://hl7.org/fhir/StructureDefinition/quantity-precision](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-quantity-precision.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.identifier
-* The element 1 is sliced based on the value of Observation.identifier.type.coding
-* The element 1 is sliced based on the value of Observation.category
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.value[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -94,32 +56,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 14 elements(13 nested mandatory elements)
- Must-Support: 72 elements
- Fixed: 3 elements
- Prohibited: 1 element
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/InterpretationsbeeinflussendeEigenschaft](StructureDefinition-mii-ex-labor-interpretationsbeeinflussende-eigenschaft.md) (**Modifier**) 
-* [https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum](StructureDefinition-mii-ex-labor-quelle-klinisches-bezugsdatum.md)
-* [http://hl7.org/fhir/StructureDefinition/extension-quantity-translation](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-extension-quantity-translation.html)
-* [http://hl7.org/fhir/StructureDefinition/quantity-precision](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-quantity-precision.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.identifier
-* The element 1 is sliced based on the value of Observation.identifier.type.coding
-* The element 1 is sliced based on the value of Observation.category
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.value[x]
 
  
 

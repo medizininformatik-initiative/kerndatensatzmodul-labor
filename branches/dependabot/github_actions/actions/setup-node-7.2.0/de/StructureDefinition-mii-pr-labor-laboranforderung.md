@@ -1,23 +1,11 @@
 # MII PR Labor Laboranforderung - MII IG Laborbefund v2027.0.0-ci
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Labor Laboranforderung**
-
 ## Ressourcenprofil: MII PR Labor Laboranforderung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab | *Version*:2027.0.0-ci |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_Labor_Laboranforderung |
-
- 
-Auftrag für eine Laboruntersuchung 
 
 **Usages:**
 
-* Examples for this Profile: [ServiceRequest/mii-exa-labor-laboranforderung](ServiceRequest-mii-exa-labor-laboranforderung.md)
-* CapabilityStatements using this Profile: [MII CPS Labor CapabilityStatement](CapabilityStatement-mii-cps-labor-capabilitystatement.md)
+* Examples for this Profil: [ServiceRequest/mii-exa-labor-laboranforderung](ServiceRequest-mii-exa-labor-laboranforderung.md)
+* CapabilityStatements using this Profil: [MII CPS Labor CapabilityStatement](CapabilityStatement-mii-cps-labor-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.laborbefund|current/StructureDefinition/StructureDefinition-mii-pr-labor-laboranforderung.json)
 
@@ -45,21 +33,6 @@ Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servic
 
 Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
 
-** Summary **
-
-Mandatory: 17 elements(2 nested mandatory elements)
- Must-Support: 38 elements
- Fixed: 4 elements
- Prohibited: 2 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ServiceRequest.identifier
-* The element 1 is sliced based on the value of ServiceRequest.identifier.type.coding
-* The element 1 is sliced based on the value of ServiceRequest.category.coding
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -79,21 +52,6 @@ Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servic
 #### Constraints
 
 Diese Struktur ist abgeleitet von [ServiceRequest](http://hl7.org/fhir/R4/servicerequest.html) 
-
-** Summary **
-
-Mandatory: 17 elements(2 nested mandatory elements)
- Must-Support: 38 elements
- Fixed: 4 elements
- Prohibited: 2 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of ServiceRequest.identifier
-* The element 1 is sliced based on the value of ServiceRequest.identifier.type.coding
-* The element 1 is sliced based on the value of ServiceRequest.category.coding
 
  
 

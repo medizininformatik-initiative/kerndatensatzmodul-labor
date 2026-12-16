@@ -1,14 +1,6 @@
 # Home - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* **Home**
-
 ## Home
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ImplementationGuide/mii-ig-labor | *Version*:2027.0.0-ci |
-| Active as of 2026-12-10 | *Computable Name*:MII_IG_Labor |
 
 ### MII Core Data Set Module Laboratory Report
 

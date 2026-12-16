@@ -1,18 +1,6 @@
 # MII VS Labor Interpretation - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Labor Interpretation**
-
 ## ValueSet: MII VS Labor Interpretation 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Interpretation | *Version*:2027.0.0-ci |
-| Active as of 2026-08-28 | *Computable Name*:MII_VS_Labor_Interpretation |
-
- 
-Kategorische Bewertung eines Laborwertes. Eingeschränkte Auswahl aus HL7 v3 ObservationInterpretation auf die im Laborkontext sinnvollen Konzepte. 
 
  **References** 
 

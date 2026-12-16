@@ -1,9 +1,5 @@
 # mii-exa-labor-organization - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-labor-organization**
-
 ## Example Organization: mii-exa-labor-organization
 
 -------
@@ -12,9 +8,9 @@
 
 -------
 
-**identifier**: `https://example.org/fhir/sid/test-organizations`/7772
+Zentrallabor Beispielklinikum (https://example.org/fhir/sid/test-organizations#7772)
 
-**name**: Zentrallabor Beispielklinikum
+-------
 
 
 

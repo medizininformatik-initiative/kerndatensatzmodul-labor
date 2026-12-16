@@ -1,8 +1,5 @@
 # Logische Modelle - MII IG Laborbefund v2027.0.0-ci
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Logische Modelle**
-
 ## Logische Modelle
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -15,7 +12,7 @@ Das logische Modell gibt eine konzeptionelle Sicht auf die Daten, die dieses Mod
 
 Verwendete Datentypen und Kardinalitäten sind **nicht** verpflichtend. Was Implementierungen erfüllen müssen, legen die Profile fest; für jedes Element des logischen Modells existiert eine Entsprechung an einer konkreten FHIR-Ressource.
 
-Guidance on how to interpret the contents of this table can be found[here](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries)
+See the [documentation](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries) on how to interpret the contents of this table
 
 -------
 

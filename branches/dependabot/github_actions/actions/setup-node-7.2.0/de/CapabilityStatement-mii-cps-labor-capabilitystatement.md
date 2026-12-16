@@ -1,18 +1,6 @@
 # MII CPS Labor CapabilityStatement - MII IG Laborbefund v2027.0.0-ci
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CPS Labor CapabilityStatement**
-
 ## CapabilityStatement: MII CPS Labor CapabilityStatement 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-labor/CapabilityStatement/metadata | *Version*:2027.0.0-ci |
-| Active Stand: 2026-11-26 | *Maschinenlesbarer Name*:MII_CPS_Labor_CapabilityStatement |
-
- 
-Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Labor der Medizininformatik Initiative zu implementieren. 
 
  [Rohdatei der OpenAPI-/Swagger-Definition](../mii-cps-labor-capabilitystatement.openapi.json) | [Download](../mii-cps-labor-capabilitystatement.openapi.json) 
 

@@ -1,23 +1,11 @@
 # MII PR Labor Laborbefund - MII IG Laborbefund v2027.0.0-ci
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Labor Laborbefund**
-
 ## Ressourcenprofil: MII PR Labor Laborbefund 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab | *Version*:2027.0.0-ci |
-| Active Stand: 2026-10-09 | *Maschinenlesbarer Name*:MII_PR_Labor_Laborbefund |
-
- 
-Laborbefund, der die Ergebnisse einer Laboruntersuchung enthält. 
 
 **Usages:**
 
-* Examples for this Profile: [DiagnosticReport/mii-exa-labor-laborbefund](DiagnosticReport-mii-exa-labor-laborbefund.md)
-* CapabilityStatements using this Profile: [MII CPS Labor CapabilityStatement](CapabilityStatement-mii-cps-labor-capabilitystatement.md)
+* Examples for this Profil: [DiagnosticReport/mii-exa-labor-laborbefund](DiagnosticReport-mii-exa-labor-laborbefund.md)
+* CapabilityStatements using this Profil: [MII CPS Labor CapabilityStatement](CapabilityStatement-mii-cps-labor-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.laborbefund|current/StructureDefinition/StructureDefinition-mii-pr-labor-laborbefund.json)
 
@@ -43,28 +31,6 @@ Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diag
 
 Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diagnosticreport.html) 
 
-** Summary **
-
-Mandatory: 21 elements
- Must-Support: 44 elements
- Fixed: 2 elements
- Prohibited: 1 element
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum](StructureDefinition-mii-ex-labor-quelle-klinisches-bezugsdatum.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of DiagnosticReport.identifier
-* The element 1 is sliced based on the value of DiagnosticReport.identifier.type.coding
-* The element 1 is sliced based on the value of DiagnosticReport.category
-* The element 1 is sliced based on the value of DiagnosticReport.code.coding
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -82,28 +48,6 @@ Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diag
 #### Constraints
 
 Diese Struktur ist abgeleitet von [DiagnosticReport](http://hl7.org/fhir/R4/diagnosticreport.html) 
-
-** Summary **
-
-Mandatory: 21 elements
- Must-Support: 44 elements
- Fixed: 2 elements
- Prohibited: 1 element
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum](StructureDefinition-mii-ex-labor-quelle-klinisches-bezugsdatum.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of DiagnosticReport.identifier
-* The element 1 is sliced based on the value of DiagnosticReport.identifier.type.coding
-* The element 1 is sliced based on the value of DiagnosticReport.category
-* The element 1 is sliced based on the value of DiagnosticReport.code.coding
 
  
 

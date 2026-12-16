@@ -1,17 +1,6 @@
 # MII EX Labor Quelle Klinisches Bezugsdatum - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Labor Quelle Klinisches Bezugsdatum**
-
 ## Extension: MII EX Labor Quelle Klinisches Bezugsdatum 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum | *Version*:2027.0.0-ci |
-| Active as of 2026-10-09 | *Computable Name*:MII_EX_Labor_Quelle_Klinisches_Bezugsdatum |
-
-Quelle des klinischen Bezugsdatums
 
 **Context of Use**
 
@@ -26,7 +15,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

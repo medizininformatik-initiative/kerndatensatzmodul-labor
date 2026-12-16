@@ -1,18 +1,6 @@
 # MII VS Labor Identifier Type Codes - MII IG Laborbefund v2027.0.0-ci
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Labor Identifier Type Codes**
-
 ## ValueSet: MII VS Labor Identifier Type Codes 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/mii-vs-labor-identifier-type-codes | *Version*:2027.0.0-ci |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_VS_Labor_Identifier_Type_Codes |
-
- 
-Type-Codes, um zu bestimmen, welcher Identifier für einen bestimmten Zweck zu verwenden ist. 
 
  **References** 
 

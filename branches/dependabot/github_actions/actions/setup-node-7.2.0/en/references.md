@@ -1,9 +1,5 @@
 # References - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **References**
-
 ## References
 
 The modelling of the dataset for the Laboratory Report module contains references to the following projects:

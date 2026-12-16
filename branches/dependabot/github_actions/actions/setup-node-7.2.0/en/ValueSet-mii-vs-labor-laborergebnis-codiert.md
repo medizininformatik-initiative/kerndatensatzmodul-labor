@@ -1,18 +1,6 @@
 # MII VS Labor Laborergebnis Codiert - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Labor Laborergebnis Codiert**
-
 ## ValueSet: MII VS Labor Laborergebnis Codiert 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborergebnis-codiert | *Version*:2027.0.0-ci |
-| Active as of 2026-08-18 | *Computable Name*:MII_VS_Labor_Laborergebnis_Codiert |
-
- 
-Kodierte Laborergebnisse, umfasst qualitative und semiquantitative Ergebnisse 
 
  **References** 
 

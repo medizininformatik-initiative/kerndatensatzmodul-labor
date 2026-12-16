@@ -1,9 +1,5 @@
 # Interpretations and Comments - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Interpretations and Comments**
-
 ## Interpretations and Comments
 
 Medical interpretations and comments are an essential part of a laboratory report: with them, the laboratory helps the requester draw the right conclusions from the measured results. The clinical interpretation itself is largely recorded as free text. Additional structured codes may be used, although SNOMED CT is only available where the corresponding licences are held.

@@ -1,9 +1,5 @@
 # Laboratory result: creatinine - MII IG Laborbefund v2027.0.0-ci
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Laboratory result: creatinine**
-
 ## Beispiel Observation: Laboratory result: creatinine
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Labor Laboruntersuchung](StructureDefinition-mii-pr-labor-laboruntersuchung.md) version: 2027.0.0-ci
+Profil: [MII PR Labor Laboruntersuchung](StructureDefinition-mii-pr-labor-laboruntersuchung.md) version: 2027.0.0-ci
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.2.0/CodeSystem-v3-ActReason.html)
 
@@ -40,7 +36,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **interpretation**: Normal
 
-**specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimens#4999; type = ; receivedTime = 2018-11-20 08:40:00+0100; condition = Hemolyzed](Specimen-4999.md)
+**specimen**: [Specimen: identifier = https://example.org/fhir/sid/test-specimens#4999; type = Venöses Vollblut; receivedTime = 2018-11-20 08:40:00+0100; condition = Hemolyzed](Specimen-4999.md)
 
 ### ReferenceRanges
 

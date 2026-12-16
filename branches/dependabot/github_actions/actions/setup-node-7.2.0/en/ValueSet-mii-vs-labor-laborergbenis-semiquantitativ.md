@@ -1,18 +1,6 @@
 # MII VS Labor Laborergbenis Semiquantitativ - MII IG Laborbefund v2027.0.0-ci
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Labor Laborergbenis Semiquantitativ**
-
 ## ValueSet: MII VS Labor Laborergbenis Semiquantitativ 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborergebnis-semiquantitativ | *Version*:2027.0.0-ci |
-| Active as of 2023-12-12 | *Computable Name*:MII_VS_Labor_Laborergbenis_Semiquantitativ |
-
- 
-Kodierung für semi-quantitative Laborergebnisse 
 
  **References** 
 

@@ -1,7 +1,7 @@
 
-
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
+
 
 
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
@@ -21,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -48,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -63,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"14"}
     h3,h4,h5,h6{--heading-prefix:"14.0"}</style>
@@ -139,14 +141,14 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Laborbefund</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ci - 
+            <span style="display:inline-block;">2027.0.0-ci - ci-build
 
 
 
-  <img alt="Germany Flagge" src="assets/images/deu.svg" height="16" title="Germany"/>
+  <img alt="Germany Flagge" src="../assets/images/deu.svg" height="16" title="Germany"/>
 
 
             </span>
@@ -155,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -243,13 +245,13 @@
 
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/artifacts.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/artifacts.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
@@ -264,7 +266,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>Artefaktübersicht</b></li>
@@ -290,459 +292,61 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <!--ReleaseHeader--><p id="publish-box">MII IG Laborbefund - Local Development build (v2027.0.0-ci) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/core/modul-labor/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Artefaktübersicht</h2>
   
-<div class="ig-highlight ig-highlight-grey" markdown="1">
+<div class="ig-highlight ig-highlight-grey">
 
-Für die aktuelle Seite ist keine Übersetzung verfügbar, daher wurde sie in der Standardsprache dargestellt.
+<p>Für die aktuelle Seite ist keine Übersetzung verfügbar, daher wurde sie in der Standardsprache dargestellt.</p>
+
 
 </div>
   
   
   
   
-  <!--DO NOT EDIT THIS FILE - It is generated by https://github.com/HL7/ig-template-base/blob/master/scripts/createArtifactSummary.xslt and any changes made will be overwritten--><div xmlns="http://www.w3.org/1999/xhtml"
-     xmlns:f="http://hl7.org/fhir"
-     xmlns:html="http://www.w3.org/1999/xhtml"
-     class="markdown-toc">
-   <p>Inhalt:</p>
-   <ul>
-      <li>
-         <a href="#1">Verhalten: CapabilityStatements</a>
-      </li>
-      <li>
-         <a href="#2">Strukturen: Logische Modelle</a>
-      </li>
-      <li>
-         <a href="#3">Strukturen: Ressourcenprofile</a>
-      </li>
-      <li>
-         <a href="#4">Strukturen: Extension-Definitionen</a>
-      </li>
-      <li>
-         <a href="#5">Terminologie: ValueSets</a>
-      </li>
-      <li>
-         <a href="#6">Beispiel: Beispielinstanzen</a>
-      </li>
-      <li>
-         <a href="#7">Sonstige</a>
-      </li>
-   </ul>
+  
+
+
+  
+<link rel="stylesheet" href="assets/css/dataTables.min.css"/>
+<link rel="stylesheet" href="assets/css/dataTables.rowGroup.min.css"/>
+<link rel="stylesheet" href="assets/css/artifacts-table.css"/>
+
+<div data-fhir="generated">
+  <p>Diese Seite bietet eine Liste der FHIR-Artefakte, die in diesem Implementierungsleitfaden definiert sind.</p>
+  
+  
+
+  <a name="table"> </a>
+  <h3>Artefakttabelle</h3>
+  
+  <div class="artifacts-group-anchors"><a id="1" name="1"> </a><a id="2" name="2"> </a><a id="3" name="3"> </a><a id="4" name="4"> </a><a id="5" name="5"> </a><a id="6" name="6"> </a><a id="7" name="7"> </a></div>
+
+  <table id="artifactsTable" class="display" style="width:100%;border:solid;border-width:1px;" data-fhir="generated">
+    <thead>
+      <tr>
+        <th></th>
+        <th>Grouping</th>
+        <th>Title</th>
+        <th>Id</th>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+      <tr class="filters">
+        <th></th>
+        <th></th>
+        <th><input aria-label="Title Filter" type="text" data-col="n" placeholder="Search title"/></th>
+        <th><input aria-label="Id Filter" type="text" data-col="i" placeholder="Search id"/></th>
+        <th id="filterCellType"></th>
+        <th><input aria-label="Description Filter" type="text" data-col="d" placeholder="Search description"/></th>
+      </tr>
+    </thead>
+  </table>
 </div>
-<div xmlns="http://www.w3.org/1999/xhtml"
-     xmlns:f="http://hl7.org/fhir"
-     xmlns:html="http://www.w3.org/1999/xhtml">
-   <p>Diese Seite bietet eine Liste der FHIR-Artefakte, die in diesem Implementierungsleitfaden definiert sind.</p>
-   <a name="1"> </a>
-   <h3>Verhalten: CapabilityStatements </h3>
-    <p>Die folgenden Artefakte definieren die spezifischen Fähigkeiten, die verschiedene Systemtypen haben müssen, um diesem Implementierungsleitfaden zu entsprechen. Von Systemen, die mit dem Implementierungsleitfaden konform sind, wird erwartet, dass sie die Konformität mit einem oder mehreren der folgenden Capability Statements deklarieren.</p>
-<table class="grid">
-      <col style="width:20%"/>
-      <tbody>
-         <tr>
-            <td style="column-width:30%">
-               <a href="CapabilityStatement-mii-cps-labor-capabilitystatement.html"
-                  title="CapabilityStatement/mii-cps-labor-capabilitystatement">
-                  <span title="CapabilityStatement/mii-cps-labor-capabilitystatement">MII CPS Labor CapabilityStatement
-</span>
-               </a>
-            </td>
-            <td>
-<p>Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Labor der Medizininformatik Initiative zu implementieren.</p>
-</td>
-         </tr>
-      </tbody>
-   </table>
-   <a name="2"> </a>
-   <h3>Strukturen: Logische Modelle </h3>
-    <p>Diese definieren Datenmodelle, die den von diesem Implementierungsleitfaden abgedeckten Bereich in geschäftsfreundlicheren Begriffen darstellen als die zugrunde liegenden FHIR-Ressourcen.</p>
-<table class="grid">
-      <col style="width:20%"/>
-      <tbody>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-lm-labor.html"
-                  title="StructureDefinition/mii-lm-labor">
-                  <span title="StructureDefinition/mii-lm-labor">MII LM Labor
-</span>
-               </a>
-            </td>
-            <td>
-<p>Logische Repräsentation des Basismoduls Labor</p>
-</td>
-         </tr>
-      </tbody>
-   </table>
-   <a name="3"> </a>
-   <h3>Strukturen: Ressourcenprofile </h3>
-    <p>Diese definieren Einschränkungen für FHIR-Ressourcen für Systeme, die mit dem Implementierungsleitfaden konform sind.</p>
-<table class="grid">
-      <col style="width:20%"/>
-      <tbody>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-pr-labor-laboranforderung.html"
-                  title="StructureDefinition/mii-pr-labor-laboranforderung">
-                  <span title="StructureDefinition/mii-pr-labor-laboranforderung">MII PR Labor Laboranforderung
-</span>
-               </a>
-            </td>
-            <td>
-<p>Dieses Profil beschreibt eine Laboranforderung in der Medizininformatik-Initiative.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-pr-labor-laborbefund.html"
-                  title="StructureDefinition/mii-pr-labor-laborbefund">
-                  <span title="StructureDefinition/mii-pr-labor-laborbefund">MII PR Labor Laborbefund
-</span>
-               </a>
-            </td>
-            <td>
-<p>Dieses Profil beschreibt einen Laborbefund in der Medizininformatik-Initiative.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-pr-labor-laboruntersuchung.html"
-                  title="StructureDefinition/mii-pr-labor-laboruntersuchung">
-                  <span title="StructureDefinition/mii-pr-labor-laboruntersuchung">MII PR Labor Laboruntersuchung
-</span>
-               </a>
-            </td>
-            <td>
-<p>Dieses Profil beschreibt eine Laborergebnis in der Medizininformatik-Initiative.</p>
-</td>
-         </tr>
-      </tbody>
-   </table>
-   <a name="4"> </a>
-   <h3>Strukturen: Extension-Definitionen </h3>
-    <p>Diese definieren Einschränkungen für FHIR-Datentypen für Systeme, die mit diesem Implementierungsleitfaden konform sind.</p>
-<table class="grid">
-      <col style="width:20%"/>
-      <tbody>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-ex-labor-interpretationsbeeinflussende-eigenschaft.html"
-                  title="StructureDefinition/mii-ex-labor-interpretationsbeeinflussende-eigenschaft">
-                  <span title="StructureDefinition/mii-ex-labor-interpretationsbeeinflussende-eigenschaft">MII EX Labor Interpretationsbeeinflussende Eigenschaft
-</span>
-               </a>
-            </td>
-            <td>
-<p>Interpretationsbeeinflussenden Eigenschaft einer Laboruntersuchung oder Probe.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-mii-ex-labor-quelle-klinisches-bezugsdatum.html"
-                  title="StructureDefinition/mii-ex-labor-quelle-klinisches-bezugsdatum">
-                  <span title="StructureDefinition/mii-ex-labor-quelle-klinisches-bezugsdatum">MII EX Labor Quelle Klinisches Bezugsdatum
-</span>
-               </a>
-            </td>
-            <td>
-<p>Quelle des klinischen Bezugsdatums</p>
-</td>
-         </tr>
-      </tbody>
-   </table>
-   <a name="5"> </a>
-   <h3>Terminologie: ValueSets </h3>
-    <p>Diese definieren Wertemengen, die von Systemen verwendet werden, die mit dem Implementierungsleitfaden konform sind.</p>
-<table class="grid">
-      <col style="width:20%"/>
-      <tbody>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ValueSet-mii-vs-labor-identifier-type-codes.html"
-                  title="ValueSet/mii-vs-labor-identifier-type-codes">
-                  <span title="ValueSet/mii-vs-labor-identifier-type-codes">MII VS Labor Identifier Type Codes
-</span>
-               </a>
-            </td>
-            <td>
-<p>Type-Codes, um zu bestimmen, welcher Identifier für einen bestimmten Zweck zu verwenden ist.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ValueSet-mii-vs-labor-interpretation.html"
-                  title="ValueSet/mii-vs-labor-interpretation">
-                  <span title="ValueSet/mii-vs-labor-interpretation">MII VS Labor Interpretation
-</span>
-               </a>
-            </td>
-            <td>
-<p>Kategorische Bewertung eines Laborwertes. Eingeschränkte Auswahl aus HL7 v3 ObservationInterpretation auf die im Laborkontext sinnvollen Konzepte.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ValueSet-mii-vs-labor-interpretation-eigenschaften-snomedct.html"
-                  title="ValueSet/mii-vs-labor-interpretation-eigenschaften-snomedct">
-                  <span title="ValueSet/mii-vs-labor-interpretation-eigenschaften-snomedct">MII VS Labor Interpretationsbeeinflussende Eigenschaften SNOMEDCT
-</span>
-               </a>
-            </td>
-            <td>
-<p>Codes zur Beschreibung von interpretationsbeeinflussenden Eigenschaften der Laboruntersuchung oder Probe.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ValueSet-mii-vs-labor-laborbereich.html"
-                  title="ValueSet/mii-vs-labor-laborbereich">
-                  <span title="ValueSet/mii-vs-labor-laborbereich">MII VS Labor Laborbereich
-</span>
-               </a>
-            </td>
-            <td>
-<p>Laboruntersuchungen werden in diagnostische Fachbereiche (untersuchende Fachbereiche) gruppiert.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ValueSet-mii-vs-labor-laborergbenis-semiquantitativ.html"
-                  title="ValueSet/mii-vs-labor-laborergbenis-semiquantitativ">
-                  <span title="ValueSet/mii-vs-labor-laborergbenis-semiquantitativ">MII VS Labor Laborergbenis Semiquantitativ
-</span>
-               </a>
-            </td>
-            <td>
-<p>Kodierung für semi-quantitative Laborergebnisse</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ValueSet-mii-vs-labor-laborergebnis-codiert.html"
-                  title="ValueSet/mii-vs-labor-laborergebnis-codiert">
-                  <span title="ValueSet/mii-vs-labor-laborergebnis-codiert">MII VS Labor Laborergebnis Codiert
-</span>
-               </a>
-            </td>
-            <td>
-<p>Kodierte Laborergebnisse, umfasst qualitative und semiquantitative Ergebnisse</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ValueSet-mii-vs-labor-laborergebnis-qualitativ.html"
-                  title="ValueSet/mii-vs-labor-laborergebnis-qualitativ">
-                  <span title="ValueSet/mii-vs-labor-laborergebnis-qualitativ">MII VS Labor Laborergebnis Qualitativ
-</span>
-               </a>
-            </td>
-            <td>
-<p>Kodierung für qualitative Laborergebnisse</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ValueSet-mii-vs-labor-order-codes.html"
-                  title="ValueSet/mii-vs-labor-order-codes">
-                  <span title="ValueSet/mii-vs-labor-order-codes">MII VS Labor Order Codes
-</span>
-               </a>
-            </td>
-            <td>
-<p>Kodierung der Beauftragungen von Laboruntersuchungen</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ValueSet-mii-vs-labor-quelle-klinisches-bezugsdatum.html"
-                  title="ValueSet/mii-vs-labor-quelle-klinisches-bezugsdatum">
-                  <span title="ValueSet/mii-vs-labor-quelle-klinisches-bezugsdatum">MII VS Labor Quelle klinisches Bezugsdatum
-</span>
-               </a>
-            </td>
-            <td>
-<p>Kodierung der Quelle des klinischen Bezugsdatums</p>
-</td>
-         </tr>
-      </tbody>
-   </table>
-   <a name="6"> </a>
-   <h3>Beispiel: Beispielinstanzen </h3>
-    <p>Dies sind Beispielinstanzen, die zeigen, wie Daten aussehen könnten, die von Systemen produziert und konsumiert werden, die mit diesem Implementierungsleitfaden konform sind.</p>
-<table class="grid">
-      <col style="width:20%"/>
-      <tbody>
-         <tr>
-            <td style="column-width:30%">
-               <a href="ServiceRequest-mii-exa-labor-laboranforderung.html"
-                  title="ServiceRequest/mii-exa-labor-laboranforderung">
-                  <span title="ServiceRequest/mii-exa-labor-laboranforderung">Laboratory order: renal diagnostics
-</span>
-               </a>
-            </td>
-            <td>
-<p>A laboratory order for renal diagnostics — creatinine and potassium in blood, albumin in 24-hour urine, creatinine and the sediment in spot urine. The laboratory report and the five laboratory test examples of this guide belong to it.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="DiagnosticReport-mii-exa-labor-laborbefund.html"
-                  title="DiagnosticReport/mii-exa-labor-laborbefund">
-                  <span title="DiagnosticReport/mii-exa-labor-laborbefund">Laboratory report: renal diagnostics
-</span>
-               </a>
-            </td>
-            <td>
-<p>The laboratory report for the renal diagnostics order. It groups the five laboratory test examples of this guide, performed on three specimens of the same patient. Its clinical reference time is the period from the earliest to the latest collection.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Observation-mii-exa-labor-laborwert-ratio.html"
-                  title="Observation/mii-exa-labor-laborwert-ratio">
-                  <span title="Observation/mii-exa-labor-laborwert-ratio">Laboratory result: albumin in 24-hour urine
-</span>
-               </a>
-            </td>
-            <td>
-<p>Albumin in 24-hour urine, an excretion rate stated as a valueQuantity with the composed UCUM unit mg/(24.h). A valueRatio would carry the same information, but cannot be found with the value-quantity search parameter. The clinical reference time is the collection period, stated as effectivePeriod.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Observation-mii-exa-labor-laborwert.html"
-                  title="Observation/mii-exa-labor-laborwert">
-                  <span title="Observation/mii-exa-labor-laborwert">Laboratory result: creatinine
-</span>
-               </a>
-            </td>
-            <td>
-<p>A quantitative creatinine test: valueQuantity with a reference range and a coded interpretation.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Observation-mii-exa-labor-laborwert-data-absent-reason.html"
-                  title="Observation/mii-exa-labor-laborwert-data-absent-reason">
-                  <span title="Observation/mii-exa-labor-laborwert-data-absent-reason">Laboratory result: creatinine in spot urine without a value (Data Absent Reason)
-</span>
-               </a>
-            </td>
-            <td>
-<p>Creatinine in the spot urine of the renal diagnostics order. The urine sediment used up the specimen, so the test was not performed: its status is cancelled, dataAbsentReason states that it was not performed, and a note gives the cause. Without a value there is nothing to interpret, so the example carries neither an interpretation nor a reference range.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Observation-mii-exa-labor-laborwert-range.html"
-                  title="Observation/mii-exa-labor-laborwert-range">
-                  <span title="Observation/mii-exa-labor-laborwert-range">Laboratory result: epithelial cells in urine sediment (range)
-</span>
-               </a>
-            </td>
-            <td>
-<p>Epithelial cells in urine sediment, a test whose result is a range rather than a single value (valueRange).</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Observation-mii-exa-labor-laborwert-haemolyse.html"
-                  title="Observation/mii-exa-labor-laborwert-haemolyse">
-                  <span title="Observation/mii-exa-labor-laborwert-haemolyse">Laboratory result: potassium from a haemolysed specimen
-</span>
-               </a>
-            </td>
-            <td>
-<p>Potassium from the haemolysed blood specimen of the renal diagnostics order. Haemolysis releases potassium from the red cells, so the value is reported but may be falsely high: the interpretation-affecting property names the haemolysis, and a note says what it means for this value.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Encounter-555.html" title="Encounter/555">
-                  <span title="Encounter/555">mii-exa-labor-encounter
-</span>
-               </a>
-            </td>
-            <td>
-<p>Minimal reference encounter for the laboratory examples.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Organization-7772.html" title="Organization/7772">
-                  <span title="Organization/7772">mii-exa-labor-organization
-</span>
-               </a>
-            </td>
-            <td>
-<p>Minimal reference organization (performing laboratory) for the laboratory examples.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Patient-111.html" title="Patient/111">
-                  <span title="Patient/111">mii-exa-labor-patient
-</span>
-               </a>
-            </td>
-            <td>
-<p>Minimal reference patient for the laboratory examples.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Specimen-4999.html" title="Specimen/4999">
-                  <span title="Specimen/4999">mii-exa-labor-specimen
-</span>
-               </a>
-            </td>
-            <td>
-<p>Venous blood specimen of the renal diagnostics order. It arrived haemolysed (condition HEM), which affects the potassium result.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Specimen-4998.html" title="Specimen/4998">
-                  <span title="Specimen/4998">mii-exa-labor-specimen-24h-urin
-</span>
-               </a>
-            </td>
-            <td>
-<p>24-hour urine collection of the renal diagnostics order.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Specimen-4997.html" title="Specimen/4997">
-                  <span title="Specimen/4997">mii-exa-labor-specimen-spontanurin
-</span>
-               </a>
-            </td>
-            <td>
-<p>Spot urine specimen of the renal diagnostics order, for the urine sediment and creatinine in urine.</p>
-</td>
-         </tr>
-      </tbody>
-   </table>
-   <a name="7"> </a>
-   <h3>Sonstige </h3>
-    <p>Dies sind Ressourcen, die in diesem Implementierungsleitfaden verwendet werden, die in keine der anderen Kategorien passen.</p>
-<table class="grid">
-      <col style="width:20%"/>
-      <tbody>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Parameters-mii-param-labor-manifest.html"
-                  title="Parameters/mii-param-labor-manifest">
-                  <span title="Parameters/mii-param-labor-manifest">Expansion Parameters Manifest
-</span>
-               </a>
-            </td>
-            <td>
-<p>Pinned code system versions every ValueSet in this IG is expanded against.</p>
-</td>
-         </tr>
-      </tbody>
-   </table>
-</div>
+
+<script defer="defer" src="assets/js/dataTables.min.js"> </script>
+<script defer="defer" src="assets/js/dataTables.rowGroup.min.js"> </script>
+<script defer="defer" src="assets/js/artifacts-table-data.js"> </script>
+<script defer="defer" src="assets/js/artifacts-table.js"> </script>
+
 
 </div>
         </div>  <!-- /inner-wrapper -->
@@ -755,9 +359,11 @@ Für die aktuelle Seite ist keine Übersetzung verfügbar, daher wurde sie in de
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -766,7 +372,11 @@ Für die aktuelle Seite ist keine Übersetzung verfügbar, daher wurde sie in de
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Dec 14, 2026 12:10+0000">2026-12-14</span>
+          Erstellt 
+  <span title="2026-12-16 08:33:00 +0000">
+    2026-12-16
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -776,9 +386,8 @@ Für die aktuelle Seite ist keine Übersetzung verfügbar, daher wurde sie in de
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -800,7 +409,9 @@ Für die aktuelle Seite ist keine Übersetzung verfügbar, daher wurde sie in de
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
