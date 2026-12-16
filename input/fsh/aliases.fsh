@@ -13,7 +13,7 @@
 // input/resources/Parameters-expansion-manifest.json.
 //
 // DRITTE Stelle: die $*-ver-Aliase weiter unten tragen CodeSystem-Versionen aus
-// hl7.terminology.r4. Das ist NICHT die Paketversion - THO 7.1.0 liefert
+// hl7.terminology.r4. Das ist NICHT die Paketversion - THO 7.5.0 liefert
 // v2-0074 in 3.0.0, v2-0203 in 5.0.0 und v3-ObservationInterpretation in 4.0.0.
 // Wird die THO-Dependency in sushi-config.yaml gehoben, muessen diese drei
 // Aliase mitwandern, sonst zeigen die ValueSets auf CodeSystem-Staende des
@@ -35,7 +35,7 @@ Alias: $v2-0074 = http://terminology.hl7.org/CodeSystem/v2-0074
 Alias: $v2-0203 = http://terminology.hl7.org/CodeSystem/v2-0203
 Alias: $v2-0493 = http://terminology.hl7.org/CodeSystem/v2-0493
 // Versionsbehaftete Varianten fuer die ValueSet-Kompositionen. hl7.terminology.r4
-// kommt in zwei Staenden herein (6.2.0 transitiv, 7.1.0 als direkter Pin), was
+// kommt in mehreren Staenden herein (transitiv und 7.5.0 als direkter Pin), was
 // ohne Versionsangabe eine Warnung wegen mehrdeutiger Aufloesung erzeugt. Die
 // versionslosen Aliase daneben bleiben fuer Instanzen und Patterns.
 Alias: $v2-0074-ver = http://terminology.hl7.org/CodeSystem/v2-0074|3.0.0
