@@ -47,7 +47,7 @@ Three subjects are described separately for implementation:
 
 * [Laboratory Timestamps](laboratory-timestamps.html) — laboratory data carries several timestamps whose meaning differs: collection time, laboratory receipt time, request time, and the documentation times of result and report. The clinical reference time is the one that makes measurements comparable over time; the mapping and the reasoning are there.
 * [Interpretations and Comments](interpretation.html) — the coded assessment of a result and the ValueSet provided for it.
-* [Specimen](specimen.html) — the representation of specimen material via the Biobank module.
+* [Specimen](specimen.html) — the representation of specimen material with the SpecimenCore profile of the base package.
 
 ### Getting Started with Implementation
 

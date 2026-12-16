@@ -41,7 +41,7 @@ Das Modul umfasst:
 * die Laboranforderung, zu der die Untersuchungen durchgeführt wurden ([`ServiceRequest`](StructureDefinition-mii-pr-labor-laboranforderung.html))
 * zwei Extensions: die [Quelle des klinischen Bezugsdatums](StructureDefinition-mii-ex-labor-quelle-klinisches-bezugsdatum.html) und die [interpretationsbeeinflussende Eigenschaft](StructureDefinition-mii-ex-labor-interpretationsbeeinflussende-eigenschaft.html)
 
-Das Probenmaterial wird hier nicht profiliert. Das Modul nutzt das Profil des Moduls Biobank nach; die Zuordnung beschreibt die Seite [Probenmaterial](specimen.html).
+Das Probenmaterial wird hier nicht profiliert. Das Modul nutzt das Profil SpecimenCore des Basis-Pakets; die Zuordnung beschreibt die Seite [Probenmaterial](specimen.html).
 
 | Veröffentlichung   |            |
 |---------|------------|

@@ -15,19 +15,19 @@ da die verwendeten Zeitpunkte (Probenentnahme/Laboreingang) oft für alle Unters
 Falls verschiedene Entnahme-/Laboreingangszeitpunkte für die verschiedenen Untersuchungen eines Laborbefundes zur Verfügung stehen, können diese als klinischer Bezugszeitpunkt der Untersuchungen verwendet werden, während der klinische Bezugszeitpunkt des Befundes dann durch den z.B. frühesten dieser Zeitpunkte definiert werden kann.
 Interpretation: Dieser Zeitpunkt ist wichtig, um verschiedene Analysen im Zeitverlauf sortieren zu können. Er liegt immer vor dem Dokumentationszeitpunkt.
 Datenmodell: Der klinische Bezugszeitpunkt wird sowohl als Eigenschaft einer Einzeluntersuchung (`Observation`) als auch des Laborbefundes (`DiagnosticReport`) modelliert.
-(Dadurch entsteht in den meisten Fällen eine Redundanz dieser Information. Außerdem werden Laboreingangs- und Entnahmezeitpunkt als Eigenschaften der Probe (Specimen Bioprobe Core, Modul Biobank) modelliert, was weitere Redundanzen schafft.)
+(Dadurch entsteht in den meisten Fällen eine Redundanz dieser Information. Außerdem werden Laboreingangs- und Entnahmezeitpunkt als Eigenschaften der Probe (SpecimenCore, Basis-Paket) modelliert, was weitere Redundanzen schafft.)
 
 #### Entnahmezeitpunkt:
 Beschreibung: Zeitpunkt der Probenentnahme/Probengewinnung (z.B. Blutentnahme, Abstrich, Punktion).
 Interpretation: Der dokumentierte Entnahmezeitpunkt ist häufig schlechter als Untersuchungszeitpunkt (klinischer Bezugszeitpunkt) geeignet als der Laboreingangszeitpunkt (oder vom Laboreingangszeitpunkt abgeleitete Berechnungen/Schätzungen des Entnahmezeitpunkts).
 Die Dokumentation des Entnahmezeitpunkts erfolgt nicht flächendeckend und manuell und dadurch kaum standardisierbar. Ausnahmen kommen vor z.B. bei Studiendaten oder bestimmten Fragestellungen (z.B. hormonelle Tagesprofile) sind aber auch dort nicht immer verlässlich. Systeme zur automatisierten Erfassung des Blutentnahmezeitpunkts (z.B. durch Etikettenscan am Patientenarmband oder –bett) sind bisher nicht weit verbreitet.
-Datenmodell: Im Datenmodell wird der Entnahmezeitpunkt als Eigenschaft des Probenmaterials (Specimen Bioprobe Core, Modul Biobank) modelliert und zusätzlich ggf. als Untersuchungszeitpunkt (klinischer Bezugszeitpunkt, s.o.).  Wurde das Probenmaterial über einen definierten Zeitraum gesammelt (z.B. 24h Urin), kann dieser auch als Eigenschaft des Probenmaterials hinterlegt werden. In diesem Fall stellt der Entnahmezeitpunkt einen Zeitraum dar.
+Datenmodell: Im Datenmodell wird der Entnahmezeitpunkt als Eigenschaft des Probenmaterials (SpecimenCore, Basis-Paket) modelliert und zusätzlich ggf. als Untersuchungszeitpunkt (klinischer Bezugszeitpunkt, s.o.).  Wurde das Probenmaterial über einen definierten Zeitraum gesammelt (z.B. 24h Urin), kann dieser auch als Eigenschaft des Probenmaterials hinterlegt werden. In diesem Fall stellt der Entnahmezeitpunkt einen Zeitraum dar.
 
 #### Laboreingangszeitpunkt:
 Beschreibung: Zeitpunkt der Ankunft des Probenmaterials im Labor, auch Probeneingangszeitpunkt.
 Interpretation: „Datum und Uhrzeit des Eingangs des Untersuchungsmaterials“ ist einer der zwei Zeitstempel deren Angabe auf dem Laborbefund verpflichtend ist (neben dem Zeitpunkt der Berichtausgabe) – für alle medizinischen Labore in Deutschland (Rili-BÄK 2023) und akkreditierte Labore international (ISO 15189:2024).
 Außerdem wird der Laboreingangszeitpunkt in vielen Laboren mit bereits voretikettierten Proben automatisiert dokumentiert. Dies führt zu einer hohen Dokumentationsqualität und Verfügbarkeit, wodurch sich der Laboreingangszeitpunkt häufig besser als Untersuchungszeitpunkt (klinischer Bezugszeitpunkt) eignet als der Entnahmezeitpunkt.
-Datenmodell: Im Datenmodell wird der Laboreingangszeitpunkt als Eigenschaft des Probenmaterials (Specimen Bioprobe Core, Modul Biobank) modelliert und in vielen Fällen zusätzlich als Untersuchungszeitpunkt (klinischer Bezugszeitpunkt, s.o.).
+Datenmodell: Im Datenmodell wird der Laboreingangszeitpunkt als Eigenschaft des Probenmaterials (SpecimenCore, Basis-Paket) modelliert und in vielen Fällen zusätzlich als Untersuchungszeitpunkt (klinischer Bezugszeitpunkt, s.o.).
 
 #### Anforderungszeitpunkt:
 Beschreibung: Zeitpunkt, zu dem eine Anforderung (auch Laboranforderung, Leistungsanforderung) für eine Laboruntersuchung versendet wurde oder – falls nicht vorhanden – Laboreingangszeitpunkt dieser Anforderung.
@@ -56,8 +56,8 @@ Datenmodell: Als Eigenschaft des Laborbefundes (`DiagnosticReport`) modelliert.
 | Zeitpunkt | FHIR-Mapping|
 |-----------|-------------|
 | Anforderungszeitpunkt | ServiceRequest.authoredOn|
-| Entnahmezeitpunkt | Specimen.collection.collected[x] (Modul Biobank) und </br>ggf. Observation.effective[x] (siehe Modulbeschreibung des Modul Laborbefund) |
-| Laboreingangszeitpunkt | Specimen.receivedTime (Modul Biobank) und </br>ggf. Observation.effective[x] (siehe Modulbeschreibung des Modul Laborbefund)|
+| Entnahmezeitpunkt | Specimen.collection.collected[x] (SpecimenCore) und </br>ggf. Observation.effective[x] (siehe Modulbeschreibung des Modul Laborbefund) |
+| Laboreingangszeitpunkt | Specimen.receivedTime (SpecimenCore) und </br>ggf. Observation.effective[x] (siehe Modulbeschreibung des Modul Laborbefund)|
 | Untersuchungszeitpunkt[^1] (Klinischer Bezugszeitpunkt der Laboruntersuchung) | Observation.effectiveDateTime|
 | Klinischer Bezugszeitpunkt des Laborberichts | DiagnosticReport.effective[x]|
 | Dokumentationszeitpunkt der Laboruntersuchung | Observation.issued|
