@@ -1,4 +1,4 @@
-# mii-exa-labor-patient - MII IG Laborbefund v2027.0.0-ci
+# mii-exa-labor-patient - MII IG Laborbefund v2027.0.0
 
 ## Example Patient: mii-exa-labor-patient
 

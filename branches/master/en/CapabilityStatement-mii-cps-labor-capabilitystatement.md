@@ -1,4 +1,4 @@
-# MII CPS Labor CapabilityStatement - MII IG Laborbefund v2027.0.0-ci
+# MII CPS Labor CapabilityStatement - MII IG Laborbefund v2027.0.0
 
 ## CapabilityStatement: MII CPS Labor CapabilityStatement 
 
@@ -20,7 +20,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ci"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -159,7 +159,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/CapabilityStatement/metadata",
-  "version" : "2027.0.0-ci",
+  "version" : "2027.0.0",
   "name" : "MII_CPS_Labor_CapabilityStatement",
   "title" : "MII CPS Labor CapabilityStatement",
   "status" : "active",
@@ -192,7 +192,7 @@
         "valueCode" : "SHALL"
       }],
       "type" : "Observation",
-      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab|2027.0.0-ci"],
+      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab|2027.0.0"],
       "_supportedProfile" : [{
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
@@ -445,7 +445,7 @@
         "valueCode" : "SHALL"
       }],
       "type" : "DiagnosticReport",
-      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab|2027.0.0-ci"],
+      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab|2027.0.0"],
       "_supportedProfile" : [{
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
@@ -599,7 +599,7 @@
         "valueCode" : "SHALL"
       }],
       "type" : "ServiceRequest",
-      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab|2027.0.0-ci"],
+      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab|2027.0.0"],
       "_supportedProfile" : [{
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",

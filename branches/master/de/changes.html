@@ -7,7 +7,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Änderungen - MII IG Laborbefund v2027.0.0-ci</title>
+    <title>Änderungen - MII IG Laborbefund v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Laborbefund</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ci - ci-build
+            <span style="display:inline-block;">2027.0.0 - release
 
 
 
@@ -289,7 +289,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Laborbefund - Local Development build (v2027.0.0-ci) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/core/modul-labor/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Laborbefund - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/core/modul-labor/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Änderungen</h2>
   
 
@@ -363,29 +363,30 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h5 id="beispiele">Beispiele</h5>
 <ul>
-  <li>Die Beispiele bilden einen Fall: eine Anforderung Nierendiagnostik, ein Befund mit allen fünf Laboruntersuchungen und drei Proben desselben Patienten (venöses Vollblut, 24-Stunden-Sammelurin, Spontanurin). Anforderung, Befund und jede Untersuchung verweisen auf den Aufenthalt; jede Untersuchung verweist auf die Anforderung und auf ihre Probe und hat einen eigenen Identifier; alle Beispiele tragen das versionierte <code class="language-plaintext highlighter-rouge">meta.profile</code> und das Testdaten-Label; die Beispielseite zeigt sie nach Anforderung, Befund und Probe gegliedert (Issues #118, #122).</li>
+  <li>Die Beispiele bilden einen Fall: eine Anforderung Nierendiagnostik, ein Befund mit allen fünf Laboruntersuchungen und drei Proben desselben Patienten (venöses Vollblut, 24-Stunden-Sammelurin, Spontanurin). Anforderung, Befund und jede Untersuchung verweisen auf den Aufenthalt; jede Untersuchung verweist auf die Anforderung und auf ihre Probe und hat einen eigenen Identifier; die Beispiele für Anforderung, Befund, Untersuchungen und Proben tragen das versionierte <code class="language-plaintext highlighter-rouge">meta.profile</code> und das Testdaten-Label; die Beispielseite zeigt sie nach Anforderung, Befund und Probe gegliedert (Issues #118, #122).</li>
   <li>Die Blutprobe ist hämolytisch (<code class="language-plaintext highlighter-rouge">condition</code> <code class="language-plaintext highlighter-rouge">v2-0493#HEM</code>). <strong>NEU</strong>: <code class="language-plaintext highlighter-rouge">mii-exa-labor-laborwert-haemolyse</code> — Kalium aus dieser Probe, berichtet mit Wert, Interpretation H und interpretationsbeeinflussender Eigenschaft. Das Kreatinin-Beispiel trägt die Eigenschaft nicht mehr.</li>
-  <li><code class="language-plaintext highlighter-rouge">mii-exa-labor-laborwert-data-absent-reason</code> ist Kreatinin im Spontanurin mit dem Status <code class="language-plaintext highlighter-rouge">cancelled</code>: Das Urinsediment hat die Probe aufgebraucht. Es trägt weder eine Interpretation noch einen Referenzbereich (Issue #117).</li>
+  <li><code class="language-plaintext highlighter-rouge">mii-exa-labor-laborwert-data-absent-reason</code> ist Kreatinin im Spontanurin (LOINC 14683-7) mit dem Status <code class="language-plaintext highlighter-rouge">cancelled</code> und dem <code class="language-plaintext highlighter-rouge">dataAbsentReason</code> <code class="language-plaintext highlighter-rouge">not-performed</code>; eine Notiz sagt, dass das Urinsediment die Probe aufgebraucht hat. Es trägt weder eine Interpretation noch einen Referenzbereich. Bisher war es Kreatinin im Blut mit dem Status <code class="language-plaintext highlighter-rouge">final</code> und dem Grund <code class="language-plaintext highlighter-rouge">unknown</code> (Issue #117).</li>
   <li>Das Beispiel aus dem 24-Stunden-Sammelurin gibt seinen Sammelzeitraum als <code class="language-plaintext highlighter-rouge">effectivePeriod</code> an, der Befund den Zeitraum von der frühesten bis zur spätesten Entnahme.</li>
+  <li>Das Befundbeispiel nennt das Labor in <code class="language-plaintext highlighter-rouge">performer</code>; sein <code class="language-plaintext highlighter-rouge">issued</code> liegt jetzt nach der Entnahme (bisher 2018-03-11, vor der Entnahme).</li>
   <li>Die Beispiele der Laboruntersuchung tragen <code class="language-plaintext highlighter-rouge">performer.identifier</code>; <code class="language-plaintext highlighter-rouge">performer.display</code> nennt die referenzierte Beispiel-Organisation. Der Referenzbereich des Kreatinin-Beispiels trägt seine Einheit.</li>
-  <li>Die Probenbeispiele 4997, 4998 und 4999 entsprechen SpecimenCore: <code class="language-plaintext highlighter-rouge">status</code>, ein SNOMED-CT-Code in <code class="language-plaintext highlighter-rouge">type</code>, das versionierte <code class="language-plaintext highlighter-rouge">meta.profile</code> und die Kennzeichnung als Testdaten.</li>
+  <li><strong>NEU</strong>: die Probenbeispiele 4997 (Spontanurin) und 4998 (24-Stunden-Sammelurin). Alle drei Probenbeispiele, mit 4999 (venöses Vollblut), entsprechen SpecimenCore: <code class="language-plaintext highlighter-rouge">status</code>, ein SNOMED-CT-Code ohne Version in <code class="language-plaintext highlighter-rouge">type</code>, das versionierte <code class="language-plaintext highlighter-rouge">meta.profile</code> und die Kennzeichnung als Testdaten.</li>
 </ul>
 
 <h5 id="terminologie">Terminologie:</h5>
 <ul>
   <li>LOINC ist auf Version 2.83 statt 2.82 festgelegt, gemeinsam mit dem Modul Mikrobiologie, damit beide Module gegen dieselbe LOINC-Version expandieren. Die ValueSets MII_VS_Labor_Laborbereich und MII_VS_Labor_Order_Codes binden LOINC 2.83 ein; die Expansionsparameter (<code class="language-plaintext highlighter-rouge">system-version</code>, <code class="language-plaintext highlighter-rouge">force-system-version</code>) und <code class="language-plaintext highlighter-rouge">Coding.version</code> in den Beispielen nennen 2.83. Alle in diesem Modul aufgeführten LOINC-Codes sind in 2.83 aktiv, keiner mit geändertem Display.</li>
   <li>MII_VS_Labor_Laborergebnis_Qualitativ und MII_VS_Labor_Laborergbenis_Semiquantitativ führen ihre SNOMED-CT-Konzepte mit dem Preferred Term statt mit dem Fully Specified Name, z. B. <code class="language-plaintext highlighter-rouge">Negative</code> statt <code class="language-plaintext highlighter-rouge">Negative (qualifier value)</code>. Die Codes bleiben gleich.</li>
-  <li>SNOMED CT ist auf die German Edition 20261115 (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>) statt auf die International Edition 20260701 festgelegt, wie es Meta 2027.0.0 vorgibt; sie enthält die Konzepte der International Edition. ValueSets nennen sie in <code class="language-plaintext highlighter-rouge">compose.include.version</code>, die Expansionsparameter in <code class="language-plaintext highlighter-rouge">system-version</code>, die Beispiele in <code class="language-plaintext highlighter-rouge">Coding.version</code>.</li>
+  <li>SNOMED CT ist auf die German Edition 20261115 (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>) statt auf die International Edition 20260701 festgelegt, wie es Meta 2027.0.0 vorgibt; sie enthält die Konzepte der International Edition. ValueSets nennen sie in <code class="language-plaintext highlighter-rouge">compose.include.version</code>, die Expansionsparameter in <code class="language-plaintext highlighter-rouge">system-version</code>, die Beispiele der Laboruntersuchung in <code class="language-plaintext highlighter-rouge">Coding.version</code>; die Probenbeispiele geben ihren SNOMED-CT-Code ohne Version an.</li>
 </ul>
 
 <h5 id="logisches-modell">Logisches Modell</h5>
 <ul>
   <li>MII_LM_Labor entspricht den Profilen und dem UML-Diagramm (Issue #165):
     <ul>
-      <li><code class="language-plaintext highlighter-rouge">KlinischerBezugszeitpunkt[x]</code> an Laborbefund und Laboruntersuchung sowie <code class="language-plaintext highlighter-rouge">EntAbnahmezeitpunkt[x]</code> an der Probe sind ein <code class="language-plaintext highlighter-rouge">dateTime</code> oder ein <code class="language-plaintext highlighter-rouge">Period</code>; <code class="language-plaintext highlighter-rouge">KlinischerBezugszeitraum</code> entfällt.</li>
+      <li><code class="language-plaintext highlighter-rouge">KlinischerBezugszeitpunkt[x]</code> an Laborbefund und Laboruntersuchung sowie <code class="language-plaintext highlighter-rouge">EntAbnahmezeitpunkt[x]</code> an der Probe sind ein <code class="language-plaintext highlighter-rouge">dateTime</code> oder ein <code class="language-plaintext highlighter-rouge">Period</code>.</li>
       <li><code class="language-plaintext highlighter-rouge">Laboruntersuchung.Untersuchungszeitpunkt</code> entfällt: Der Untersuchungszeitpunkt ist der klinische Bezugszeitpunkt der Laboruntersuchung (<code class="language-plaintext highlighter-rouge">KlinischerBezugszeitpunkt[x]</code>), siehe <a href="laboratory-timestamps.html">Laborzeitstempel</a>.</li>
       <li><code class="language-plaintext highlighter-rouge">Laboruntersuchung.Messwert[x]</code> hat die Typen von <code class="language-plaintext highlighter-rouge">Observation.value[x]</code>.</li>
-      <li>Neues Element <code class="language-plaintext highlighter-rouge">Laborbefund.Labor</code>, abgebildet auf <code class="language-plaintext highlighter-rouge">DiagnosticReport.performer</code>.</li>
+      <li><strong>NEU</strong>: Element <code class="language-plaintext highlighter-rouge">Laborbefund.Labor</code>, abgebildet auf <code class="language-plaintext highlighter-rouge">DiagnosticReport.performer</code>.</li>
     </ul>
   </li>
   <li>Mapping korrigiert: <code class="language-plaintext highlighter-rouge">Laborparameter</code> auf <code class="language-plaintext highlighter-rouge">Observation.code</code>, <code class="language-plaintext highlighter-rouge">KlinischerBezugszeitpunkt[x]</code> auf <code class="language-plaintext highlighter-rouge">Observation.effective[x]</code> statt auf seine Quell-Extension, <code class="language-plaintext highlighter-rouge">Messwert[x]</code> auf <code class="language-plaintext highlighter-rouge">Observation.value[x]</code>, Entnahmezeitpunkt und Körperstelle der Probe auf <code class="language-plaintext highlighter-rouge">Specimen.collection</code>, der Probenkommentar auf <code class="language-plaintext highlighter-rouge">Specimen.note</code>. <code class="language-plaintext highlighter-rouge">Laborparameter.Bezeichnung</code> wird auf <code class="language-plaintext highlighter-rouge">Observation.code.coding.display</code> abgebildet statt auf <code class="language-plaintext highlighter-rouge">Observation.code.text</code> (Issue #119), an der Laboranforderung auf <code class="language-plaintext highlighter-rouge">ServiceRequest.code.coding.display</code>.</li>
@@ -403,6 +404,17 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Hinweise zum Profil Laboruntersuchung: Angegeben wird der Referenzbereich, den das Labor dem Patienten zuordnet; weitere Bereiche geben ihre Art in <code class="language-plaintext highlighter-rouge">type</code> an.</li>
   <li>Hinweise zum Profil Laboruntersuchung: Eine nicht durchgeführte Untersuchung hat den Status <code class="language-plaintext highlighter-rouge">cancelled</code>, mit <code class="language-plaintext highlighter-rouge">dataAbsentReason</code>.</li>
   <li>Hinweise zum Profil Laboruntersuchung: Der lokale Code des Labors soll als weiteres Coding von <code class="language-plaintext highlighter-rouge">code</code> neben dem LOINC angegeben werden, nicht in <code class="language-plaintext highlighter-rouge">code.text</code> (Issue #119).</li>
+  <li>
+    <table>
+      <tbody>
+        <tr>
+          <td>Hinweise auf der Seite Probenmaterial: Ist die Probenart unbekannt, steht in <code class="language-plaintext highlighter-rouge">type</code> 119324002</td>
+          <td>Specimen of unknown material</td>
+          <td>; ist der Entnahmezeitpunkt nicht dokumentiert, trägt er eine Data Absent Reason.</td>
+        </tr>
+      </tbody>
+    </table>
+  </li>
   <li>Begriffe: Der Leitfaden sagt <em>laboratory order</em> statt <em>laboratory request</em> und im Deutschen <em>Laboranforderung</em> statt <em>Laborauftrag</em> oder <em>Beauftragung</em>; FHIR-Ressourcennamen stehen nur dort, wo die Ressource gemeint ist. Die <a href="implementer-guidance.html">Hinweise für Implementierende</a> halten die Regel fest (Issue #179).</li>
 </ul>
 
@@ -626,9 +638,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 13:09:00 +0000">
+  <span title="2026-12-16 13:29:00 +0000">
     2026-12-16
   </span>
 

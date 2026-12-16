@@ -1,4 +1,4 @@
-# Logische Modelle - MII IG Laborbefund v2027.0.0-ci
+# Logische Modelle - MII IG Laborbefund v2027.0.0
 
 ## Logische Modelle
 

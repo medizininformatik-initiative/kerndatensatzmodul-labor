@@ -1,4 +1,4 @@
-# Interpretations and Comments - MII IG Laborbefund v2027.0.0-ci
+# Interpretations and Comments - MII IG Laborbefund v2027.0.0
 
 ## Interpretations and Comments
 

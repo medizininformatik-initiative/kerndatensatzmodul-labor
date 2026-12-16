@@ -1,4 +1,4 @@
-# MII VS Labor Identifier Type Codes - MII IG Laborbefund v2027.0.0-ci
+# MII VS Labor Identifier Type Codes - MII IG Laborbefund v2027.0.0
 
 ## ValueSet: MII VS Labor Identifier Type Codes 
 
@@ -32,7 +32,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ci"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -159,7 +159,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/mii-vs-labor-identifier-type-codes",
-  "version" : "2027.0.0-ci",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Labor_Identifier_Type_Codes",
   "title" : "MII VS Labor Identifier Type Codes",
   "status" : "active",

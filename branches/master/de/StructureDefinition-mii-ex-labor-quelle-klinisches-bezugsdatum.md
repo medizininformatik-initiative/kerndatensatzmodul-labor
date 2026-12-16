@@ -1,4 +1,4 @@
-# MII EX Labor Quelle Klinisches Bezugsdatum - MII IG Laborbefund v2027.0.0-ci
+# MII EX Labor Quelle Klinisches Bezugsdatum - MII IG Laborbefund v2027.0.0
 
 ## Extension: MII EX Labor Quelle Klinisches Bezugsdatum 
 
@@ -66,7 +66,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-labor
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ci"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -205,7 +205,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-labor
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum",
-  "version" : "2027.0.0-ci",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Labor_Quelle_Klinisches_Bezugsdatum",
   "title" : "MII EX Labor Quelle Klinisches Bezugsdatum",
   "status" : "active",

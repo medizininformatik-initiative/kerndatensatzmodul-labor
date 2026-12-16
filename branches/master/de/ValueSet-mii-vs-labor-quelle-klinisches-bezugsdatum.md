@@ -1,4 +1,4 @@
-# MII VS Labor Quelle klinisches Bezugsdatum - MII IG Laborbefund v2027.0.0-ci
+# MII VS Labor Quelle klinisches Bezugsdatum - MII IG Laborbefund v2027.0.0
 
 ## ValueSet: MII VS Labor Quelle klinisches Bezugsdatum 
 
@@ -32,7 +32,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ci"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -159,7 +159,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/QuelleKlinischesBezugsdatum",
-  "version" : "2027.0.0-ci",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Labor_Quelle_Klinisches_Bezugsdatum",
   "title" : "MII VS Labor Quelle klinisches Bezugsdatum",
   "status" : "active",

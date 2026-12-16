@@ -1,4 +1,4 @@
-# MII ImplementationGuide Resource - MII IG Laborbefund v2027.0.0-ci
+# MII ImplementationGuide Resource - MII IG Laborbefund v2027.0.0
 
 ## MII ImplementationGuide Resource
 
@@ -97,7 +97,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
 * Parameter: default-canonical-version
   * Value: [CRMI Computable ValueSet](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-computablevalueset.html)
 * Parameter: default-valueset-version
-  * Value: [MII VS Labor Laborergbenis Semiquantitativ v2027.0.0-ci](ValueSet-mii-vs-labor-laborergbenis-semiquantitativ.md)
+  * Value: [MII VS Labor Laborergbenis Semiquantitativ v2027.0.0](ValueSet-mii-vs-labor-laborergbenis-semiquantitativ.md)
 * Parameter: default-canonical-version
   * Value: [CRMI Shareable CapabilityStatement](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareablecapabilitystatement.html)
 * Parameter: default-canonical-version
@@ -238,7 +238,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     },
     {
       "url" : "version",
-      "valueString" : "2027.0.0-ci"
+      "valueString" : "2027.0.0"
     },
     {
       "url" : "uri",
@@ -347,7 +347,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ImplementationGuide/mii-ig-labor",
-  "version" : "2027.0.0-ci",
+  "version" : "2027.0.0",
   "name" : "MII_IG_Labor",
   "title" : "MII IG Laborbefund",
   "status" : "active",
@@ -437,7 +437,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "value",
-        "valueString" : "ci-build"
+        "valueString" : "release"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },

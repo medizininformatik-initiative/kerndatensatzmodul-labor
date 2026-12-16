@@ -1,4 +1,4 @@
-# Hinweise für Implementierende - MII IG Laborbefund v2027.0.0-ci
+# Hinweise für Implementierende - MII IG Laborbefund v2027.0.0
 
 ## Hinweise für Implementierende
 

@@ -1,4 +1,4 @@
-# Startseite - MII IG Laborbefund v2027.0.0-ci
+# Startseite - MII IG Laborbefund v2027.0.0
 
 ## Startseite
 
@@ -45,8 +45,8 @@ Das Probenmaterial wird hier nicht profiliert. Das Modul nutzt das Profil Specim
 
 | | |
 | :--- | :--- |
-| Datum | noch nicht veröffentlicht |
-| Version | 2027.0.0-ci |
+| Datum | 2026-12-16 |
+| Version | 2027.0.0 |
 | Status | active |
 | Realm | DE |
 

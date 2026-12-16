@@ -1,4 +1,4 @@
-# MII EX Labor Interpretationsbeeinflussende Eigenschaft - MII IG Laborbefund v2027.0.0-ci
+# MII EX Labor Interpretationsbeeinflussende Eigenschaft - MII IG Laborbefund v2027.0.0
 
 ## Extension: MII EX Labor Interpretationsbeeinflussende Eigenschaft 
 
@@ -37,7 +37,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-labor-inte
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ci"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -176,7 +176,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-labor-inte
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/InterpretationsbeeinflussendeEigenschaft",
-  "version" : "2027.0.0-ci",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Labor_Interpretationsbeeinflussende_Eigenschaft",
   "title" : "MII EX Labor Interpretationsbeeinflussende Eigenschaft",
   "status" : "active",

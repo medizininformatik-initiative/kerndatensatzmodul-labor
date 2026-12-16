@@ -1,4 +1,4 @@
-# Änderungen - MII IG Laborbefund v2027.0.0-ci
+# Änderungen - MII IG Laborbefund v2027.0.0
 
 ## Änderungen
 
@@ -38,26 +38,27 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 ##### Beispiele
 
-* Die Beispiele bilden einen Fall: eine Anforderung Nierendiagnostik, ein Befund mit allen fünf Laboruntersuchungen und drei Proben desselben Patienten (venöses Vollblut, 24-Stunden-Sammelurin, Spontanurin). Anforderung, Befund und jede Untersuchung verweisen auf den Aufenthalt; jede Untersuchung verweist auf die Anforderung und auf ihre Probe und hat einen eigenen Identifier; alle Beispiele tragen das versionierte `meta.profile` und das Testdaten-Label; die Beispielseite zeigt sie nach Anforderung, Befund und Probe gegliedert (Issues #118, #122).
+* Die Beispiele bilden einen Fall: eine Anforderung Nierendiagnostik, ein Befund mit allen fünf Laboruntersuchungen und drei Proben desselben Patienten (venöses Vollblut, 24-Stunden-Sammelurin, Spontanurin). Anforderung, Befund und jede Untersuchung verweisen auf den Aufenthalt; jede Untersuchung verweist auf die Anforderung und auf ihre Probe und hat einen eigenen Identifier; die Beispiele für Anforderung, Befund, Untersuchungen und Proben tragen das versionierte `meta.profile` und das Testdaten-Label; die Beispielseite zeigt sie nach Anforderung, Befund und Probe gegliedert (Issues #118, #122).
 * Die Blutprobe ist hämolytisch (`condition` `v2-0493#HEM`). **NEU**: `mii-exa-labor-laborwert-haemolyse` — Kalium aus dieser Probe, berichtet mit Wert, Interpretation H und interpretationsbeeinflussender Eigenschaft. Das Kreatinin-Beispiel trägt die Eigenschaft nicht mehr.
-* `mii-exa-labor-laborwert-data-absent-reason` ist Kreatinin im Spontanurin mit dem Status `cancelled`: Das Urinsediment hat die Probe aufgebraucht. Es trägt weder eine Interpretation noch einen Referenzbereich (Issue #117).
+* `mii-exa-labor-laborwert-data-absent-reason` ist Kreatinin im Spontanurin (LOINC 14683-7) mit dem Status `cancelled` und dem `dataAbsentReason` `not-performed`; eine Notiz sagt, dass das Urinsediment die Probe aufgebraucht hat. Es trägt weder eine Interpretation noch einen Referenzbereich. Bisher war es Kreatinin im Blut mit dem Status `final` und dem Grund `unknown` (Issue #117).
 * Das Beispiel aus dem 24-Stunden-Sammelurin gibt seinen Sammelzeitraum als `effectivePeriod` an, der Befund den Zeitraum von der frühesten bis zur spätesten Entnahme.
+* Das Befundbeispiel nennt das Labor in `performer`; sein `issued` liegt jetzt nach der Entnahme (bisher 2018-03-11, vor der Entnahme).
 * Die Beispiele der Laboruntersuchung tragen `performer.identifier`; `performer.display` nennt die referenzierte Beispiel-Organisation. Der Referenzbereich des Kreatinin-Beispiels trägt seine Einheit.
-* Die Probenbeispiele 4997, 4998 und 4999 entsprechen SpecimenCore: `status`, ein SNOMED-CT-Code in `type`, das versionierte `meta.profile` und die Kennzeichnung als Testdaten.
+* **NEU**: die Probenbeispiele 4997 (Spontanurin) und 4998 (24-Stunden-Sammelurin). Alle drei Probenbeispiele, mit 4999 (venöses Vollblut), entsprechen SpecimenCore: `status`, ein SNOMED-CT-Code ohne Version in `type`, das versionierte `meta.profile` und die Kennzeichnung als Testdaten.
 
 ##### Terminologie:
 
 * LOINC ist auf Version 2.83 statt 2.82 festgelegt, gemeinsam mit dem Modul Mikrobiologie, damit beide Module gegen dieselbe LOINC-Version expandieren. Die ValueSets MII_VS_Labor_Laborbereich und MII_VS_Labor_Order_Codes binden LOINC 2.83 ein; die Expansionsparameter (`system-version`, `force-system-version`) und `Coding.version` in den Beispielen nennen 2.83. Alle in diesem Modul aufgeführten LOINC-Codes sind in 2.83 aktiv, keiner mit geändertem Display.
 * MII_VS_Labor_Laborergebnis_Qualitativ und MII_VS_Labor_Laborergbenis_Semiquantitativ führen ihre SNOMED-CT-Konzepte mit dem Preferred Term statt mit dem Fully Specified Name, z. B. `Negative` statt `Negative (qualifier value)`. Die Codes bleiben gleich.
-* SNOMED CT ist auf die German Edition 20261115 (`http://snomed.info/sct/11000274103/version/20261115`) statt auf die International Edition 20260701 festgelegt, wie es Meta 2027.0.0 vorgibt; sie enthält die Konzepte der International Edition. ValueSets nennen sie in `compose.include.version`, die Expansionsparameter in `system-version`, die Beispiele in `Coding.version`.
+* SNOMED CT ist auf die German Edition 20261115 (`http://snomed.info/sct/11000274103/version/20261115`) statt auf die International Edition 20260701 festgelegt, wie es Meta 2027.0.0 vorgibt; sie enthält die Konzepte der International Edition. ValueSets nennen sie in `compose.include.version`, die Expansionsparameter in `system-version`, die Beispiele der Laboruntersuchung in `Coding.version`; die Probenbeispiele geben ihren SNOMED-CT-Code ohne Version an.
 
 ##### Logisches Modell
 
 * MII_LM_Labor entspricht den Profilen und dem UML-Diagramm (Issue #165): 
-* `KlinischerBezugszeitpunkt[x]` an Laborbefund und Laboruntersuchung sowie `EntAbnahmezeitpunkt[x]` an der Probe sind ein `dateTime` oder ein `Period`; `KlinischerBezugszeitraum` entfällt.
+* `KlinischerBezugszeitpunkt[x]` an Laborbefund und Laboruntersuchung sowie `EntAbnahmezeitpunkt[x]` an der Probe sind ein `dateTime` oder ein `Period`.
 * `Laboruntersuchung.Untersuchungszeitpunkt` entfällt: Der Untersuchungszeitpunkt ist der klinische Bezugszeitpunkt der Laboruntersuchung (`KlinischerBezugszeitpunkt[x]`), siehe [Laborzeitstempel](laboratory-timestamps.md).
 * `Laboruntersuchung.Messwert[x]` hat die Typen von `Observation.value[x]`.
-* Neues Element `Laborbefund.Labor`, abgebildet auf `DiagnosticReport.performer`.
+* **NEU**: Element `Laborbefund.Labor`, abgebildet auf `DiagnosticReport.performer`.
  
 * Mapping korrigiert: `Laborparameter` auf `Observation.code`, `KlinischerBezugszeitpunkt[x]` auf `Observation.effective[x]` statt auf seine Quell-Extension, `Messwert[x]` auf `Observation.value[x]`, Entnahmezeitpunkt und Körperstelle der Probe auf `Specimen.collection`, der Probenkommentar auf `Specimen.note`. `Laborparameter.Bezeichnung` wird auf `Observation.code.coding.display` abgebildet statt auf `Observation.code.text` (Issue #119), an der Laboranforderung auf `ServiceRequest.code.coding.display`.
 
@@ -73,6 +74,13 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 * Hinweise zum Profil Laboruntersuchung: Angegeben wird der Referenzbereich, den das Labor dem Patienten zuordnet; weitere Bereiche geben ihre Art in `type` an.
 * Hinweise zum Profil Laboruntersuchung: Eine nicht durchgeführte Untersuchung hat den Status `cancelled`, mit `dataAbsentReason`.
 * Hinweise zum Profil Laboruntersuchung: Der lokale Code des Labors soll als weiteres Coding von `code` neben dem LOINC angegeben werden, nicht in `code.text` (Issue #119).
+*  
+
+| | | |
+| :--- | :--- | :--- |
+| Hinweise auf der Seite Probenmaterial: Ist die Probenart unbekannt, steht in`type`119324002 | Specimen of unknown material | ; ist der Entnahmezeitpunkt nicht dokumentiert, trägt er eine Data Absent Reason. |
+
+ 
 * Begriffe: Der Leitfaden sagt **laboratory order** statt **laboratory request** und im Deutschen **Laboranforderung** statt **Laborauftrag** oder **Beauftragung**; FHIR-Ressourcennamen stehen nur dort, wo die Ressource gemeint ist. Die [Hinweise für Implementierende](implementer-guidance.md) halten die Regel fest (Issue #179).
 
 ### Version: 2027.0.0-ballot

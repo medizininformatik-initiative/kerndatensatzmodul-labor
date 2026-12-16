@@ -1,4 +1,4 @@
-# Translation Information - MII IG Laborbefund v2027.0.0-ci
+# Translation Information - MII IG Laborbefund v2027.0.0
 
 ## Translation Information
 

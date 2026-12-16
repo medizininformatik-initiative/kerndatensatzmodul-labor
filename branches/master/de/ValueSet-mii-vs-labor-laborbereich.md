@@ -1,4 +1,4 @@
-# MII VS Labor Laborbereich - MII IG Laborbefund v2027.0.0-ci
+# MII VS Labor Laborbereich - MII IG Laborbefund v2027.0.0
 
 ## ValueSet: MII VS Labor Laborbereich 
 
@@ -32,7 +32,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ci"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -159,12 +159,12 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborbereich",
-  "version" : "2027.0.0-ci",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Labor_Laborbereich",
   "title" : "MII VS Labor Laborbereich",
   "status" : "active",
   "experimental" : false,
-  "date" : "2023-12-12",
+  "date" : "2026-12-10",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

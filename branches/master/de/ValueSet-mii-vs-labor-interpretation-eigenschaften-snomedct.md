@@ -1,4 +1,4 @@
-# MII VS Labor Interpretationsbeeinflussende Eigenschaften SNOMEDCT - MII IG Laborbefund v2027.0.0-ci
+# MII VS Labor Interpretationsbeeinflussende Eigenschaften SNOMEDCT - MII IG Laborbefund v2027.0.0
 
 ## ValueSet: MII VS Labor Interpretationsbeeinflussende Eigenschaften SNOMEDCT 
 
@@ -32,7 +32,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ci"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -159,7 +159,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/mii-vs-labor-interpretation-eigenschaften-snomedct",
-  "version" : "2027.0.0-ci",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Labor_InterpretationsbeeinflussendeEigenschaft_SNOMEDCT",
   "title" : "MII VS Labor Interpretationsbeeinflussende Eigenschaften SNOMEDCT",
   "status" : "active",

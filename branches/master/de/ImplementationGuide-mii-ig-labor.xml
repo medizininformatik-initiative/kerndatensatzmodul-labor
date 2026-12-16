@@ -38,7 +38,7 @@
       <valueId value="de.medizininformatikinitiative.kerndatensatz.laborbefund"/>
     </extension>
     <extension url="version">
-      <valueString value="2027.0.0-ci"/>
+      <valueString value="2027.0.0"/>
     </extension>
     <extension url="uri">
       <valueUri value="https://www.medizininformatik-initiative.de/fhir/core/modul-labor"/>
@@ -132,7 +132,7 @@
     </valueCodeableConcept>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ImplementationGuide/mii-ig-labor"/>
-  <version value="2027.0.0-ci"/>
+  <version value="2027.0.0"/>
   <name value="MII_IG_Labor"/>
   <title value="MII IG Laborbefund"/>
   <status value="active"/>
@@ -209,7 +209,7 @@
         <valueCode value="releaselabel"/>
       </extension>
       <extension url="value">
-        <valueString value="ci-build"/>
+        <valueString value="release"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">

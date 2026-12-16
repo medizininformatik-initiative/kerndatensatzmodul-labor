@@ -7,7 +7,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Changelog - MII IG Laborbefund v2027.0.0-ci</title>
+    <title>Changelog - MII IG Laborbefund v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Laborbefund</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ci - ci-build
+            <span style="display:inline-block;">2027.0.0 - release
 
 
 
@@ -319,7 +319,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Laborbefund - Local Development build (v2027.0.0-ci) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/core/modul-labor/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Laborbefund - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/core/modul-labor/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Changelog</h2>
   
 
@@ -386,46 +386,58 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h5 id="examples">Examples</h5>
 <ul>
-  <li>The examples form one case: an order for renal diagnostics, one report grouping all five laboratory tests, and three specimens of the same patient (venous blood, 24-hour urine, spot urine). Order, report and every test refer to the encounter; every test refers to the order and to its specimen and has an identifier of its own; all examples carry the versioned <code class="language-plaintext highlighter-rouge">meta.profile</code> and the test data label; the Examples page presents them grouped by order, report and specimen (issues #118, #122).</li>
+  <li>The examples form one case: an order for renal diagnostics, one report grouping all five laboratory tests, and three specimens of the same patient (venous blood, 24-hour urine, spot urine). Order, report and every test refer to the encounter; every test refers to the order and to its specimen and has an identifier of its own; the examples of order, report, tests and specimens carry the versioned <code class="language-plaintext highlighter-rouge">meta.profile</code> and the test data label; the Examples page presents them grouped by order, report and specimen (issues #118, #122).</li>
   <li>The blood specimen is haemolysed (<code class="language-plaintext highlighter-rouge">condition</code> <code class="language-plaintext highlighter-rouge">v2-0493#HEM</code>). <strong>NEW</strong>: <code class="language-plaintext highlighter-rouge">mii-exa-labor-laborwert-haemolyse</code> — potassium from that specimen, reported with a value, interpretation H and the interpretation-affecting property. The creatinine example no longer carries the property.</li>
-  <li><code class="language-plaintext highlighter-rouge">mii-exa-labor-laborwert-data-absent-reason</code> is creatinine in spot urine with the status <code class="language-plaintext highlighter-rouge">cancelled</code>: the urine sediment used up the specimen. It carries neither an interpretation nor a reference range (issue #117).</li>
+  <li><code class="language-plaintext highlighter-rouge">mii-exa-labor-laborwert-data-absent-reason</code> is creatinine in spot urine (LOINC 14683-7) with the status <code class="language-plaintext highlighter-rouge">cancelled</code> and the <code class="language-plaintext highlighter-rouge">dataAbsentReason</code> <code class="language-plaintext highlighter-rouge">not-performed</code>; a note states that the urine sediment used up the specimen. It carries neither an interpretation nor a reference range. Before, it was creatinine in blood with the status <code class="language-plaintext highlighter-rouge">final</code> and the reason <code class="language-plaintext highlighter-rouge">unknown</code> (issue #117).</li>
   <li>The 24-hour urine example states its collection period as <code class="language-plaintext highlighter-rouge">effectivePeriod</code>, the report the period from the earliest to the latest collection.</li>
+  <li>The report example names the laboratory in <code class="language-plaintext highlighter-rouge">performer</code>; its <code class="language-plaintext highlighter-rouge">issued</code> time now follows the collection (it was 2018-03-11, before the collection).</li>
   <li>The laboratory test examples carry <code class="language-plaintext highlighter-rouge">performer.identifier</code>; <code class="language-plaintext highlighter-rouge">performer.display</code> names the referenced example organization. The reference range of the creatinine example carries its unit.</li>
-  <li>The specimen examples 4997, 4998 and 4999 conform to SpecimenCore: <code class="language-plaintext highlighter-rouge">status</code>, a SNOMED CT code in <code class="language-plaintext highlighter-rouge">type</code>, the versioned <code class="language-plaintext highlighter-rouge">meta.profile</code> and the test data label.</li>
+  <li><strong>NEW</strong>: the specimen examples 4997 (spot urine) and 4998 (24-hour urine). All three specimen examples, with 4999 (venous blood), conform to SpecimenCore: <code class="language-plaintext highlighter-rouge">status</code>, a SNOMED CT code without a version in <code class="language-plaintext highlighter-rouge">type</code>, the versioned <code class="language-plaintext highlighter-rouge">meta.profile</code> and the test data label.</li>
 </ul>
 
 <h5 id="terminology">Terminology:</h5>
 <ul>
   <li>LOINC is pinned to version 2.83 instead of 2.82, in step with the Microbiology module, so that both modules expand against the same LOINC version. The ValueSets MII_VS_Labor_Laborbereich and MII_VS_Labor_Order_Codes include LOINC 2.83; the expansion parameters (<code class="language-plaintext highlighter-rouge">system-version</code>, <code class="language-plaintext highlighter-rouge">force-system-version</code>) and the examples' <code class="language-plaintext highlighter-rouge">Coding.version</code> state 2.83. All LOINC codes listed in this module are active in 2.83, none with a changed display.</li>
   <li>MII_VS_Labor_Laborergebnis_Qualitativ and MII_VS_Labor_Laborergbenis_Semiquantitativ list their SNOMED CT concepts with the preferred term instead of the fully specified name, for example <code class="language-plaintext highlighter-rouge">Negative</code> instead of <code class="language-plaintext highlighter-rouge">Negative (qualifier value)</code>. The codes are unchanged.</li>
-  <li>SNOMED CT is pinned to the German Edition 20261115 (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>) instead of the International Edition 20260701, as Meta 2027.0.0 prescribes; it contains the International Edition's concepts. ValueSets name it in <code class="language-plaintext highlighter-rouge">compose.include.version</code>, the expansion parameters in <code class="language-plaintext highlighter-rouge">system-version</code>, the examples in <code class="language-plaintext highlighter-rouge">Coding.version</code>.</li>
+  <li>SNOMED CT is pinned to the German Edition 20261115 (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>) instead of the International Edition 20260701, as Meta 2027.0.0 prescribes; it contains the International Edition's concepts. ValueSets name it in <code class="language-plaintext highlighter-rouge">compose.include.version</code>, the expansion parameters in <code class="language-plaintext highlighter-rouge">system-version</code>, the laboratory test examples in <code class="language-plaintext highlighter-rouge">Coding.version</code>; the specimen examples state their SNOMED CT code without a version.</li>
 </ul>
 
 <h5 id="logical-model">Logical Model</h5>
 <ul>
   <li>MII_LM_Labor follows the profiles and the UML diagram (issue #165):
     <ul>
-      <li><code class="language-plaintext highlighter-rouge">KlinischerBezugszeitpunkt[x]</code> on the laboratory report and the laboratory test, and <code class="language-plaintext highlighter-rouge">EntAbnahmezeitpunkt[x]</code> on the specimen, are a <code class="language-plaintext highlighter-rouge">dateTime</code> or a <code class="language-plaintext highlighter-rouge">Period</code>; <code class="language-plaintext highlighter-rouge">KlinischerBezugszeitraum</code> is removed.</li>
+      <li><code class="language-plaintext highlighter-rouge">KlinischerBezugszeitpunkt[x]</code> on the laboratory report and the laboratory test, and <code class="language-plaintext highlighter-rouge">EntAbnahmezeitpunkt[x]</code> on the specimen, are a <code class="language-plaintext highlighter-rouge">dateTime</code> or a <code class="language-plaintext highlighter-rouge">Period</code>.</li>
       <li><code class="language-plaintext highlighter-rouge">Laboruntersuchung.Untersuchungszeitpunkt</code> is removed: the test time is the clinical reference time of the laboratory test (<code class="language-plaintext highlighter-rouge">KlinischerBezugszeitpunkt[x]</code>), see <a href="laboratory-timestamps.html">Laboratory Timestamps</a>.</li>
       <li><code class="language-plaintext highlighter-rouge">Laboruntersuchung.Messwert[x]</code> takes the types of <code class="language-plaintext highlighter-rouge">Observation.value[x]</code>.</li>
-      <li>New element <code class="language-plaintext highlighter-rouge">Laborbefund.Labor</code>, mapped to <code class="language-plaintext highlighter-rouge">DiagnosticReport.performer</code>.</li>
+      <li><strong>NEW</strong>: element <code class="language-plaintext highlighter-rouge">Laborbefund.Labor</code>, mapped to <code class="language-plaintext highlighter-rouge">DiagnosticReport.performer</code>.</li>
     </ul>
   </li>
-  <li>Mapping corrected: <code class="language-plaintext highlighter-rouge">Laborparameter</code> to <code class="language-plaintext highlighter-rouge">Observation.code</code>, <code class="language-plaintext highlighter-rouge">KlinischerBezugszeitpunkt[x]</code> to <code class="language-plaintext highlighter-rouge">Observation.effective[x]</code> instead of its source extension, <code class="language-plaintext highlighter-rouge">Messwert[x]</code> to <code class="language-plaintext highlighter-rouge">Observation.value[x]</code>, collection time and body site of the specimen to <code class="language-plaintext highlighter-rouge">Specimen.collection</code>, the specimen comment to <code class="language-plaintext highlighter-rouge">Specimen.note</code>. <code class="language-plaintext highlighter-rouge">Laborparameter.Bezeichnung</code> maps to <code class="language-plaintext highlighter-rouge">Observation.code.coding.display</code> instead of <code class="language-plaintext highlighter-rouge">Observation.code.text</code> (issue #119), on the request to <code class="language-plaintext highlighter-rouge">ServiceRequest.code.coding.display</code>.</li>
+  <li>Mapping corrected: <code class="language-plaintext highlighter-rouge">Laborparameter</code> to <code class="language-plaintext highlighter-rouge">Observation.code</code>, <code class="language-plaintext highlighter-rouge">KlinischerBezugszeitpunkt[x]</code> to <code class="language-plaintext highlighter-rouge">Observation.effective[x]</code> instead of its source extension, <code class="language-plaintext highlighter-rouge">Messwert[x]</code> to <code class="language-plaintext highlighter-rouge">Observation.value[x]</code>, collection time and body site of the specimen to <code class="language-plaintext highlighter-rouge">Specimen.collection</code>, the specimen comment to <code class="language-plaintext highlighter-rouge">Specimen.note</code>. <code class="language-plaintext highlighter-rouge">Laborparameter.Bezeichnung</code> maps to <code class="language-plaintext highlighter-rouge">Observation.code.coding.display</code> instead of <code class="language-plaintext highlighter-rouge">Observation.code.text</code> (issue #119), on the laboratory order to <code class="language-plaintext highlighter-rouge">ServiceRequest.code.coding.display</code>.</li>
 </ul>
 
 <h4 id="implementation-guide">Implementation Guide:</h4>
 <ul>
   <li>The project context (relationships to other modules, microbiology data in the Microbiology module) is now part of the <a href="index.html">home page</a>; the separate page Project Context has been removed.</li>
   <li>The pages Laboratory Report, Laboratory Test and Laboratory Request are dropped; their element notes and the mapping to the logical model appear on the profile pages.</li>
-  <li>UML diagram: the clinical reference time of the laboratory report and the laboratory test is a <code class="language-plaintext highlighter-rouge">dateTime</code> or a <code class="language-plaintext highlighter-rouge">Period</code>; the laboratory test refers to the laboratory request via <code class="language-plaintext highlighter-rouge">basedOn</code>.</li>
-  <li><code class="language-plaintext highlighter-rouge">fix:</code> The notes on <code class="language-plaintext highlighter-rouge">category</code> match the profiles: on the laboratory report and the laboratory test only the HL7 category is mandatory, LOINC 26436-6 is permitted; the laboratory request fixes <code class="language-plaintext highlighter-rouge">observation-category</code> <code class="language-plaintext highlighter-rouge">laboratory</code>, not an HL7 v2 code.</li>
+  <li>UML diagram: the clinical reference time of the laboratory report and the laboratory test is a <code class="language-plaintext highlighter-rouge">dateTime</code> or a <code class="language-plaintext highlighter-rouge">Period</code>; the laboratory test refers to the laboratory order via <code class="language-plaintext highlighter-rouge">basedOn</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">fix:</code> The notes on <code class="language-plaintext highlighter-rouge">category</code> match the profiles: on the laboratory report and the laboratory test only the HL7 category is mandatory, LOINC 26436-6 is permitted; the laboratory order fixes <code class="language-plaintext highlighter-rouge">observation-category</code> <code class="language-plaintext highlighter-rouge">laboratory</code>, not an HL7 v2 code.</li>
   <li>Notes on the laboratory report profile: the clinical reference time must be identical to <code class="language-plaintext highlighter-rouge">Observation.effective[x]</code> only where all tests come from one specimen. A report from several specimens states the period from the earliest to the latest collection (issue #140).</li>
   <li>Notes on the laboratory report profile: <code class="language-plaintext highlighter-rouge">DiagnosticReport.performer</code> states the laboratory responsible for the report.</li>
   <li>Notes on the laboratory test profile: when <code class="language-plaintext highlighter-rouge">valueRatio</code> is the right type — a genuine ratio such as a titre, numerator 1 — and that rates take <code class="language-plaintext highlighter-rouge">valueQuantity</code> with a composed UCUM unit (issue #123).</li>
   <li>Notes on the laboratory test profile: the reference range given is the one the laboratory assigns to the patient; further ranges state their kind in <code class="language-plaintext highlighter-rouge">type</code>.</li>
   <li>Notes on the laboratory test profile: a test that was not performed has the status <code class="language-plaintext highlighter-rouge">cancelled</code>, with <code class="language-plaintext highlighter-rouge">dataAbsentReason</code>.</li>
   <li>Notes on the laboratory test profile: the laboratory's local code should be given as a further coding of <code class="language-plaintext highlighter-rouge">code</code>, beside LOINC, not in <code class="language-plaintext highlighter-rouge">code.text</code> (issue #119).</li>
+  <li>
+    <table>
+      <tbody>
+        <tr>
+          <td>Notes on the Specimen page: an unknown specimen type takes 119324002</td>
+          <td>Specimen of unknown material</td>
+          <td>in <code class="language-plaintext highlighter-rouge">type</code>; a collection time that was not documented carries a data absent reason.</td>
+        </tr>
+      </tbody>
+    </table>
+  </li>
   <li>Terms: the guide says <em>laboratory order</em> instead of <em>laboratory request</em> and, in German, <em>Laboranforderung</em> instead of <em>Laborauftrag</em> or <em>Beauftragung</em>; FHIR resource names appear only where the resource is meant. <a href="implementer-guidance.html">Guidance for Implementers</a> states the convention (issue #179).</li>
 </ul>
 
@@ -649,9 +661,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 13:09:00 +0000">
+  <span title="2026-12-16 13:29:00 +0000">
     2026-12-16
   </span>
 

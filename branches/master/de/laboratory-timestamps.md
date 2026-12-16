@@ -1,4 +1,4 @@
-# Zeitpunkte im Labor - MII IG Laborbefund v2027.0.0-ci
+# Zeitpunkte im Labor - MII IG Laborbefund v2027.0.0
 
 ## Zeitpunkte im Labor
 
@@ -49,7 +49,7 @@ Beschreibung: Zeitpunkt, an dem der Laborbefund/Laborbericht dokumentiert (verif
 | Anforderungszeitpunkt | ServiceRequest.authoredOn |
 | Entnahmezeitpunkt | Specimen.collection.collected[x] (SpecimenCore) und </br>ggf. Observation.effective[x] (siehe Modulbeschreibung des Modul Laborbefund) |
 | Laboreingangszeitpunkt | Specimen.receivedTime (SpecimenCore) und </br>ggf. Observation.effective[x] (siehe Modulbeschreibung des Modul Laborbefund) |
-| Untersuchungszeitpunkt[1](#fn:1)(Klinischer Bezugszeitpunkt der Laboruntersuchung) | Observation.effectiveDateTime |
+| Untersuchungszeitpunkt[1](#fn:1)(Klinischer Bezugszeitpunkt der Laboruntersuchung) | Observation.effective[x] |
 | Klinischer Bezugszeitpunkt des Laborberichts | DiagnosticReport.effective[x] |
 | Dokumentationszeitpunkt der Laboruntersuchung | Observation.issued |
 | Dokumentationszeitpunkt des Laborberichts | DiagnosticReport.issued |

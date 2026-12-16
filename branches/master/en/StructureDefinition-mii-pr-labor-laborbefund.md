@@ -1,4 +1,4 @@
-# MII PR Labor Laborbefund - MII IG Laborbefund v2027.0.0-ci
+# MII PR Labor Laborbefund - MII IG Laborbefund v2027.0.0
 
 ## Resource Profile: MII PR Labor Laborbefund 
 
@@ -64,7 +64,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ci"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -203,7 +203,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-labor-labo
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab",
-  "version" : "2027.0.0-ci",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Labor_Laborbefund",
   "title" : "MII PR Labor Laborbefund",
   "_title" : {

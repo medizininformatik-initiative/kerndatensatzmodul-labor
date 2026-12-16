@@ -1,4 +1,4 @@
-# MII LM Labor - MII IG Laborbefund v2027.0.0-ci
+# MII LM Labor - MII IG Laborbefund v2027.0.0
 
 ## Logisches Modell: MII LM Labor 
 
@@ -53,7 +53,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-labor
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ci"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -192,7 +192,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-labor
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/LogicalModel/Laborbefund",
-  "version" : "2027.0.0-ci",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Labor",
   "title" : "MII LM Labor",
   "status" : "active",

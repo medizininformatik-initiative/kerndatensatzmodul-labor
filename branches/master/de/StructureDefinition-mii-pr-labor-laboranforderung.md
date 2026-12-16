@@ -1,4 +1,4 @@
-# MII PR Labor Laboranforderung - MII IG Laborbefund v2027.0.0-ci
+# MII PR Labor Laboranforderung - MII IG Laborbefund v2027.0.0
 
 ## Ressourcenprofil: MII PR Labor Laboranforderung 
 
@@ -100,7 +100,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ci"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -239,7 +239,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-labor
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab",
-  "version" : "2027.0.0-ci",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Labor_Laboranforderung",
   "title" : "MII PR Labor Laboranforderung",
   "_title" : {

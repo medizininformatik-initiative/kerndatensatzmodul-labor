@@ -1,4 +1,4 @@
-# mii-exa-labor-organization - MII IG Laborbefund v2027.0.0-ci
+# mii-exa-labor-organization - MII IG Laborbefund v2027.0.0
 
 ## Beispiel Organization: mii-exa-labor-organization
 

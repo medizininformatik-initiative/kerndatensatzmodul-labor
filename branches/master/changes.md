@@ -24,37 +24,39 @@ Changes compared to the ballot version 2027.0.0-ballot.
 - Context extended to `effective` of type `Period` on Observation and DiagnosticReport.
 
 ##### Examples
-- The examples form one case: an order for renal diagnostics, one report grouping all five laboratory tests, and three specimens of the same patient (venous blood, 24-hour urine, spot urine). Order, report and every test refer to the encounter; every test refers to the order and to its specimen and has an identifier of its own; all examples carry the versioned `meta.profile` and the test data label; the Examples page presents them grouped by order, report and specimen (issues #118, #122).
+- The examples form one case: an order for renal diagnostics, one report grouping all five laboratory tests, and three specimens of the same patient (venous blood, 24-hour urine, spot urine). Order, report and every test refer to the encounter; every test refers to the order and to its specimen and has an identifier of its own; the examples of order, report, tests and specimens carry the versioned `meta.profile` and the test data label; the Examples page presents them grouped by order, report and specimen (issues #118, #122).
 - The blood specimen is haemolysed (`condition` `v2-0493#HEM`). **NEW**: `mii-exa-labor-laborwert-haemolyse` — potassium from that specimen, reported with a value, interpretation H and the interpretation-affecting property. The creatinine example no longer carries the property.
-- `mii-exa-labor-laborwert-data-absent-reason` is creatinine in spot urine with the status `cancelled`: the urine sediment used up the specimen. It carries neither an interpretation nor a reference range (issue #117).
+- `mii-exa-labor-laborwert-data-absent-reason` is creatinine in spot urine (LOINC 14683-7) with the status `cancelled` and the `dataAbsentReason` `not-performed`; a note states that the urine sediment used up the specimen. It carries neither an interpretation nor a reference range. Before, it was creatinine in blood with the status `final` and the reason `unknown` (issue #117).
 - The 24-hour urine example states its collection period as `effectivePeriod`, the report the period from the earliest to the latest collection.
+- The report example names the laboratory in `performer`; its `issued` time now follows the collection (it was 2018-03-11, before the collection).
 - The laboratory test examples carry `performer.identifier`; `performer.display` names the referenced example organization. The reference range of the creatinine example carries its unit.
-- The specimen examples 4997, 4998 and 4999 conform to SpecimenCore: `status`, a SNOMED CT code in `type`, the versioned `meta.profile` and the test data label.
+- **NEW**: the specimen examples 4997 (spot urine) and 4998 (24-hour urine). All three specimen examples, with 4999 (venous blood), conform to SpecimenCore: `status`, a SNOMED CT code without a version in `type`, the versioned `meta.profile` and the test data label.
 
 ##### Terminology:
 - LOINC is pinned to version 2.83 instead of 2.82, in step with the Microbiology module, so that both modules expand against the same LOINC version. The ValueSets MII_VS_Labor_Laborbereich and MII_VS_Labor_Order_Codes include LOINC 2.83; the expansion parameters (`system-version`, `force-system-version`) and the examples' `Coding.version` state 2.83. All LOINC codes listed in this module are active in 2.83, none with a changed display.
 - MII_VS_Labor_Laborergebnis_Qualitativ and MII_VS_Labor_Laborergbenis_Semiquantitativ list their SNOMED CT concepts with the preferred term instead of the fully specified name, for example `Negative` instead of `Negative (qualifier value)`. The codes are unchanged.
-- SNOMED CT is pinned to the German Edition 20261115 (`http://snomed.info/sct/11000274103/version/20261115`) instead of the International Edition 20260701, as Meta 2027.0.0 prescribes; it contains the International Edition's concepts. ValueSets name it in `compose.include.version`, the expansion parameters in `system-version`, the examples in `Coding.version`.
+- SNOMED CT is pinned to the German Edition 20261115 (`http://snomed.info/sct/11000274103/version/20261115`) instead of the International Edition 20260701, as Meta 2027.0.0 prescribes; it contains the International Edition's concepts. ValueSets name it in `compose.include.version`, the expansion parameters in `system-version`, the laboratory test examples in `Coding.version`; the specimen examples state their SNOMED CT code without a version.
 
 ##### Logical Model
 - MII_LM_Labor follows the profiles and the UML diagram (issue #165):
-  - `KlinischerBezugszeitpunkt[x]` on the laboratory report and the laboratory test, and `EntAbnahmezeitpunkt[x]` on the specimen, are a `dateTime` or a `Period`; `KlinischerBezugszeitraum` is removed.
+  - `KlinischerBezugszeitpunkt[x]` on the laboratory report and the laboratory test, and `EntAbnahmezeitpunkt[x]` on the specimen, are a `dateTime` or a `Period`.
   - `Laboruntersuchung.Untersuchungszeitpunkt` is removed: the test time is the clinical reference time of the laboratory test (`KlinischerBezugszeitpunkt[x]`), see [Laboratory Timestamps](laboratory-timestamps.html).
   - `Laboruntersuchung.Messwert[x]` takes the types of `Observation.value[x]`.
-  - New element `Laborbefund.Labor`, mapped to `DiagnosticReport.performer`.
-- Mapping corrected: `Laborparameter` to `Observation.code`, `KlinischerBezugszeitpunkt[x]` to `Observation.effective[x]` instead of its source extension, `Messwert[x]` to `Observation.value[x]`, collection time and body site of the specimen to `Specimen.collection`, the specimen comment to `Specimen.note`. `Laborparameter.Bezeichnung` maps to `Observation.code.coding.display` instead of `Observation.code.text` (issue #119), on the request to `ServiceRequest.code.coding.display`.
+  - **NEW**: element `Laborbefund.Labor`, mapped to `DiagnosticReport.performer`.
+- Mapping corrected: `Laborparameter` to `Observation.code`, `KlinischerBezugszeitpunkt[x]` to `Observation.effective[x]` instead of its source extension, `Messwert[x]` to `Observation.value[x]`, collection time and body site of the specimen to `Specimen.collection`, the specimen comment to `Specimen.note`. `Laborparameter.Bezeichnung` maps to `Observation.code.coding.display` instead of `Observation.code.text` (issue #119), on the laboratory order to `ServiceRequest.code.coding.display`.
 
 #### Implementation Guide:
 - The project context (relationships to other modules, microbiology data in the Microbiology module) is now part of the [home page](index.html); the separate page Project Context has been removed.
 - The pages Laboratory Report, Laboratory Test and Laboratory Request are dropped; their element notes and the mapping to the logical model appear on the profile pages.
-- UML diagram: the clinical reference time of the laboratory report and the laboratory test is a `dateTime` or a `Period`; the laboratory test refers to the laboratory request via `basedOn`.
-- `fix:` The notes on `category` match the profiles: on the laboratory report and the laboratory test only the HL7 category is mandatory, LOINC 26436-6 is permitted; the laboratory request fixes `observation-category` `laboratory`, not an HL7 v2 code.
+- UML diagram: the clinical reference time of the laboratory report and the laboratory test is a `dateTime` or a `Period`; the laboratory test refers to the laboratory order via `basedOn`.
+- `fix:` The notes on `category` match the profiles: on the laboratory report and the laboratory test only the HL7 category is mandatory, LOINC 26436-6 is permitted; the laboratory order fixes `observation-category` `laboratory`, not an HL7 v2 code.
 - Notes on the laboratory report profile: the clinical reference time must be identical to `Observation.effective[x]` only where all tests come from one specimen. A report from several specimens states the period from the earliest to the latest collection (issue #140).
 - Notes on the laboratory report profile: `DiagnosticReport.performer` states the laboratory responsible for the report.
 - Notes on the laboratory test profile: when `valueRatio` is the right type — a genuine ratio such as a titre, numerator 1 — and that rates take `valueQuantity` with a composed UCUM unit (issue #123).
 - Notes on the laboratory test profile: the reference range given is the one the laboratory assigns to the patient; further ranges state their kind in `type`.
 - Notes on the laboratory test profile: a test that was not performed has the status `cancelled`, with `dataAbsentReason`.
 - Notes on the laboratory test profile: the laboratory's local code should be given as a further coding of `code`, beside LOINC, not in `code.text` (issue #119).
+- Notes on the Specimen page: an unknown specimen type takes 119324002 |Specimen of unknown material| in `type`; a collection time that was not documented carries a data absent reason.
 - Terms: the guide says *laboratory order* instead of *laboratory request* and, in German, *Laboranforderung* instead of *Laborauftrag* or *Beauftragung*; FHIR resource names appear only where the resource is meant. [Guidance for Implementers](implementer-guidance.html) states the convention (issue #179).
 
 ### Version: 2027.0.0-ballot

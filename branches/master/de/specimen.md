@@ -1,4 +1,4 @@
-# Probenmaterial - MII IG Laborbefund v2027.0.0-ci
+# Probenmaterial - MII IG Laborbefund v2027.0.0
 
 ## Probenmaterial
 

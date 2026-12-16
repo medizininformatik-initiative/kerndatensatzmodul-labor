@@ -1,4 +1,4 @@
-# Laboratory Timestamps - MII IG Laborbefund v2027.0.0-ci
+# Laboratory Timestamps - MII IG Laborbefund v2027.0.0
 
 ## Laboratory Timestamps
 
@@ -93,7 +93,7 @@ Data model: Modelled as a property of the laboratory report (`DiagnosticReport`)
 | Request time | ServiceRequest.authoredOn |
 | Collection time | Specimen.collection.collected[x] (SpecimenCore) and </br>where applicable Observation.effective[x] |
 | Laboratory receipt time | Specimen.receivedTime (SpecimenCore) and </br>where applicable Observation.effective[x] |
-| Test time[1](#fn:1)(clinical reference time of the test) | Observation.effectiveDateTime |
+| Test time[1](#fn:1)(clinical reference time of the test) | Observation.effective[x] |
 | Clinical reference time of the report | DiagnosticReport.effective[x] |
 | Documentation time of the test | Observation.issued |
 | Documentation time of the report | DiagnosticReport.issued |
