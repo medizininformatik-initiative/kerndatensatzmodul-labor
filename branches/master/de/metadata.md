@@ -62,7 +62,7 @@ Die Terminologie-Versionen stehen in `input/resources/Parameters-expansion-manif
 | | | |
 | :--- | :--- | :--- |
 | `force-system-version` | `http://loinc.org|2.83` | Erzwingt die LOINC-Version auch dort, wo ein fremdes ValueSet eine andere nennt. |
-| `system-version` | SNOMED CT`900000000000207008/version/20260701` | Die von der Policy des Moduls Meta für v2027.* vorgeschriebene Version. |
+| `system-version` | SNOMED CT German Edition`11000274103/version/20261115` | Die von der Policy des Moduls Meta für v2027.* vorgeschriebene Version. |
 | `system-version` | `http://loinc.org|2.83` |   |
 | `system-version` | `artifact-version-policy-codes|3.0.0` |   |
 

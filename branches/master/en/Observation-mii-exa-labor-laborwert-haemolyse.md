@@ -12,7 +12,7 @@ Profile: [MII PR Labor Laboruntersuchung](StructureDefinition-mii-pr-labor-labor
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-**MII EX Labor Interpretationsbeeinflussende Eigenschaft**: [SNOMED CT: 118128002](http://snomed.info/id/118128002) (Specimen hemolyzed) (version = http://snomed.info/sct/900000000000207008/version/20260701 )
+**MII EX Labor Interpretationsbeeinflussende Eigenschaft**: [SNOMED CT: 118128002](http://snomed.info/id/118128002) (Specimen hemolyzed) (version = http://snomed.info/sct/11000274103/version/20261115 )
 
 **identifier**: Observation Instance Identifier/6298-4_1234567890
 
@@ -74,7 +74,7 @@ Probe hämolytisch, Kaliumwert möglicherweise falsch hoch.
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/InterpretationsbeeinflussendeEigenschaft",
     "valueCoding" : {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "118128002",
       "display" : "Specimen hemolyzed"
     }
@@ -139,7 +139,7 @@ Probe hämolytisch, Kaliumwert möglicherweise falsch hoch.
       "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum",
       "valueCoding" : {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "399445004",
         "display" : "Specimen collection date"
       }

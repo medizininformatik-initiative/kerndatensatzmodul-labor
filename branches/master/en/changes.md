@@ -47,6 +47,7 @@ Changes compared to the ballot version 2027.0.0-ballot.
 
 * LOINC is pinned to version 2.83 instead of 2.82, in step with the Microbiology module, so that both modules expand against the same LOINC version. The ValueSets MII_VS_Labor_Laborbereich and MII_VS_Labor_Order_Codes include LOINC 2.83; the expansion parameters (`system-version`, `force-system-version`) and the examples' `Coding.version` state 2.83. All LOINC codes listed in this module are active in 2.83, none with a changed display.
 * MII_VS_Labor_Laborergebnis_Qualitativ and MII_VS_Labor_Laborergbenis_Semiquantitativ list their SNOMED CT concepts with the preferred term instead of the fully specified name, for example `Negative` instead of `Negative (qualifier value)`. The codes are unchanged.
+* SNOMED CT is pinned to the German Edition 20261115 (`http://snomed.info/sct/11000274103/version/20261115`) instead of the International Edition 20260701, as Meta 2027.0.0 prescribes; it contains the International Edition's concepts. ValueSets name it in `compose.include.version`, the expansion parameters in `system-version`, the examples in `Coding.version`.
 
 ##### Logical Model
 

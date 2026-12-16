@@ -398,6 +398,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <ul>
   <li>LOINC is pinned to version 2.83 instead of 2.82, in step with the Microbiology module, so that both modules expand against the same LOINC version. The ValueSets MII_VS_Labor_Laborbereich and MII_VS_Labor_Order_Codes include LOINC 2.83; the expansion parameters (<code class="language-plaintext highlighter-rouge">system-version</code>, <code class="language-plaintext highlighter-rouge">force-system-version</code>) and the examples' <code class="language-plaintext highlighter-rouge">Coding.version</code> state 2.83. All LOINC codes listed in this module are active in 2.83, none with a changed display.</li>
   <li>MII_VS_Labor_Laborergebnis_Qualitativ and MII_VS_Labor_Laborergbenis_Semiquantitativ list their SNOMED CT concepts with the preferred term instead of the fully specified name, for example <code class="language-plaintext highlighter-rouge">Negative</code> instead of <code class="language-plaintext highlighter-rouge">Negative (qualifier value)</code>. The codes are unchanged.</li>
+  <li>SNOMED CT is pinned to the German Edition 20261115 (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>) instead of the International Edition 20260701, as Meta 2027.0.0 prescribes; it contains the International Edition's concepts. ValueSets name it in <code class="language-plaintext highlighter-rouge">compose.include.version</code>, the expansion parameters in <code class="language-plaintext highlighter-rouge">system-version</code>, the examples in <code class="language-plaintext highlighter-rouge">Coding.version</code>.</li>
 </ul>
 
 <h5 id="logical-model">Logical Model</h5>
@@ -650,7 +651,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0-ci based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 10:49:00 +0000">
+  <span title="2026-12-16 11:05:00 +0000">
     2026-12-16
   </span>
 

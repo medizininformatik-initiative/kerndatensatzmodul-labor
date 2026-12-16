@@ -49,6 +49,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 * LOINC ist auf Version 2.83 statt 2.82 festgelegt, gemeinsam mit dem Modul Mikrobiologie, damit beide Module gegen dieselbe LOINC-Version expandieren. Die ValueSets MII_VS_Labor_Laborbereich und MII_VS_Labor_Order_Codes binden LOINC 2.83 ein; die Expansionsparameter (`system-version`, `force-system-version`) und `Coding.version` in den Beispielen nennen 2.83. Alle in diesem Modul aufgeführten LOINC-Codes sind in 2.83 aktiv, keiner mit geändertem Display.
 * MII_VS_Labor_Laborergebnis_Qualitativ und MII_VS_Labor_Laborergbenis_Semiquantitativ führen ihre SNOMED-CT-Konzepte mit dem Preferred Term statt mit dem Fully Specified Name, z. B. `Negative` statt `Negative (qualifier value)`. Die Codes bleiben gleich.
+* SNOMED CT ist auf die German Edition 20261115 (`http://snomed.info/sct/11000274103/version/20261115`) statt auf die International Edition 20260701 festgelegt, wie es Meta 2027.0.0 vorgibt; sie enthält die Konzepte der International Edition. ValueSets nennen sie in `compose.include.version`, die Expansionsparameter in `system-version`, die Beispiele in `Coding.version`.
 
 ##### Logisches Modell
 
