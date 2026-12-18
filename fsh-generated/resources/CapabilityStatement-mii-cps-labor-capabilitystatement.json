@@ -155,17 +155,6 @@
                   "valueCode": "SHALL"
                 }
               ],
-              "name": "code-value-date",
-              "definition": "http://hl7.org/fhir/SearchParameter/Observation-code-value-date",
-              "type": "composite"
-            },
-            {
-              "extension": [
-                {
-                  "url": "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-                  "valueCode": "SHALL"
-                }
-              ],
               "name": "code-value-quantity",
               "definition": "http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity",
               "type": "composite"
@@ -537,12 +526,12 @@
               "extension": [
                 {
                   "url": "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-                  "valueCode": "SHALL"
+                  "valueCode": "SHOULD"
                 }
               ],
-              "name": "conclusion",
-              "definition": "http://hl7.org/fhir/SearchParameter/DiagnosticReport-conclusion",
-              "type": "token"
+              "name": "based-on",
+              "definition": "http://hl7.org/fhir/SearchParameter/DiagnosticReport-based-on",
+              "type": "reference"
             }
           ],
           "type": "DiagnosticReport"
@@ -868,7 +857,7 @@
   "title": "MII CPS Labor CapabilityStatement",
   "status": "active",
   "experimental": false,
-  "date": "2026-11-26",
+  "date": "2026-12-18",
   "description": "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Labor der Medizininformatik Initiative zu implementieren.",
   "jurisdiction": [
     {
