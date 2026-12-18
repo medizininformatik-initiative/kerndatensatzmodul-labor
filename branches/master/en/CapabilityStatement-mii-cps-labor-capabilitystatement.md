@@ -1,4 +1,4 @@
-# MII CPS Labor CapabilityStatement - MII IG Laborbefund v2027.0.0
+# MII CPS Labor CapabilityStatement - MII IG Laborbefund v2027.0.1
 
 ## CapabilityStatement: MII CPS Labor CapabilityStatement 
 
@@ -20,7 +20,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0"
+        "valueString" : "2027.0.1"
       },
       {
         "url" : "uri",
@@ -159,12 +159,12 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/CapabilityStatement/metadata",
-  "version" : "2027.0.0",
+  "version" : "2027.0.1",
   "name" : "MII_CPS_Labor_CapabilityStatement",
   "title" : "MII CPS Labor CapabilityStatement",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-26",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -192,7 +192,7 @@
         "valueCode" : "SHALL"
       }],
       "type" : "Observation",
-      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab|2027.0.0"],
+      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab|2027.0.1"],
       "_supportedProfile" : [{
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
@@ -274,15 +274,6 @@
         }],
         "name" : "code-value-concept",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-code-value-concept",
-        "type" : "composite"
-      },
-      {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
-        }],
-        "name" : "code-value-date",
-        "definition" : "http://hl7.org/fhir/SearchParameter/Observation-code-value-date",
         "type" : "composite"
       },
       {
@@ -445,7 +436,7 @@
         "valueCode" : "SHALL"
       }],
       "type" : "DiagnosticReport",
-      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab|2027.0.0"],
+      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab|2027.0.1"],
       "_supportedProfile" : [{
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
@@ -586,10 +577,19 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "SHOULD"
         }],
-        "name" : "conclusion",
-        "definition" : "http://hl7.org/fhir/SearchParameter/DiagnosticReport-conclusion",
+        "name" : "based-on",
+        "definition" : "http://hl7.org/fhir/SearchParameter/DiagnosticReport-based-on",
+        "type" : "reference"
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }],
+        "name" : "identifier",
+        "definition" : "http://hl7.org/fhir/SearchParameter/clinical-identifier",
         "type" : "token"
       }]
     },
@@ -599,7 +599,7 @@
         "valueCode" : "SHALL"
       }],
       "type" : "ServiceRequest",
-      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab|2027.0.0"],
+      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab|2027.0.1"],
       "_supportedProfile" : [{
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
@@ -708,6 +708,24 @@
         }],
         "name" : "encounter",
         "definition" : "http://hl7.org/fhir/SearchParameter/clinical-encounter",
+        "type" : "reference"
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }],
+        "name" : "identifier",
+        "definition" : "http://hl7.org/fhir/SearchParameter/clinical-identifier",
+        "type" : "token"
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }],
+        "name" : "specimen",
+        "definition" : "http://hl7.org/fhir/SearchParameter/ServiceRequest-specimen",
         "type" : "reference"
       }]
     }]

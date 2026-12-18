@@ -1,4 +1,4 @@
-# mii-exa-labor-specimen - MII IG Laborbefund v2027.0.0
+# mii-exa-labor-specimen - MII IG Laborbefund v2027.0.1
 
 ## Example Specimen: mii-exa-labor-specimen
 

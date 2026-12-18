@@ -1,4 +1,4 @@
-# Guidance for Researchers - MII IG Laborbefund v2027.0.0
+# Guidance for Researchers - MII IG Laborbefund v2027.0.1
 
 ## Guidance for Researchers
 

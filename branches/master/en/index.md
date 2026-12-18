@@ -1,4 +1,4 @@
-# Home - MII IG Laborbefund v2027.0.0
+# Home - MII IG Laborbefund v2027.0.1
 
 ## Home
 
@@ -43,8 +43,8 @@ The specimen is not profiled here. The module uses the SpecimenCore profile of t
 
 | | |
 | :--- | :--- |
-| Date | 2026-12-16 |
-| Version | 2027.0.0 |
+| Date | 2026-12-18 |
+| Version | 2027.0.1 |
 | Status | active |
 | Realm | DE |
 

@@ -1,4 +1,4 @@
-# Sicherheit und Datenschutz - MII IG Laborbefund v2027.0.0
+# Sicherheit und Datenschutz - MII IG Laborbefund v2027.0.1
 
 ## Sicherheit und Datenschutz
 

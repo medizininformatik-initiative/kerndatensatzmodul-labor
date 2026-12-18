@@ -1,11 +1,11 @@
 MII_IG_Labor : Validation Results
 =========================================
 
-err = 0, warn = 192, info = 1209, broken links = 0
+err = 0, warn = 192, info = 1211, broken links = 0
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.laborbefund#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/core/modul-labor)
  Build Errors : 0 / 2 / 0
- /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/CapabilityStatement-mii-cps-labor-capabilitystatement : 0 / 2 / 75
+ /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/CapabilityStatement-mii-cps-labor-capabilitystatement : 0 / 2 / 77
  /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/DiagnosticReport-mii-exa-labor-laborbefund : 0 / 0 / 3
  /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/Encounter-555 : 0 / 0 / 1
  /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/ImplementationGuide-mii-ig-labor : 0 / 2 / 56
@@ -53,24 +53,23 @@ INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[3].definition: 
 INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[4].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-category to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[5].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-code to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[6].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-code-value-concept to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[7].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-code-value-date to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[8].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[9].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-data-absent-reason to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[10].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-date to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[11].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-device to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[12].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-encounter to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[13].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-identifier to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[14].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-interpretation to 2027.0.0
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[15].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-method to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[16].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-patient to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[17].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-specimen to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[18].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-status to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[19].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-subject to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[20].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-value-concept to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[21].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-value-quantity to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[22].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-value-ratio to 2027.0.0
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[23].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-value-ratio-denominator to 2027.0.0
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[24].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-value-ratio-numerator to 2027.0.0
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[7].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[8].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-data-absent-reason to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[9].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-date to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[10].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-device to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[11].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-encounter to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[12].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-identifier to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[13].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-interpretation to 2027.0.0
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[14].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-method to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[15].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-patient to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[16].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-specimen to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[17].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-status to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[18].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-subject to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[19].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-value-concept to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[20].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-value-quantity to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[21].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-value-ratio to 2027.0.0
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[22].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-value-ratio-denominator to 2027.0.0
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[23].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-value-ratio-numerator to 2027.0.0
 INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[0].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-id to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[1].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-lastUpdated to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[2].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-profile to 4.0.1
@@ -84,7 +83,8 @@ INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[9].definition: 
 INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[10].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/DiagnosticReport-performer to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[11].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/DiagnosticReport-specimen to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[12].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/DiagnosticReport-result to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[13].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/DiagnosticReport-conclusion to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[13].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/DiagnosticReport-based-on to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[14].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-identifier to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[0].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-id to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[1].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-lastUpdated to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[2].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-profile to 4.0.1
@@ -95,6 +95,8 @@ INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[6].definition: 
 INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[7].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/ServiceRequest-status to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[8].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/ServiceRequest-intent to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[9].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-encounter to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[10].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-identifier to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[2].searchParam[11].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/ServiceRequest-specimen to 4.0.1
 INFORMATION: CapabilityStatement/mii-cps-labor-capabilitystatement: CapabilityStatement.extension[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecapabilitystatement|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: CapabilityStatement/mii-cps-labor-capabilitystatement: CapabilityStatement.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecapabilitystatement|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: CapabilityStatement/mii-cps-labor-capabilitystatement: CapabilityStatement.extension[6]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecapabilitystatement|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -130,13 +132,13 @@ INFORMATION: DiagnosticReport/mii-exa-labor-laborbefund: DiagnosticReport.code: 
 INFORMATION: ImplementationGuide.meta.profile[0]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide to 3.0.0-ballot
 INFORMATION: ImplementationGuide.meta.profile[1]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishableimplementationguide to 3.0.0-ballot
 INFORMATION: ImplementationGuide.meta.profile[2]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-implementationguide to 3.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[1].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[2].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[3].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[4].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[5].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[6].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[7].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[1].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab to 2027.0.1
+INFORMATION: ImplementationGuide.definition.resource[2].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab to 2027.0.1
+INFORMATION: ImplementationGuide.definition.resource[3].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.1
+INFORMATION: ImplementationGuide.definition.resource[4].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.1
+INFORMATION: ImplementationGuide.definition.resource[5].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.1
+INFORMATION: ImplementationGuide.definition.resource[6].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.1
+INFORMATION: ImplementationGuide.definition.resource[7].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.1
 INFORMATION: ImplementationGuide/mii-ig-labor: ImplementationGuide.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 INFORMATION: ImplementationGuide/mii-ig-labor: ImplementationGuide.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 WARNING: ImplementationGuide/mii-ig-labor: ImplementationGuide.extension[5].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/core/modul-labor'
@@ -184,7 +186,7 @@ INFORMATION: Resource: The resource ImplementationGuide/mii-ig-labor could usefu
 
 
 == fsh-generated/resources/Observation-mii-exa-labor-laborwert.json ==
-INFORMATION: Observation/mii-exa-labor-laborwert: Observation.category[1]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab|2027.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Observation/mii-exa-labor-laborwert: Observation.category[1]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab|2027.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: Observation/mii-exa-labor-laborwert: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 WARNING: Observation/mii-exa-labor-laborwert: Observation.category[1].coding[0].system: A definition for CodeSystem 'http://example.org/fhir/sid/Laborgruppe' could not be found, so the code cannot be validated
 INFORMATION: Observation/mii-exa-labor-laborwert: Observation.category[1]: None of the codings provided are in the value set 'Observation Category Codes' (http://hl7.org/fhir/ValueSet/observation-category|4.0.1), and a coding is recommended to come from this value set (codes = http://example.org/fhir/sid/Laborgruppe#Niere/Elektrolyte)
@@ -201,7 +203,7 @@ INFORMATION: Observation/mii-exa-labor-laborwert-data-absent-reason: Observation
 
 
 == fsh-generated/resources/Observation-mii-exa-labor-laborwert-haemolyse.json ==
-INFORMATION: Observation/mii-exa-labor-laborwert-haemolyse: Observation.category[1]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab|2027.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Observation/mii-exa-labor-laborwert-haemolyse: Observation.category[1]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab|2027.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: Observation/mii-exa-labor-laborwert-haemolyse: Observation.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/observation-category|4.0.1
 WARNING: Observation/mii-exa-labor-laborwert-haemolyse: Observation.category[1].coding[0].system: A definition for CodeSystem 'http://example.org/fhir/sid/Laborgruppe' could not be found, so the code cannot be validated
 INFORMATION: Observation/mii-exa-labor-laborwert-haemolyse: Observation.category[1]: None of the codings provided are in the value set 'Observation Category Codes' (http://hl7.org/fhir/ValueSet/observation-category|4.0.1), and a coding is recommended to come from this value set (codes = http://example.org/fhir/sid/Laborgruppe#Niere/Elektrolyte)
@@ -232,7 +234,7 @@ INFORMATION: Observation/mii-exa-labor-laborwert-ratio: Observation.value.ofType
 
 == fsh-generated/resources/ServiceRequest-mii-exa-labor-laboranforderung.json ==
 WARNING: ServiceRequest/mii-exa-labor-laboranforderung: ServiceRequest.code.coding[0].system: A definition for CodeSystem 'http://example.org/fhir/CodeSystem/LabTests' could not be found, so the code cannot be validated
-INFORMATION: ServiceRequest/mii-exa-labor-laboranforderung: ServiceRequest.code: None of the codings provided are in the value set 'MII VS Labor Order Codes' (https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/ValueSetOrderCodes|2027.0.0), and a coding is recommended to come from this value set (codes = http://example.org/fhir/CodeSystem/LabTests#Nierendiagnostik)
+INFORMATION: ServiceRequest/mii-exa-labor-laboranforderung: ServiceRequest.code: None of the codings provided are in the value set 'MII VS Labor Order Codes' (https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/ValueSetOrderCodes|2027.0.1), and a coding is recommended to come from this value set (codes = http://example.org/fhir/CodeSystem/LabTests#Nierendiagnostik)
 
 
 == fsh-generated/resources/Specimen-4997.json ==
@@ -253,7 +255,7 @@ INFORMATION: StructureDefinition.snapshot.element[0].constraint[1].source: Pinne
 INFORMATION: StructureDefinition.snapshot.element[2].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[2].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[4].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[4].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/mii-vs-labor-interpretation-eigenschaften-snomedct to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[4].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/mii-vs-labor-interpretation-eigenschaften-snomedct to 2027.0.1
 INFORMATION: StructureDefinition.snapshot.element[6].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[6].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[7].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -261,7 +263,7 @@ INFORMATION: StructureDefinition.snapshot.element[8].constraint[0].source: Pinne
 INFORMATION: StructureDefinition.snapshot.element[9].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[10].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[11].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.differential.element[3].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/mii-vs-labor-interpretation-eigenschaften-snomedct to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[3].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/mii-vs-labor-interpretation-eigenschaften-snomedct to 2027.0.1
 INFORMATION: StructureDefinition/mii-ex-labor-interpretationsbeeinflussende-eigenschaft: StructureDefinition.extension[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-ex-labor-interpretationsbeeinflussende-eigenschaft: StructureDefinition.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-ex-labor-interpretationsbeeinflussende-eigenschaft: StructureDefinition.extension[6]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -295,7 +297,7 @@ INFORMATION: StructureDefinition.snapshot.element[0].constraint[1].source: Pinne
 INFORMATION: StructureDefinition.snapshot.element[2].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[2].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[4].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[4].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/QuelleKlinischesBezugsdatum to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[4].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/QuelleKlinischesBezugsdatum to 2027.0.1
 INFORMATION: StructureDefinition.snapshot.element[6].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[6].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[7].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -303,7 +305,7 @@ INFORMATION: StructureDefinition.snapshot.element[8].constraint[0].source: Pinne
 INFORMATION: StructureDefinition.snapshot.element[9].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[10].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[11].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.differential.element[3].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/QuelleKlinischesBezugsdatum to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[3].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/QuelleKlinischesBezugsdatum to 2027.0.1
 INFORMATION: StructureDefinition/mii-ex-labor-quelle-klinisches-bezugsdatum: StructureDefinition.extension[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-ex-labor-quelle-klinisches-bezugsdatum: StructureDefinition.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-ex-labor-quelle-klinisches-bezugsdatum: StructureDefinition.extension[6]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -623,7 +625,7 @@ INFORMATION: StructureDefinition.snapshot.element[58].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[59].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[60].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[61].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[61].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/ValueSetOrderCodes to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[61].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/ValueSetOrderCodes to 2027.0.1
 INFORMATION: StructureDefinition.snapshot.element[63].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[63].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[64].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -676,7 +678,7 @@ INFORMATION: StructureDefinition.snapshot.element[108].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[109].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[110].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[111].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.differential.element[23].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/ValueSetOrderCodes to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[23].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/ValueSetOrderCodes to 2027.0.1
 INFORMATION: StructureDefinition.differential.element[36].type[0].targetProfile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore to 2027.0.0
 INFORMATION: StructureDefinition/mii-pr-labor-laboranforderung: StructureDefinition.extension[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-labor-laboranforderung: StructureDefinition.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -795,7 +797,7 @@ INFORMATION: StructureDefinition.snapshot.element[75].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[76].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[78].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[78].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[79].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[79].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum to 2027.0.1
 INFORMATION: StructureDefinition.snapshot.element[79].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[79].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[80].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -833,7 +835,7 @@ INFORMATION: StructureDefinition.snapshot.element[109].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[110].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[111].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[112].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.differential.element[34].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[34].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum to 2027.0.1
 INFORMATION: StructureDefinition.differential.element[39].type[0].targetProfile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore to 2027.0.0
 INFORMATION: StructureDefinition/mii-pr-labor-laborbefund: StructureDefinition.extension[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-labor-laborbefund: StructureDefinition.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -876,7 +878,7 @@ INFORMATION: StructureDefinition.snapshot.element[0].constraint[3].source: Pinne
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[4].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/DomainResource to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[5].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Observation to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[6].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Observation to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[0].constraint[7].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[0].constraint[7].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.1
 INFORMATION: StructureDefinition.snapshot.element[2].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[4].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[4].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
@@ -894,7 +896,7 @@ INFORMATION: StructureDefinition.snapshot.element[15].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[15].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[16].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[16].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[17].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/InterpretationsbeeinflussendeEigenschaft to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[17].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/InterpretationsbeeinflussendeEigenschaft to 2027.0.1
 INFORMATION: StructureDefinition.snapshot.element[17].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[17].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[18].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -903,7 +905,7 @@ INFORMATION: StructureDefinition.snapshot.element[21].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[21].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[22].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[23].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[23].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/mii-vs-labor-identifier-type-codes to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[23].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/mii-vs-labor-identifier-type-codes to 2027.0.1
 INFORMATION: StructureDefinition.snapshot.element[25].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[25].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[26].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -967,10 +969,10 @@ INFORMATION: StructureDefinition.snapshot.element[81].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[82].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[83].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[84].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[84].constraint[1].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[84].constraint[1].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.1
 INFORMATION: StructureDefinition.snapshot.element[86].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[86].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[87].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[87].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum to 2027.0.1
 INFORMATION: StructureDefinition.snapshot.element[87].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[87].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[88].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -993,7 +995,7 @@ INFORMATION: StructureDefinition.snapshot.element[101].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[102].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[103].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[104].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[104].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborergebnis-codiert to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[104].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborergebnis-codiert to 2027.0.1
 INFORMATION: StructureDefinition.snapshot.element[106].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[106].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[107].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -1009,7 +1011,7 @@ INFORMATION: StructureDefinition.snapshot.element[116].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[117].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[118].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[119].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[119].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Interpretation to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[119].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Interpretation to 2027.0.1
 INFORMATION: StructureDefinition.snapshot.element[120].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[121].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[122].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -1065,17 +1067,17 @@ INFORMATION: StructureDefinition.snapshot.element[165].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[166].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[167].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[168].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.differential.element[0].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.0
-INFORMATION: StructureDefinition.differential.element[6].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/InterpretationsbeeinflussendeEigenschaft to 2027.0.0
-INFORMATION: StructureDefinition.differential.element[9].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/mii-vs-labor-identifier-type-codes to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[0].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.1
+INFORMATION: StructureDefinition.differential.element[6].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/InterpretationsbeeinflussendeEigenschaft to 2027.0.1
+INFORMATION: StructureDefinition.differential.element[9].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/mii-vs-labor-identifier-type-codes to 2027.0.1
 INFORMATION: StructureDefinition.differential.element[17].type[0].targetProfile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/ServiceRequest to 4.0.1
 INFORMATION: StructureDefinition.differential.element[31].binding.valueSet: Pinned the version of http://hl7.org/fhir/uv/ips/ValueSet/results-laboratory-pathology-observations-uv-ips to 2.0.1
-INFORMATION: StructureDefinition.differential.element[38].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.0
-INFORMATION: StructureDefinition.differential.element[39].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[38].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab to 2027.0.1
+INFORMATION: StructureDefinition.differential.element[39].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum to 2027.0.1
 INFORMATION: StructureDefinition.differential.element[43].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/extension-quantity-translation to 5.4.1
 INFORMATION: StructureDefinition.differential.element[46].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/quantity-precision to 5.4.1
-INFORMATION: StructureDefinition.differential.element[51].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborergebnis-codiert to 2027.0.0
-INFORMATION: StructureDefinition.differential.element[59].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Interpretation to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[51].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborergebnis-codiert to 2027.0.1
+INFORMATION: StructureDefinition.differential.element[59].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Interpretation to 2027.0.1
 INFORMATION: StructureDefinition.differential.element[67].type[0].targetProfile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore to 2027.0.0
 INFORMATION: StructureDefinition/mii-pr-labor-laboruntersuchung: StructureDefinition.extension[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-labor-laboruntersuchung: StructureDefinition.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -1354,7 +1356,7 @@ INFORMATION: ValueSet.meta.profile[0]: Pinned the version of http://hl7.org/fhir
 INFORMATION: ValueSet.meta.profile[1]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset to 3.0.0-ballot
 INFORMATION: ValueSet.meta.profile[2]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset to 3.0.0-ballot
 INFORMATION: ValueSet.meta.profile[3]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-computablevalueset to 3.0.0-ballot
-INFORMATION: ValueSet.compose.include[1].valueSet[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborergebnis-semiquantitativ to 2027.0.0
+INFORMATION: ValueSet.compose.include[1].valueSet[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborergebnis-semiquantitativ to 2027.0.1
 INFORMATION: ValueSet/mii-vs-labor-laborergebnis-codiert: ValueSet.extension[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.2 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: ValueSet/mii-vs-labor-laborergebnis-codiert: ValueSet.extension[6]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.2 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: ValueSet/mii-vs-labor-laborergebnis-codiert: ValueSet.extension[7]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.2 (this may not be a problem, but you should check that it's not intended to match a slice)

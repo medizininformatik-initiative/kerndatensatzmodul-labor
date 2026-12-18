@@ -3,9 +3,9 @@ MII_IG_Labor : Validation Results
 
 err = 0, warn = 0, info = 73, broken links = 0
 IG Publisher Version: 3.0.11
-Generated Wed Dec 16 13:56:35 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/core/modul-labor)
+Generated Fri Dec 18 13:34:29 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.1 (canonical = https://www.medizininformatik-initiative.de/fhir/core/modul-labor)
  Build Errors : 0 / 0 / 0
- /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/CapabilityStatement-mii-cps-labor-capabilitystatement : 0 / 2 / 75
+ /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/CapabilityStatement-mii-cps-labor-capabilitystatement : 0 / 2 / 77
  /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/DiagnosticReport-mii-exa-labor-laborbefund : 0 / 0 / 3
  /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/Encounter-555 : 0 / 0 / 1
  /home/runner/work/kerndatensatzmodul-labor/kerndatensatzmodul-labor/fsh-generated/resources/ImplementationGuide-mii-ig-labor : 0 / 2 / 56
@@ -102,7 +102,7 @@ INFORMATION: Observation/mii-exa-labor-laborwert-ratio: Observation.value.ofType
 
 
 == fsh-generated/resources/ServiceRequest-mii-exa-labor-laboranforderung.json ==
-INFORMATION: ServiceRequest/mii-exa-labor-laboranforderung: ServiceRequest.code: None of the codings provided are in the value set 'MII VS Labor Order Codes' (https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/ValueSetOrderCodes|2027.0.0), and a coding is recommended to come from this value set (codes = http://example.org/fhir/CodeSystem/LabTests#Nierendiagnostik)
+INFORMATION: ServiceRequest/mii-exa-labor-laboranforderung: ServiceRequest.code: None of the codings provided are in the value set 'MII VS Labor Order Codes' (https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/ValueSetOrderCodes|2027.0.1), and a coding is recommended to come from this value set (codes = http://example.org/fhir/CodeSystem/LabTests#Nierendiagnostik)
 
 
 == fsh-generated/resources/Specimen-4997.json ==

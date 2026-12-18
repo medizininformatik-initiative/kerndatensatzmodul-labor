@@ -1,8 +1,22 @@
-# Änderungen - MII IG Laborbefund v2027.0.0
+# Änderungen - MII IG Laborbefund v2027.0.1
 
 ## Änderungen
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
+### Version: 2027.0.1
+
+Korrekturrelease. Änderungen gegenüber 2027.0.0.
+
+#### FHIR/Inhaltliche Änderungen:
+
+##### MII_CPS_Labor_CapabilityStatement
+
+* Observation: Suchparameter `code-value-date` entfernt. `value[x]` erlaubt weder `dateTime` noch `Period`; der Parameter konnte nie treffen (Issue #207).
+* DiagnosticReport: Suchparameter `conclusion` entfernt. Der R4-Parameter sucht `conclusionCode`, das das Profil nicht als Must Support führt; die Schlussfolgerung steht als Freitext in `conclusion` (Issue #207).
+* DiagnosticReport: Suchparameter `based-on` **NEU**, optional (SHOULD), für das verpflichtende `basedOn`, wie im Modul Mikrobiologie (Issue #207).
+* DiagnosticReport: Suchparameter `identifier` **NEU**, optional (SHOULD). `identifier` ist Must Support, hatte aber keinen Suchparameter.
+* ServiceRequest: Suchparameter `identifier` und `specimen` **NEU**, optional (SHOULD). Beide Elemente sind Must Support, hatten aber keinen Suchparameter.
 
 ### Version: 2027.0.0
 

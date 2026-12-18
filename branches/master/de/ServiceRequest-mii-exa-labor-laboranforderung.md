@@ -1,4 +1,4 @@
-# Laboratory order: renal diagnostics - MII IG Laborbefund v2027.0.0
+# Laboratory order: renal diagnostics - MII IG Laborbefund v2027.0.1
 
 ## Beispiel ServiceRequest: Laboratory order: renal diagnostics
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Labor Laboranforderung](StructureDefinition-mii-pr-labor-laboranforderung.md) version: 2027.0.0
+Profil: [MII PR Labor Laboranforderung](StructureDefinition-mii-pr-labor-laboranforderung.md) version: 2027.0.1
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
@@ -43,7 +43,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "resourceType" : "ServiceRequest",
   "id" : "mii-exa-labor-laboranforderung",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab|2027.0.0"],
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab|2027.0.1"],
     "security" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
       "code" : "HTEST",

@@ -1,4 +1,4 @@
-# MII VS Labor Order Codes - MII IG Laborbefund v2027.0.0
+# MII VS Labor Order Codes - MII IG Laborbefund v2027.0.1
 
 ## ValueSet: MII VS Labor Order Codes 
 
@@ -32,7 +32,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0"
+        "valueString" : "2027.0.1"
       },
       {
         "url" : "uri",
@@ -159,7 +159,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/ValueSetOrderCodes",
-  "version" : "2027.0.0",
+  "version" : "2027.0.1",
   "name" : "MII_VS_Labor_Order_Codes",
   "title" : "MII VS Labor Order Codes",
   "status" : "active",
