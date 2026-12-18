@@ -134,6 +134,8 @@ Usage: #definition
 //* insert SupportSearchParam(conclusion, http://hl7.org/fhir/SearchParameter/DiagnosticReport-conclusion, #token, #SHALL)
 // basedOn ist 1..* Must Support; SHOULD wie im Modul Mikrobiologie (#207).
 * insert SupportSearchParam(based-on, http://hl7.org/fhir/SearchParameter/DiagnosticReport-based-on, #reference, #SHOULD)
+// identifier ist Must Support, hatte aber keinen Suchparameter; SHOULD wie based-on.
+* insert SupportSearchParam(identifier, http://hl7.org/fhir/SearchParameter/clinical-identifier, #token, #SHOULD)
 //* insert SupportSearchParam(media, http://hl7.org/fhir/SearchParameter/DiagnosticReport-media, #reference, #SHALL)
 
 // ServiceRequest requirements
@@ -152,3 +154,6 @@ Usage: #definition
 * insert SupportSearchParam(status, http://hl7.org/fhir/SearchParameter/ServiceRequest-status, #token, #SHALL)
 * insert SupportSearchParam(intent, http://hl7.org/fhir/SearchParameter/ServiceRequest-intent, #token, #SHALL)
 * insert SupportSearchParam(encounter, http://hl7.org/fhir/SearchParameter/clinical-encounter, #reference, #SHALL)
+// identifier und specimen sind Must Support, hatten aber keinen Suchparameter; SHOULD.
+* insert SupportSearchParam(identifier, http://hl7.org/fhir/SearchParameter/clinical-identifier, #token, #SHOULD)
+* insert SupportSearchParam(specimen, http://hl7.org/fhir/SearchParameter/ServiceRequest-specimen, #reference, #SHOULD)
