@@ -1,4 +1,4 @@
-# Laboratory report: renal diagnostics - MII IG Laborbefund v2027.0.0
+# Laboratory report: renal diagnostics - MII IG Laborbefund v2027.0.1
 
 ## Example DiagnosticReport: Laboratory report: renal diagnostics
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Labor Laborbefund](StructureDefinition-mii-pr-labor-laborbefund.md) version: 2027.0.0
+Profile: [MII PR Labor Laborbefund](StructureDefinition-mii-pr-labor-laborbefund.md) version: 2027.0.1
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
@@ -64,7 +64,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "resourceType" : "DiagnosticReport",
   "id" : "mii-exa-labor-laborbefund",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab|2027.0.0"],
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab|2027.0.1"],
     "security" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
       "code" : "HTEST",

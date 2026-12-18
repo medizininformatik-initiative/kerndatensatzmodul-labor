@@ -1,4 +1,4 @@
-# mii-exa-labor-encounter - MII IG Laborbefund v2027.0.0
+# mii-exa-labor-encounter - MII IG Laborbefund v2027.0.1
 
 ## Example Encounter: mii-exa-labor-encounter
 

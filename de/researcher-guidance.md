@@ -1,4 +1,4 @@
-# Hinweise für Forschende - MII IG Laborbefund v2027.0.0
+# Hinweise für Forschende - MII IG Laborbefund v2027.0.1
 
 ## Hinweise für Forschende
 

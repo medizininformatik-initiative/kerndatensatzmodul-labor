@@ -1,4 +1,4 @@
-# MII ImplementationGuide Resource - MII IG Laborbefund v2027.0.0
+# MII ImplementationGuide Resource - MII IG Laborbefund v2027.0.1
 
 ## MII ImplementationGuide Resource
 
@@ -99,7 +99,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
 * Parameter: default-canonical-version
   * Value: [CRMI Computable ValueSet](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-computablevalueset.html)
 * Parameter: default-valueset-version
-  * Value: [MII VS Labor Laborergbenis Semiquantitativ v2027.0.0](ValueSet-mii-vs-labor-laborergbenis-semiquantitativ.md)
+  * Value: [MII VS Labor Laborergbenis Semiquantitativ v2027.0.1](ValueSet-mii-vs-labor-laborergbenis-semiquantitativ.md)
 * Parameter: default-canonical-version
   * Value: [CRMI Shareable CapabilityStatement](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareablecapabilitystatement.html)
 * Parameter: default-canonical-version
@@ -118,8 +118,6 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
   * Value: [http://hl7.org/fhir/SearchParameter/clinical-code|4.0.1](http://hl7.org/fhir/SearchParameter/clinical-code|4.0.1)
 * Parameter: default-canonical-version
   * Value: [http://hl7.org/fhir/SearchParameter/Observation-code-value-concept|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-code-value-concept|4.0.1)
-* Parameter: default-canonical-version
-  * Value: [http://hl7.org/fhir/SearchParameter/Observation-code-value-date|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-code-value-date|4.0.1)
 * Parameter: default-canonical-version
   * Value: [http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity|4.0.1](http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity|4.0.1)
 * Parameter: default-canonical-version
@@ -169,7 +167,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
 * Parameter: default-canonical-version
   * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-result|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-result|4.0.1)
 * Parameter: default-canonical-version
-  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-conclusion|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-conclusion|4.0.1)
+  * Value: [http://hl7.org/fhir/SearchParameter/DiagnosticReport-based-on|4.0.1](http://hl7.org/fhir/SearchParameter/DiagnosticReport-based-on|4.0.1)
 * Parameter: default-canonical-version
   * Value: [http://hl7.org/fhir/SearchParameter/ServiceRequest-subject|4.0.1](http://hl7.org/fhir/SearchParameter/ServiceRequest-subject|4.0.1)
 * Parameter: default-canonical-version
@@ -180,6 +178,8 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
   * Value: [http://hl7.org/fhir/SearchParameter/ServiceRequest-status|4.0.1](http://hl7.org/fhir/SearchParameter/ServiceRequest-status|4.0.1)
 * Parameter: default-canonical-version
   * Value: [http://hl7.org/fhir/SearchParameter/ServiceRequest-intent|4.0.1](http://hl7.org/fhir/SearchParameter/ServiceRequest-intent|4.0.1)
+* Parameter: default-canonical-version
+  * Value: [http://hl7.org/fhir/SearchParameter/ServiceRequest-specimen|4.0.1](http://hl7.org/fhir/SearchParameter/ServiceRequest-specimen|4.0.1)
 * Parameter: default-canonical-version
   * Value: [CRMI Shareable ImplementationGuide](http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareableimplementationguide.html)
 * Parameter: default-canonical-version
@@ -240,7 +240,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     },
     {
       "url" : "version",
-      "valueString" : "2027.0.0"
+      "valueString" : "2027.0.1"
     },
     {
       "url" : "uri",
@@ -349,12 +349,12 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ImplementationGuide/mii-ig-labor",
-  "version" : "2027.0.0",
+  "version" : "2027.0.1",
   "name" : "MII_IG_Labor",
   "title" : "MII IG Laborbefund",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-16",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

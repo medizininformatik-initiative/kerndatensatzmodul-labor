@@ -7,7 +7,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Changelog - MII IG Laborbefund v2027.0.0</title>
+    <title>Changelog - MII IG Laborbefund v2027.0.1</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Laborbefund</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0 - release
+            <span style="display:inline-block;">2027.0.1 - release
 
 
 
@@ -319,7 +319,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII IG Laborbefund (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII IG Laborbefund (v2027.0.1: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-labor/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Changelog</h2>
   
 
@@ -338,6 +338,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
+  <li><a href="#version-202701" id="markdown-toc-version-202701">Version: 2027.0.1</a></li>
   <li><a href="#version-202700" id="markdown-toc-version-202700">Version: 2027.0.0</a></li>
   <li><a href="#version-202700-ballot" id="markdown-toc-version-202700-ballot">Version: 2027.0.0-ballot</a></li>
   <li><a href="#version-202603" id="markdown-toc-version-202603">Version: 2026.0.3</a></li>
@@ -347,11 +348,25 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </ul>
 
 </div>
+<h3 id="version-202701">Version: 2027.0.1</h3>
+
+<p>Correction release. Changes compared to 2027.0.0.</p>
+
+<h4 id="fhir--content-changes">FHIR / Content Changes:</h4>
+<h5 id="mii_cps_labor_capabilitystatement">MII_CPS_Labor_CapabilityStatement</h5>
+<ul>
+  <li>Observation: search parameter <code class="language-plaintext highlighter-rouge">code-value-date</code> removed. <code class="language-plaintext highlighter-rouge">value[x]</code> allows neither <code class="language-plaintext highlighter-rouge">dateTime</code> nor <code class="language-plaintext highlighter-rouge">Period</code>, so the parameter could never match (issue #207).</li>
+  <li>DiagnosticReport: search parameter <code class="language-plaintext highlighter-rouge">conclusion</code> removed. The R4 parameter searches <code class="language-plaintext highlighter-rouge">conclusionCode</code>, which the profile does not flag Must Support; the conclusion is free text in <code class="language-plaintext highlighter-rouge">conclusion</code> (issue #207).</li>
+  <li>DiagnosticReport: search parameter <code class="language-plaintext highlighter-rouge">based-on</code> <strong>NEW</strong>, optional (SHOULD), for the mandatory <code class="language-plaintext highlighter-rouge">basedOn</code>, as in the Microbiology module (issue #207).</li>
+  <li>DiagnosticReport: search parameter <code class="language-plaintext highlighter-rouge">identifier</code> <strong>NEW</strong>, optional (SHOULD). <code class="language-plaintext highlighter-rouge">identifier</code> is Must Support but had no search parameter.</li>
+  <li>ServiceRequest: search parameters <code class="language-plaintext highlighter-rouge">identifier</code> and <code class="language-plaintext highlighter-rouge">specimen</code> <strong>NEW</strong>, optional (SHOULD). Both elements are Must Support but had no search parameter.</li>
+</ul>
+
 <h3 id="version-202700">Version: 2027.0.0</h3>
 
 <p>Changes compared to the ballot version 2027.0.0-ballot.</p>
 
-<h4 id="fhir--content-changes">FHIR / Content Changes:</h4>
+<h4 id="fhir--content-changes-1">FHIR / Content Changes:</h4>
 <h5 id="general">General:</h5>
 <ul>
   <li>All profiles, extensions, ValueSets, the logical model and the ImplementationGuide carry <code class="language-plaintext highlighter-rouge">date</code>, the date of their last change, as the CRMI publishable profiles require.</li>
@@ -374,7 +389,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Breaking change:</strong> imagingStudy: excluded (<code class="language-plaintext highlighter-rouge">0..0</code>), as in the HL7 Europe Laboratory Report (<code class="language-plaintext highlighter-rouge">DiagnosticReport-eu-lab</code>). A laboratory report does not refer to an ImagingStudy. The element was not Must Support; instances carrying it are no longer valid (issue #141).</li>
 </ul>
 
-<h5 id="mii_cps_labor_capabilitystatement">MII_CPS_Labor_CapabilityStatement</h5>
+<h5 id="mii_cps_labor_capabilitystatement-1">MII_CPS_Labor_CapabilityStatement</h5>
 <ul>
   <li>Observation: search parameters <code class="language-plaintext highlighter-rouge">value-ratio</code> (composite), <code class="language-plaintext highlighter-rouge">value-ratio-numerator</code> and <code class="language-plaintext highlighter-rouge">value-ratio-denominator</code> <strong>NEW</strong>, optional (SHOULD). They are defined in the Meta module; <code class="language-plaintext highlighter-rouge">value-quantity</code> does not cover <code class="language-plaintext highlighter-rouge">valueRatio</code> (issue #123).</li>
 </ul>
@@ -445,7 +460,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Ballot version for 2027.0.0. It contains the following changes compared to the previous version 2026.0.3.</p>
 
-<h4 id="fhir--content-changes-1">FHIR / Content Changes:</h4>
+<h4 id="fhir--content-changes-2">FHIR / Content Changes:</h4>
 <h5 id="general-1">General:</h5>
 <ul>
   <li>All profiles, ValueSets, the CapabilityStatement and the ImplementationGuide resource carry CRMI metadata (shareable, publishable, ValueSets additionally computable), including approval and review date, effective period, version policy, package provenance and contributors. See <a href="metadata.html">Metadata Overview</a>.</li>
@@ -469,7 +484,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><code class="language-plaintext highlighter-rouge">fix:</code> Invariant mii-lab-2: the expression <code class="language-plaintext highlighter-rouge">hasMember.exists() xor value.exists().not() implies dataAbsentReason.exists()</code> did not evaluate as described and now reads <code class="language-plaintext highlighter-rouge">hasMember.exists() or value.exists() or dataAbsentReason.exists()</code> — at least one of the three elements has to be present.</li>
 </ul>
 
-<h5 id="mii_cps_labor_capabilitystatement-1">MII_CPS_Labor_CapabilityStatement</h5>
+<h5 id="mii_cps_labor_capabilitystatement-2">MII_CPS_Labor_CapabilityStatement</h5>
 <ul>
   <li>Observation: search parameter <code class="language-plaintext highlighter-rouge">based-on</code> is now mandatory (SHALL); it had been commented out.</li>
   <li>Observation: search parameter <code class="language-plaintext highlighter-rouge">interpretation</code> <strong>NEW</strong> and mandatory (SHALL). R4 defines no such search parameter; the definition in the Meta module is referenced instead, with identical code and type.</li>
@@ -509,7 +524,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Note: Version <code class="language-plaintext highlighter-rouge">2026.0.3</code> is a package release carrying out technical corrections. The Implementation Guide was not changed in substance.</p>
 
-<h4 id="fhir--content-changes-2">FHIR / Content Changes:</h4>
+<h4 id="fhir--content-changes-3">FHIR / Content Changes:</h4>
 <h5 id="general-2">General:</h5>
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix:</code> Unification of the version designation of the 2026 artifacts on <code class="language-plaintext highlighter-rouge">2026.0.3</code>; several profiles, extensions, ValueSets and the CapabilityStatement still referenced <code class="language-plaintext highlighter-rouge">2026.0.0</code>.</li>
@@ -532,7 +547,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Note: Version <code class="language-plaintext highlighter-rouge">2026.0.2</code> is a package release carrying out technical corrections. The Implementation Guide was not changed in substance.</p>
 
-<h4 id="fhir--content-changes-3">FHIR / Content Changes:</h4>
+<h4 id="fhir--content-changes-4">FHIR / Content Changes:</h4>
 <h5 id="general-3">General:</h5>
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix:</code> Correction of the dependency from <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions</code> to <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code>, so that the R4 extensions in use resolve correctly.</li>
@@ -549,7 +564,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Note: Version <code class="language-plaintext highlighter-rouge">2026.0.1</code> is a package release carrying out technical corrections. The Implementation Guide was not changed in substance.</p>
 
-<h4 id="fhir--content-changes-4">FHIR / Content Changes:</h4>
+<h4 id="fhir--content-changes-5">FHIR / Content Changes:</h4>
 <h5 id="general-4">General:</h5>
 <ul>
   <li><code class="language-plaintext highlighter-rouge">fix:</code> hl7.fhir.uv.extensions was added as a dependency in order to support snapshot generation by Simplifier. MII_PR_Labor_Laboruntersuchung had no snapshot until then.</li>
@@ -559,7 +574,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Version 2026.0.0 contains the following changes compared to the previous version 2025.0.2 (for a complete overview of the changes, the <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-labor/compare/2025.0.2...2026.0.0">differential view on GitHub</a> can be used).</p>
 
-<h4 id="fhir--content-changes-5">FHIR / Content Changes:</h4>
+<h4 id="fhir--content-changes-6">FHIR / Content Changes:</h4>
 <h5 id="general-5">General:</h5>
 <ul>
   <li>All profiles and ValueSets now carry a CC BY 4.0 licence statement</li>
@@ -661,10 +676,10 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.laborbefund#2027.0.1 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 14:28:00 +0000">
-    2026-12-16
+  <span title="2026-12-18 13:59:00 +0000">
+    2026-12-18
   </span>
 
           <br/>
