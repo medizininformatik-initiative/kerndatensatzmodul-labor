@@ -45,8 +45,8 @@ Das Probenmaterial wird hier nicht profiliert. Das Modul nutzt das Profil Specim
 
 | Veröffentlichung   |            |
 |---------|------------|
-| Datum   | 2026-12-16 |
-| Version | 2027.0.0   |
+| Datum   | 2026-12-18 |
+| Version | 2027.0.1   |
 | Status  | active     |
 | Realm   | DE         | 
 
