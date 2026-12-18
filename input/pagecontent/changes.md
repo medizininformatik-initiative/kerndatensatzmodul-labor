@@ -1,3 +1,15 @@
+### Version: 2027.0.1
+
+Correction release. Changes compared to 2027.0.0.
+
+#### FHIR / Content Changes:
+##### MII_CPS_Labor_CapabilityStatement
+- Observation: search parameter `code-value-date` removed. `value[x]` allows neither `dateTime` nor `Period`, so the parameter could never match (issue #207).
+- DiagnosticReport: search parameter `conclusion` removed. The R4 parameter searches `conclusionCode`, which the profile does not flag Must Support; the conclusion is free text in `conclusion` (issue #207).
+- DiagnosticReport: search parameter `based-on` **NEW**, optional (SHOULD), for the mandatory `basedOn`, as in the Microbiology module (issue #207).
+- DiagnosticReport: search parameter `identifier` **NEW**, optional (SHOULD). `identifier` is Must Support but had no search parameter.
+- ServiceRequest: search parameters `identifier` and `specimen` **NEW**, optional (SHOULD). Both elements are Must Support but had no search parameter.
+
 ### Version: 2027.0.0
 
 Changes compared to the ballot version 2027.0.0-ballot.
